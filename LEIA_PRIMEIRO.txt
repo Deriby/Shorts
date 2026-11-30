@@ -1,0 +1,13 @@
+ENFEITIÇADAS · PROJETO FILMORA 16:9
+
+Extraia o ZIP inteiro no Windows e execute Abrir_no_Filmora.cmd.
+O atalho abre o WFP Local com os caminhos da sua pasta.
+Mantenha a pasta midias ao lado do WFP.
+
+A timeline de 13min02s está em 1920 × 1080 a 24 fps.
+As tomadas do Dery, o filme, as ceninhas e as janelas têm faixas próprias.
+A voz, as trilhas e os efeitos sonoros estão em WAV PCM16 com ajustes de volume no Filmora.
+As janelas têm entrada e saída com posição e escala editáveis.
+
+A estrutura do WFP, os vínculos e a decodificação das mídias foram verificados.
+A abertura no aplicativo Filmora está pendente.
