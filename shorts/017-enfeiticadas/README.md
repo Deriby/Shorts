@@ -2,6 +2,15 @@
 
 Vídeo narrado em 16:9 baseado no roteiro em português do usuário. O pacote enviado pelo Drive contém a gravação integral e o vídeo de referência *Disney’s Hexed Is a MESS*. [Pacote original](https://drive.google.com/file/d/1DUYRhf2eMTqKeYEZXIaJXZ5Oh5aZ9V8R/view?usp=sharing)
 
+## Short 9:16
+
+O short tem 1min14,29s em 1080 × 1920 a 24 fps e reaproveita a voz tratada do vídeo longo. A primeira parte apresenta a pulseira de Billie e o segredo de Alice. A crítica à Disney começa aos 44,5 segundos, passa por *Lilo & Stitch* e termina defendendo que o estúdio volte a arriscar nas histórias. A tomada nas nuvens mostra o Dery de corpo inteiro com a atuação da fala.
+
+- [Assistir ao short](https://raw.githubusercontent.com/Deriby/Shorts/3783ec0739b4bbc8f6a8fda3d20385a8bbcd15aa/Enfeiticadas_Short_9x16.mp4)
+- [Baixar o projeto Filmora com as mídias](https://raw.githubusercontent.com/Deriby/Shorts/3783ec0739b4bbc8f6a8fda3d20385a8bbcd15aa/Enfeiticadas_Short_Filmora_9x16.zip)
+
+Extraia o ZIP e execute `Abrir_no_Filmora.cmd` no Windows. Dentro do clipe composto ficam as tomadas, os recortes de voz, a trilha, os acentos e o título. A passagem de nuvens tem faixa própria. As 23 mídias e os vínculos foram conferidos. A abertura no aplicativo Filmora está pendente.
+
 ## Voz tratada
 
 A gravação original tem 14min20,06s. A edição encurta 118 pausas e preserva as falas e os respiros junto às frases. O tratamento reduz graves e médios-graves, realça a presença e controla os picos. O WAV tratado tem 13min02,31s, 48 kHz, PCM16 mono, −16,8 LUFS integrados e pico verdadeiro de −1,4 dBTP. [Baixar o WAV tratado](https://raw.githubusercontent.com/Deriby/Shorts/1fcb269b771b561238c0b001d5f8d45b1f74d7e8/midias/Enfeiticadas_Voz_Tratada.wav)
