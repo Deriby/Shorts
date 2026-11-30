@@ -1,0 +1,21 @@
+ENFEITIÇADAS · PROJETO FILMORA 16:9
+
+Extraia o ZIP inteiro no Windows e execute Abrir_no_Filmora.cmd.
+O atalho abre o WFP Local com os caminhos da sua pasta.
+Mantenha a pasta midias ao lado do WFP.
+
+A timeline de 13min02s está em 1920 × 1080 a 24 fps.
+As tomadas do Dery, o filme no monitor, as ceninhas e as janelas têm faixas próprias.
+A voz, as trilhas e os efeitos sonoros estão em WAV PCM16 com ajustes de volume no Filmora.
+As janelas têm entrada e saída com posição e escala editáveis.
+Os planos da mesa e o close do monitor passam o mesmo trecho em sequência.
+
+Materiais de referência do monitor
+Trailer, teaser e galeria oficial da Disney
+https://movies.disney.com/hexed
+Clipes Who Is She?, Stand Back e Let's Ride, featurette Witch in Training
+e teasers Wicked Fun e Tickets on Sale
+https://www.rottentomatoes.com/m/hexed_2026
+
+A estrutura do WFP, os vínculos e a decodificação das mídias foram verificados.
+A abertura no aplicativo Filmora está pendente.
