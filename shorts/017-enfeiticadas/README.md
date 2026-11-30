@@ -5,3 +5,19 @@ Vídeo narrado em 16:9 baseado no roteiro em português do usuário. O pacote en
 ## Voz tratada
 
 A gravação original tem 14min20,06s. A edição encurta 118 pausas e preserva as falas e os respiros junto às frases. O tratamento reduz graves e médios-graves, realça a presença e controla os picos. O WAV tratado tem 13min02,31s, 48 kHz, PCM16 mono, −16,8 LUFS integrados e pico verdadeiro de −1,4 dBTP. [Baixar o WAV tratado](https://raw.githubusercontent.com/Deriby/Shorts/1fcb269b771b561238c0b001d5f8d45b1f74d7e8/midias/Enfeiticadas_Voz_Tratada.wav)
+
+## Enfeitiçadas · edição horizontal
+
+O vídeo final tem 13min02,50s em 1920 × 1080 a 24 fps. O Dery alterna entre o quarto, o CRT e as nuvens do Massacote Tube. As janelas têm entradas e saídas em movimento. O projeto guarda voz, trilhas, efeitos, molduras e movimentos das janelas em faixas próprias.
+
+- O tutorial de RPG começa em 4min14,71s. Os três ícones acendem juntos e o primeiro feitiço joga o alvo longe.
+- A cena da pulseira começa em 7min14,46s. A luz fria acompanha a magia sendo retirada. Na fala sobre a Alice, a luz aquece e a pulseira se fecha.
+
+### Arquivos
+
+- [Pacote Filmora 16:9 com mídias](https://codeload.github.com/Deriby/Shorts/zip/7ac35d38edc5d72486d205feee9be8ff88325e82)
+- [Pacote do MP4 em 1080p](https://codeload.github.com/Deriby/Shorts/zip/6600f42db1f5514a68c7835556baf8f335b6f20a)
+
+Extraia o ZIP inteiro antes de abrir. No pacote Filmora, execute `Abrir_no_Filmora.cmd`. No pacote do vídeo, execute `Montar_MP4.cmd` para unir as partes e abrir o MP4. A estrutura dos controles, a reprodução das mídias, os vínculos e a reconstrução do MP4 foram conferidos. A abertura no aplicativo Filmora está pendente.
+
+Os cartazes de apoio acompanham as referências às animações. [O Rei Leão](https://en.wikipedia.org/wiki/The_Lion_King) · [Lilo & Stitch](https://en.wikipedia.org/wiki/Lilo_%26_Stitch) · [Enrolados](https://en.wikipedia.org/wiki/Tangled) · [A Casa da Coruja](https://en.wikipedia.org/wiki/The_Owl_House)
