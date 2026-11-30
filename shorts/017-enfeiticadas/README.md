@@ -6,6 +6,16 @@ Vídeo narrado em 16:9 baseado no roteiro em português do usuário. O pacote en
 
 A gravação original tem 14min20,06s. A edição encurta 118 pausas e preserva as falas e os respiros junto às frases. O tratamento reduz graves e médios-graves, realça a presença e controla os picos. O WAV tratado tem 13min02,31s, 48 kHz, PCM16 mono, −16,8 LUFS integrados e pico verdadeiro de −1,4 dBTP. [Baixar o WAV tratado](https://raw.githubusercontent.com/Deriby/Shorts/1fcb269b771b561238c0b001d5f8d45b1f74d7e8/midias/Enfeiticadas_Voz_Tratada.wav)
 
+## Acabamento do clipe composto no Filmora
+
+O usuário aprovou a montagem com o filme no monitor, agrupou o projeto em um clipe composto e começou o acabamento no Filmora 14.9.3. O arquivo recebido tem SHA-256 `429ea922643cfe59cc7bcbfcebefc8345ea1395178e61b07b0df6357a8473a5a`. Os ajustes visuais do usuário chegam a 2min08,25s.
+
+A edição segue a abertura e acrescenta 13 transições Fast Bounce e Warp Zoom 6, 12 passagens Swing e movimentos editáveis de posição e escala. A matéria sobre a primeira versão, o tutorial de RPG, as revelações da família e da verdadeira escolhida e o encerramento recebem movimentos próprios. A timeline tem 13min02,50s. A montagem aprovada continua acessível dentro do composto com seus 217 clipes internos.
+
+[Baixar o projeto Filmora final com as 155 mídias](https://codeload.github.com/Deriby/Shorts/zip/5d78098744cc8e59ea16a7b2e5ace93bfcda2ac9)
+
+Extraia o ZIP e execute `Abrir_no_Filmora.cmd` no Windows. A estrutura do composto, as transições, os keyframes e os vínculos foram conferidos após religar. A execução dos efeitos no Filmora está pendente.
+
 ## Enfeitiçadas · filme no monitor e nova atuação do Dery
 
 A timeline de 13min02,50s mantém as 14 ceninhas aprovadas. Os trechos animados do filme passam no monitor do quarto. A edição alterna planos com o Dery na mesa, detalhes do monitor e reações. A troca de câmera mantém a continuidade do que está passando no PC. O Dery muda postura, olhar e gesto com a fala, no quarto e nas nuvens.
