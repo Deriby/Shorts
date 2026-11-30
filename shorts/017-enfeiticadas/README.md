@@ -6,7 +6,15 @@ Vídeo narrado em 16:9 baseado no roteiro em português do usuário. O pacote en
 
 A gravação original tem 14min20,06s. A edição encurta 118 pausas e preserva as falas e os respiros junto às frases. O tratamento reduz graves e médios-graves, realça a presença e controla os picos. O WAV tratado tem 13min02,31s, 48 kHz, PCM16 mono, −16,8 LUFS integrados e pico verdadeiro de −1,4 dBTP. [Baixar o WAV tratado](https://raw.githubusercontent.com/Deriby/Shorts/1fcb269b771b561238c0b001d5f8d45b1f74d7e8/midias/Enfeiticadas_Voz_Tratada.wav)
 
-## Enfeitiçadas · edição horizontal
+## Enfeitiçadas · revisão Filmora 16:9
+
+A revisão tem 13min02,50s em 1920 × 1080 a 24 fps, com 6min16s do filme em tela cheia e 14 ceninhas distribuídas ao longo do vídeo. A posição das janelas segue a fala e o Dery alterna novas atuações no quarto e nas nuvens. A pulseira aparece quando Billie a retira, em 1min32s. O tutorial de RPG aprovado continua em 4min14s. A voz tratada foi mantida.
+
+[Baixar o projeto Filmora revisado com mídias](https://codeload.github.com/Deriby/Shorts/zip/1634686da8d4dfc14a0b39ca4d14f5c03c18f1eb)
+
+Extraia o ZIP inteiro e execute `Abrir_no_Filmora.cmd` no Windows. Os vínculos, os controles e a decodificação das 134 mídias foram conferidos. A abertura no aplicativo Filmora está pendente.
+
+## Primeira edição horizontal
 
 O vídeo final tem 13min02,50s em 1920 × 1080 a 24 fps. O Dery alterna entre o quarto, o CRT e as nuvens do Massacote Tube. As janelas têm entradas e saídas em movimento. O projeto guarda voz, trilhas, efeitos, molduras e movimentos das janelas em faixas próprias.
 
