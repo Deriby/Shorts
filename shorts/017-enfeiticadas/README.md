@@ -2,6 +2,19 @@
 
 Vídeo narrado em 16:9 baseado no roteiro em português do usuário. O pacote enviado pelo Drive contém a gravação integral e o vídeo de referência *Disney’s Hexed Is a MESS*. [Pacote original](https://drive.google.com/file/d/1DUYRhf2eMTqKeYEZXIaJXZ5Oh5aZ9V8R/view?usp=sharing)
 
+## Teste de edição para retenção
+
+A montagem de 1min19,38s usa a voz original e 33 tomadas em 1080 × 1920 a 24 fps. O vídeo abre com Dery em uma atuação nova, passa pelo detalhe da pulseira e pelo bloqueio da magia com uma reação cômica, e muda de ritmo na revelação sobre Alice. O trecho de *Lilo & Stitch* usa cenas em movimento para mostrar a personalidade de Lilo, a reação de Nani e a relação entre os personagens antes de voltar à crítica.
+
+- [Baixar o MP4](https://raw.githubusercontent.com/Deriby/Shorts/447d6faf472cdee2d5503f00bd1cff1197f02fee/Enfeiticadas_Short_Teste_Retencao.mp4)
+- [Baixar o projeto Filmora com as mídias](https://raw.githubusercontent.com/Deriby/Shorts/447d6faf472cdee2d5503f00bd1cff1197f02fee/Enfeiticadas_Short_Teste_Retencao_Filmora.zip)
+
+A timeline tem seis faixas, 83 mídias e 49 clipes com keyframes de posição e escala. Os 25 efeitos sonoros estão em clipes próprios. Os títulos foram desenhados como PNGs com transparência. Extraia o ZIP inteiro no Windows e execute `Abrir_no_Filmora.cmd` para gerar o WFP com os vínculos locais. O MP4 e a religação do WFP foram conferidos. A abertura e a exportação no Filmora 14.9.3 aguardam teste no aplicativo.
+
+A montagem usa trechos dos trailers e dos clipes oficiais “Stand Back”, “Let's Ride”, “Who Is She?” e “Witch in Training”. [Clipes e trailers de Enfeitiçadas](https://www.rottentomatoes.com/m/hexed_2026/videos)
+
+A arte de conceito com Billie e Alice e os trechos de *Lilo & Stitch* vêm destas fontes. [Disney Animation](https://www.disneyanimation.com/process/visual-development/) · [Cenas da animação de 2002](https://clip.cafe/lilo-andamp-stitch-2002/) · [Clipes do live-action de 2025](https://www.rottentomatoes.com/m/lilo_and_stitch_2025/videos)
+
 ## Remontagem 9:16
 
 O Short tem 1min22,83s em 1080 × 1920 a 24 fps. Abre com “Cara, o que tá acontecendo com a Disney?” na voz original. A explicação da pulseira de Billie começa aos 5s. A crítica entra aos 45s, passa por *Lilo & Stitch* e volta ao conflito de *Enfeitiçadas* antes do encerramento. O Dery aparece de corpo inteiro nas nuvens aos 26s, 45s e 1min12s.
