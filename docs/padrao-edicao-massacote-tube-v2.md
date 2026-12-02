@@ -4,7 +4,7 @@
 
 O vídeo longo usa 16:9 e a estética cartoon, retrô e low poly do canal. Reaproveite os cenários, as poses, os gestos e a lógica das composições já desenvolvidas. Mantenha as tomadas do Dery sentado, as reações na cadeira e os planos do monitor no quarto original do Massacote. Use o loop vermelho das nuvens de *Enfeitiçadas* nas cenas do Dery em pé e nas composições com janelas fora do quarto.
 
-Enquadre o Dery com margem acima do boné e abaixo do rosto nos closes. Use o espaço do plano aberto para mostrar a mesa, o monitor e o cenário. Nas cenas em pé, coloque a janela ao lado do personagem e confira a separação também durante a entrada e a saída. Mantenha o Dery de corpo inteiro nesses planos.
+Enquadre o Dery com margem acima do boné e abaixo do rosto nos closes. Use o espaço do plano aberto para mostrar a mesa, o monitor e o cenário. Nas cenas em pé, preserve as proporções do modelo e mantenha os pés apoiados sobre a plataforma baixa de grama. Enquadre o Dery de corpo inteiro e centralize as falas diretas à câmera. Use o enquadramento lateral quando a cena tiver janela e confira a separação também durante a entrada e a saída. Dirija o olhar e o gesto para a mídia enquanto ela estiver visível. Reserve espaço para que as cartelas fiquem livres do personagem.
 
 ## Ritmo, atuação e pesquisa
 
