@@ -14,7 +14,7 @@ Os 28 GIFs ficam dentro da tela do CRT. Os tempos são da edição final e as fa
 | 03:36.875 | 03:39.958 | como voltar para casa e quanto mais elas | Lhama tentando passar pela cerca | [Caminandes: Gran Dillama · Blender Foundation](https://commons.wikimedia.org/wiki/File:Caminandes_-_Gran_Dillama_-_Blender_Foundation's_new_Open_Movie.webm) |
 | 04:13.666 | 04:16.916 | desenhados movimentos exagerados e varias | Traços elétricos sobre a animação | [Coffee Run · Blender Studio / Blender Foundation](https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm) |
 | 04:46.291 | 04:48.666 | antigo com graficos simples | Gamer de olhos arregalados | [V86](https://drive.google.com/file/d/15bpc_i9Kbq6RhoHL_FG6ya3UscH5_3hj/view) |
-| 05:14.416 | 05:17.416 | nao da tempo nem de respirar | A fachada cai em cima de Buster Keaton | [Steamboat Bill, Jr. (1928) · Buster Keaton / United Artists](https://commons.wikimedia.org/wiki/File:GIF_of_Buster_Keaton_in_%22Steamboat_Bill_Jr%22_1928.gif) |
+| 05:14.416 | 05:17.416 | nao da tempo nem de respirar | A fachada cai em cima de Buster Keaton | [Steamboat Bill, Jr. (1928) · Joseph Schenck e Buster Keaton, com direção de Charles Reisner](https://commons.wikimedia.org/wiki/File:GIF_of_Buster_Keaton_in_%22Steamboat_Bill_Jr%22_1928.gif) |
 | 05:47.250 | 05:49.750 | voando durante a noite sim | Voo de improviso | [WING IT! · Blender Studio / Blender Foundation](https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm) |
 | 06:00.166 | 06:03.916 | tambem temos o raul uma especie de cachorro lobisomem | Cachorro fantasiado | [V77](https://drive.google.com/file/d/1sYspfgxunQQvPnOilTj4dEYcIqeBRY07/view) |
 | 06:29.250 | 06:32.541 | aventura humor acao e personagens realmente | Cachorro ao volante | [V03](https://drive.google.com/file/d/1QOuDcMXSNmyUjAaqdtdphhVqSJ3eVFAh/view) |
@@ -23,7 +23,7 @@ Os 28 GIFs ficam dentro da tela do CRT. Os tempos são da edição final e as fa
 | 08:22.708 | 08:25.750 | transforma em uma obra prima a ilha esquecida | O sorriso desaparece | [V05](https://drive.google.com/file/d/12XibNRN4jQuWcy32gjzbLUVgKpTGnyYT/view) |
 | 08:47.916 | 08:51.666 | varias piadas as acontecendo o tempo inteiro e tudo | Pane no computador | [V56](https://drive.google.com/file/d/1PkITlOTZxEX6vUeVhJWzFyLd507dQK0D/view) |
 | 09:10.875 | 09:14.250 | publico entediado como se toda cena precisasse | Cachorro bocejando | [SecretDisc](https://commons.wikimedia.org/wiki/File:Yawn.gif) |
-| 09:47.625 | 09:50.250 | so precisa de espaco para respirar | Gato pisca e volta a relaxar | [Mariana Ruiz / LadyofHats](https://commons.wikimedia.org/wiki/File:Animatedkitty.gif) |
+| 09:47.625 | 09:50.250 | so precisa de espaco para respirar | Gato pisca e volta a relaxar | [Miranda](https://commons.wikimedia.org/wiki/File:Animatedkitty.gif) |
 | 10:10.166 | 10:13.833 | tivemos sim trailers cartazes entrevistas | Digitando em desespero | [V21](https://drive.google.com/file/d/1TRjxoQGDyWR0_CTQiAW76dnF3DQaLCLO/view) |
 | 10:37.666 | 10:40.875 | publico sentir vontade de assistir a esse filme | Olhar desconfiado de entrevista | [V96](https://drive.google.com/file/d/1_Xbdl5sG0tmS8LdRdSSGDlgUxt-rMhjB/view) |
 | 11:19.750 | 11:22.083 | sobre amizade e sobre o medo | Brinde de aprovação | [V87](https://drive.google.com/file/d/1VjB70ybgMXqDNIkTnUy5vkhuHl6XmK_F/view) |
@@ -37,8 +37,8 @@ Os 28 GIFs ficam dentro da tela do CRT. Os tempos são da edição final e as fa
 
 - Coffee Run · Blender Studio / Blender Foundation. CC BY 4.0. Recorte, ajuste de tela e conversão silenciosa em GIF. [Arquivo de origem](https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm)
 - Caminandes: Gran Dillama · Blender Foundation. CC BY-SA 3.0. Recorte, ajuste de tela e conversão silenciosa em GIF. [Arquivo de origem](https://commons.wikimedia.org/wiki/File:Caminandes_-_Gran_Dillama_-_Blender_Foundation's_new_Open_Movie.webm)
-- Steamboat Bill, Jr. (1928) · Buster Keaton / United Artists. domínio público. Recorte, ajuste de tela e conversão silenciosa em GIF. [Arquivo de origem](https://commons.wikimedia.org/wiki/File:GIF_of_Buster_Keaton_in_%22Steamboat_Bill_Jr%22_1928.gif)
-- Mariana Ruiz / LadyofHats. CC BY-SA 3.0. Recorte, ajuste de tela e conversão silenciosa em GIF. [Arquivo de origem](https://commons.wikimedia.org/wiki/File:Animatedkitty.gif)
+- Steamboat Bill, Jr. (1928) · Joseph Schenck e Buster Keaton, com direção de Charles Reisner. domínio público. Recorte, ajuste de tela e conversão silenciosa em GIF. [Arquivo de origem](https://commons.wikimedia.org/wiki/File:GIF_of_Buster_Keaton_in_%22Steamboat_Bill_Jr%22_1928.gif)
+- Miranda. CC BY-SA 3.0. Recorte, ajuste de tela e conversão silenciosa em GIF. [Arquivo de origem](https://commons.wikimedia.org/wiki/File:Animatedkitty.gif)
 - WING IT! · Blender Studio / Blender Foundation. CC BY 4.0. Recorte, ajuste de tela e conversão silenciosa em GIF. [Arquivo de origem](https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm)
 - SecretDisc. CC BY-SA 3.0. Recorte, ajuste de tela e conversão silenciosa em GIF. [Arquivo de origem](https://commons.wikimedia.org/wiki/File:Yawn.gif)
 
