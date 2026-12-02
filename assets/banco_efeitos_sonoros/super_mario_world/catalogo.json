@@ -1,0 +1,1413 @@
+{
+  "jogo": "Super Mario World",
+  "plataforma": "SNES",
+  "fonte": "https://drive.google.com/file/d/1QFT0PKx7sva3rUGB5Y8O5S7mV2MRXJAH/view",
+  "sha256_zip": "869643fa6868aa1a3c9f6ac67bb9cd4d6dfdaa65042833fe3ad2a6d3d6d4b9da",
+  "total": 78,
+  "efeitos": [
+    {
+      "id": "smw-1up",
+      "caminho": "arquivos/1up.wav",
+      "nome_original": "1up.wav",
+      "categoria": "recompensa",
+      "categorias": [
+        "recompensa",
+        "descoberta"
+      ],
+      "caracteristica": "Vinheta tonal ascendente",
+      "aplicacoes": "Pontuar uma recompensa, uma conclusão favorável ou a revelação de um resultado.",
+      "duracao_s": 0.465156,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -11.25,
+      "sha256": "9c3e485dfee37dada7452a68a251ab2e3b64e2caba95c53c8961e6268196aca1"
+    },
+    {
+      "id": "smw-blargg",
+      "caminho": "arquivos/blargg.wav",
+      "nome_original": "blargg.wav",
+      "categoria": "surpresa",
+      "categorias": [
+        "surpresa",
+        "comico"
+      ],
+      "caracteristica": "Rosnado grave e curto",
+      "aplicacoes": "Reação de desconforto, entrada de uma ameaça cômica ou comentário indignado.",
+      "duracao_s": 0.646156,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -8.5,
+      "sha256": "f8a89df0d6fb44ae86ae403eef535be537b11f78950273973e580dc1c160bea4"
+    },
+    {
+      "id": "smw-block-shatter",
+      "caminho": "arquivos/block-shatter.wav",
+      "nome_original": "block-shatter.wav",
+      "categoria": "impacto",
+      "categorias": [
+        "impacto",
+        "desaparecimento"
+      ],
+      "caracteristica": "Transiente quebradiço com cauda de fragmentos",
+      "aplicacoes": "Sincronizar com o quadro em que uma janela quebra ou um objeto se fragmenta.",
+      "duracao_s": 0.575438,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -15.68,
+      "sha256": "3cdfe4f88f2fa5a8c3c27331d787aa5938ef4ebf241ff515bbe4ea579588831b"
+    },
+    {
+      "id": "smw-boss-defeated",
+      "caminho": "arquivos/boss-defeated.wav",
+      "nome_original": "boss-defeated.wav",
+      "categoria": "recompensa",
+      "categorias": [
+        "recompensa",
+        "comico"
+      ],
+      "caracteristica": "Frase descendente de derrota",
+      "aplicacoes": "Encerrar um conflito ou pontuar uma vitória irônica com espaço para a cauda.",
+      "duracao_s": 2.592469,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -8.4,
+      "sha256": "29f6cc91b72f8fe3848ee79522d20d6a849c74f2561bc3d1bb550304fe8285cc"
+    },
+    {
+      "id": "smw-boss-fall",
+      "caminho": "arquivos/boss-fall.wav",
+      "nome_original": "boss-fall.wav",
+      "categoria": "desaparecimento",
+      "categorias": [
+        "desaparecimento",
+        "movimento"
+      ],
+      "caracteristica": "Queda tonal descendente",
+      "aplicacoes": "Acompanhar a saída para baixo, a perda de força ou a queda de um elemento.",
+      "duracao_s": 0.340656,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 15.0,
+      "pico_dbfs": -16.62,
+      "sha256": "7b3902f334a19cd964f8054320b1d539947e47059c581ebccb1fb64c8d0752f9"
+    },
+    {
+      "id": "smw-boss-hurt",
+      "caminho": "arquivos/boss-hurt.wav",
+      "nome_original": "boss-hurt.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Ataque áspero com resposta grave",
+      "aplicacoes": "Marcar uma pancada física ou reação exagerada com shake localizado.",
+      "duracao_s": 0.354687,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 5.0,
+      "pico_dbfs": -9.03,
+      "sha256": "79574aa6fb31ccda49d44ad1d81de56f59e3c534272ae9d32437ed99a7a99d25"
+    },
+    {
+      "id": "smw-boss-lava",
+      "caminho": "arquivos/boss-lava.wav",
+      "nome_original": "boss-lava.wav",
+      "categoria": "transformacao",
+      "categorias": [
+        "transformacao",
+        "desaparecimento"
+      ],
+      "caracteristica": "Borbulho grave com cauda",
+      "aplicacoes": "Acompanhar algo que derrete, some num poço ou vira uma massa cômica.",
+      "duracao_s": 0.847531,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 10.0,
+      "pico_dbfs": -5.84,
+      "sha256": "753a479e376422a407f68cca48eb2d12f0f23bf30d410624bd1127b14544849a"
+    },
+    {
+      "id": "smw-bullet-bill",
+      "caminho": "arquivos/bullet-bill.wav",
+      "nome_original": "bullet-bill.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "transicao"
+      ],
+      "caracteristica": "Disparo curto e granuloso",
+      "aplicacoes": "Lançar uma mídia para fora do quadro ou introduzir um whip rápido.",
+      "duracao_s": 0.448719,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -7.37,
+      "sha256": "a0b64a93d37c7ba244bf95c6f03b5d9fa3189e7c0f27a76a2eee50ee802d3a01"
+    },
+    {
+      "id": "smw-bump",
+      "caminho": "arquivos/bump.wav",
+      "nome_original": "bump.wav",
+      "categoria": "impacto",
+      "categorias": [
+        "impacto",
+        "comico"
+      ],
+      "caracteristica": "Batida seca e arredondada",
+      "aplicacoes": "Pontuar uma parada brusca, choque leve ou bloqueio de uma janela.",
+      "duracao_s": 0.045375,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -11.29,
+      "sha256": "5936bcd7b349fa68355fa2c408f491e931217157cd76e63880a4bc863aecb12a"
+    },
+    {
+      "id": "smw-cape-feather",
+      "caminho": "arquivos/cape-feather.wav",
+      "nome_original": "cape-feather.wav",
+      "categoria": "descoberta",
+      "categorias": [
+        "descoberta",
+        "transformacao"
+      ],
+      "caracteristica": "Brilho leve e ascendente",
+      "aplicacoes": "Revelar um item ou abrir uma camada visual com escala progressiva.",
+      "duracao_s": 1.000656,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -7.33,
+      "sha256": "bc03a4b767ac302dad238f712f9bbbc2f5464c4fc81b8d4308ade7373f145744"
+    },
+    {
+      "id": "smw-cape-fly-hurt",
+      "caminho": "arquivos/cape-fly-hurt.wav",
+      "nome_original": "cape-fly-hurt.wav",
+      "categoria": "erro",
+      "categorias": [
+        "erro",
+        "golpe"
+      ],
+      "caracteristica": "Interrupção áspera de um movimento",
+      "aplicacoes": "Sublinhar falha de uma ideia, colisão em pleno movimento ou voo interrompido.",
+      "duracao_s": 0.407969,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -11.77,
+      "sha256": "f204e93a01e947ddb1d343659e2ca98920397254d1746d02a1de18ecbdf91757"
+    },
+    {
+      "id": "smw-cape-fly",
+      "caminho": "arquivos/cape-fly.wav",
+      "nome_original": "cape-fly.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "transicao"
+      ],
+      "caracteristica": "Sopro rítmico ascendente",
+      "aplicacoes": "Apoiar uma subida, curva de câmera ou janela que passa de um cenário ao outro.",
+      "duracao_s": 0.448719,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -22.41,
+      "sha256": "ba9befcb3e87acb77cf4378c83617cf80cdceaa2ad3704ba880aa8de78e6f819"
+    },
+    {
+      "id": "smw-castle-scene-explosion",
+      "caminho": "arquivos/castle-scene-explosion.wav",
+      "nome_original": "castle-scene-explosion.wav",
+      "categoria": "impacto",
+      "categorias": [
+        "impacto",
+        "desaparecimento"
+      ],
+      "caracteristica": "Explosão com cauda prolongada",
+      "aplicacoes": "Quebra grande de composição ou colapso de um elemento com espaço na mixagem.",
+      "duracao_s": 0.986844,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 10.0,
+      "pico_dbfs": -4.56,
+      "sha256": "0762da6418623a981b2334091b7b895511161640258197666c80edf6f9e066ae"
+    },
+    {
+      "id": "smw-chargin-chuck-whistling",
+      "caminho": "arquivos/chargin-chuck-whistling.wav",
+      "nome_original": "chargin-chuck-whistling.wav",
+      "categoria": "surpresa",
+      "categorias": [
+        "surpresa",
+        "comico"
+      ],
+      "caracteristica": "Apito agudo reconhecível",
+      "aplicacoes": "Chamar a atenção no começo de uma interrupção ou advertência irônica.",
+      "duracao_s": 0.334281,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -19.85,
+      "sha256": "2456f4a5f1a64e116b40006f99e7cecb7972742fdf293ec634971ce2af4f4a49"
+    },
+    {
+      "id": "smw-checkpoint",
+      "caminho": "arquivos/checkpoint.wav",
+      "nome_original": "checkpoint.wav",
+      "categoria": "recompensa",
+      "categorias": [
+        "recompensa",
+        "interface"
+      ],
+      "caracteristica": "Confirmação breve em duas alturas",
+      "aplicacoes": "Marcar etapa concluída, avanço em comparação ou confirmação de escolha.",
+      "duracao_s": 0.78675,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -19.23,
+      "sha256": "e3a4ed56cebce584b6ed005cf76c683e592f03a3f2c4bdf84a17c5c9ec514efb"
+    },
+    {
+      "id": "smw-clap-pop",
+      "caminho": "arquivos/clap-pop.wav",
+      "nome_original": "clap-pop.wav",
+      "categoria": "aparecimento",
+      "categorias": [
+        "aparecimento",
+        "interface"
+      ],
+      "caracteristica": "Pop percussivo de ataque imediato",
+      "aplicacoes": "Abrir uma janela ou chamar um ícone no primeiro quadro em que entra.",
+      "duracao_s": 0.336689,
+      "taxa_hz": 44100,
+      "canais": 2,
+      "ataque_ms": 64.85,
+      "pico_dbfs": -6.86,
+      "sha256": "cdd8ca6360be2451c557a874d7b22348ca02c6cec627972ab178b0717854c597"
+    },
+    {
+      "id": "smw-coin",
+      "caminho": "arquivos/coin.wav",
+      "nome_original": "coin.wav",
+      "categoria": "recompensa",
+      "categorias": [
+        "recompensa",
+        "interface"
+      ],
+      "caracteristica": "Bipe brilhante curto",
+      "aplicacoes": "Confirmar um dado ou dar precisão a um pequeno acerto visual.",
+      "duracao_s": 0.384469,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -15.73,
+      "sha256": "9c115ecee7d1621800fa2e9e41aa3fe3dfa78a2ac3ced685488ef2083f49ab56"
+    },
+    {
+      "id": "smw-correct",
+      "caminho": "arquivos/correct.wav",
+      "nome_original": "correct.wav",
+      "categoria": "interface",
+      "categorias": [
+        "interface",
+        "recompensa"
+      ],
+      "caracteristica": "Sinal de confirmação claro",
+      "aplicacoes": "Marcar resposta correta, comparação confirmada ou opção selecionada.",
+      "duracao_s": 0.384406,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -17.51,
+      "sha256": "06e7be6d8b20e83e5a3ecb7cf01fe4bf93a7c1b48c4b52c760bb8d577172930d"
+    },
+    {
+      "id": "smw-door",
+      "caminho": "arquivos/door.wav",
+      "nome_original": "door.wav",
+      "categoria": "transicao",
+      "categorias": [
+        "transicao",
+        "interface"
+      ],
+      "caracteristica": "Abertura mecânica com ataque definido",
+      "aplicacoes": "Abrir uma janela grande, entrar pelo monitor ou passar por uma porta.",
+      "duracao_s": 0.978219,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -12.2,
+      "sha256": "827c00b85580d5e70fbedc0fb9dd1173029a4f7f2c64cdcba9724dfbacc2b99f"
+    },
+    {
+      "id": "smw-dragon-coin",
+      "caminho": "arquivos/dragon-coin.wav",
+      "nome_original": "dragon-coin.wav",
+      "categoria": "descoberta",
+      "categorias": [
+        "descoberta",
+        "recompensa"
+      ],
+      "caracteristica": "Toque agudo com resolução tonal",
+      "aplicacoes": "Sublinhar pista encontrada ou revelação de um detalhe.",
+      "duracao_s": 0.319344,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -12.03,
+      "sha256": "f53787bc7f66b317132cdc5c2e9387764ff711266baab02b58137e9c3f4e5463"
+    },
+    {
+      "id": "smw-dry-bones",
+      "caminho": "arquivos/dry-bones.wav",
+      "nome_original": "dry-bones.wav",
+      "categoria": "impacto",
+      "categorias": [
+        "impacto",
+        "comico"
+      ],
+      "caracteristica": "Estalo seco parecido com chocalho",
+      "aplicacoes": "Pontuar objeto desmontando ou reação de esqueleto depois de uma piada.",
+      "duracao_s": 0.341031,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -16.01,
+      "sha256": "41d3a11d59dc0733fc6a60059e4ac20bed2d9dfbb5ecf2e8091b4a8e1d178ff5"
+    },
+    {
+      "id": "smw-engine",
+      "caminho": "arquivos/engine.wav",
+      "nome_original": "engine.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "transicao"
+      ],
+      "caracteristica": "Textura mecânica com sustentação",
+      "aplicacoes": "Acompanhar aceleração de câmera ou deslocamento prolongado, com corte musical.",
+      "duracao_s": 0.151062,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -17.66,
+      "sha256": "3a62975bc5bea8f62bc89f8a69a0a1648afabb04d396b88ae5cf2d0b0e9edae0"
+    },
+    {
+      "id": "smw-fireball",
+      "caminho": "arquivos/fireball.wav",
+      "nome_original": "fireball.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "golpe"
+      ],
+      "caracteristica": "Disparo rápido com cauda curta",
+      "aplicacoes": "Expulsar um cartão, lançar informação ou sincronizar um projétil.",
+      "duracao_s": 0.071125,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -11.56,
+      "sha256": "e5a8ad7ac6366526efe623b1c802234f91b45d386a337bafaa61d89a6bd3e283"
+    },
+    {
+      "id": "smw-firework-explode",
+      "caminho": "arquivos/firework-explode.wav",
+      "nome_original": "firework-explode.wav",
+      "categoria": "impacto",
+      "categorias": [
+        "impacto",
+        "surpresa"
+      ],
+      "caracteristica": "Estouro brilhante e aberto",
+      "aplicacoes": "Pontuar uma grande entrada ou explosão visual de escala.",
+      "duracao_s": 1.669219,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -10.92,
+      "sha256": "fb5562c5f7f7276f880153341ef3de35ef5d4f3358b20803c957c3e45ae61f4f"
+    },
+    {
+      "id": "smw-firework-whistle",
+      "caminho": "arquivos/firework-whistle.wav",
+      "nome_original": "firework-whistle.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "surpresa"
+      ],
+      "caracteristica": "Assobio que sobe de altura",
+      "aplicacoes": "Antecipar um lançamento, um zoom rápido ou uma revelação antes do impacto.",
+      "duracao_s": 0.671594,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 15.0,
+      "pico_dbfs": -25.06,
+      "sha256": "ebe448c4fe8378eb2a840dfb6a2c273d2d57b27a5229d9f223aa78c6f25925bd"
+    },
+    {
+      "id": "smw-flames",
+      "caminho": "arquivos/flames.wav",
+      "nome_original": "flames.wav",
+      "categoria": "transformacao",
+      "categorias": [
+        "transformacao",
+        "movimento"
+      ],
+      "caracteristica": "Ruído crepitante que se alarga",
+      "aplicacoes": "Acompanhar transformação, fogo ou um cartão ficando fora de controle.",
+      "duracao_s": 0.842156,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -16.57,
+      "sha256": "719894a772b34ba0ddcda86ef77a912f15416bb5eae1c9e3c07724e023860690"
+    },
+    {
+      "id": "smw-hurry-up",
+      "caminho": "arquivos/hurry-up.wav",
+      "nome_original": "hurry-up.wav",
+      "categoria": "surpresa",
+      "categorias": [
+        "surpresa",
+        "comico"
+      ],
+      "caracteristica": "Vinheta rápida de urgência",
+      "aplicacoes": "Fazer uma contagem acelerar ou interromper a fala num momento cômico.",
+      "duracao_s": 1.963875,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 5.0,
+      "pico_dbfs": -9.48,
+      "sha256": "e1990f73fac99022c42f8d148df0ce51d4373c841d6b4c7ffad27fd3622b37df"
+    },
+    {
+      "id": "smw-incorrect",
+      "caminho": "arquivos/incorrect.wav",
+      "nome_original": "incorrect.wav",
+      "categoria": "erro",
+      "categorias": [
+        "erro",
+        "interface"
+      ],
+      "caracteristica": "Resposta negativa seca",
+      "aplicacoes": "Sinalizar hipótese errada, operação rejeitada ou resposta sarcástica.",
+      "duracao_s": 0.26025,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -13.51,
+      "sha256": "b52870380b0dad14508bfd33d1491cd36489553c48319f9ef534c5b192d160dd"
+    },
+    {
+      "id": "smw-iris-out",
+      "caminho": "arquivos/iris-out.wav",
+      "nome_original": "iris-out.wav",
+      "categoria": "desaparecimento",
+      "categorias": [
+        "desaparecimento",
+        "transicao"
+      ],
+      "caracteristica": "Fechamento tonal em curva",
+      "aplicacoes": "Fechar uma janela, encolher um elemento ou passar por um fechamento de íris.",
+      "duracao_s": 0.780771,
+      "taxa_hz": 44100,
+      "canais": 2,
+      "ataque_ms": 9.98,
+      "pico_dbfs": -19.99,
+      "sha256": "67842a27ca208f10f579354a3586dedfee8c758bd3b2f66caba61b4300257ee7"
+    },
+    {
+      "id": "smw-item-past-goal",
+      "caminho": "arquivos/item-past-goal.wav",
+      "nome_original": "item-past-goal.wav",
+      "categoria": "recompensa",
+      "categorias": [
+        "recompensa",
+        "descoberta"
+      ],
+      "caracteristica": "Resposta tonal de bônus",
+      "aplicacoes": "Pontuar a descoberta de exceção ou recompensa inesperada.",
+      "duracao_s": 1.143469,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -11.02,
+      "sha256": "86b24d421d264e1f95f112f89dbeec90614f61880e5aaa5bcd6e39a7cbbc1c69"
+    },
+    {
+      "id": "smw-item-reserve",
+      "caminho": "arquivos/item-reserve.wav",
+      "nome_original": "item-reserve.wav",
+      "categoria": "interface",
+      "categorias": [
+        "interface",
+        "recompensa"
+      ],
+      "caracteristica": "Bipe de guarda de item",
+      "aplicacoes": "Guardar um elemento num inventário visual ou registrar uma informação.",
+      "duracao_s": 0.484625,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -16.88,
+      "sha256": "332e8a8112ada04366ab72f4bd0716337c223212bab50e0fec01e29d61bec08c"
+    },
+    {
+      "id": "smw-jump",
+      "caminho": "arquivos/jump.wav",
+      "nome_original": "jump.wav",
+      "categoria": "pulo",
+      "categorias": [
+        "pulo",
+        "movimento"
+      ],
+      "caracteristica": "Glissando ascendente curto",
+      "aplicacoes": "Iniciar um pulo, bounce ou subida rápida de texto.",
+      "duracao_s": 0.301438,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -16.07,
+      "sha256": "725f64668ae10ee2e1578f03814b8f751f891a7cf37b4dd2fb3b833039bb2711"
+    },
+    {
+      "id": "smw-keyhole",
+      "caminho": "arquivos/keyhole.wav",
+      "nome_original": "keyhole.wav",
+      "categoria": "descoberta",
+      "categorias": [
+        "descoberta",
+        "transicao"
+      ],
+      "caracteristica": "Figura tonal que resolve",
+      "aplicacoes": "Revelar um acesso escondido, atravessar um portal ou abrir uma pista.",
+      "duracao_s": 2.072031,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -17.37,
+      "sha256": "80e2f7a5f74643b4b2defc7ce5e2ff49b4675313c610d39e647eb504974c4abc"
+    },
+    {
+      "id": "smw-kick1",
+      "caminho": "arquivos/kick1.wav",
+      "nome_original": "kick1.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Variação 1 de pancada curta",
+      "aplicacoes": "Marcar o contato de um golpe ou rebote. Alternar a intensidade com a escala do impacto para evitar repetir a mesma batida.",
+      "duracao_s": 0.09125,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.63,
+      "sha256": "a31054438ebe112cf9252a2b7ce4d01c0402ef7c4ff803ce0670e9762f926905"
+    },
+    {
+      "id": "smw-kick2",
+      "caminho": "arquivos/kick2.wav",
+      "nome_original": "kick2.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Variação 2 de pancada curta",
+      "aplicacoes": "Marcar o contato de um golpe ou rebote. Alternar a intensidade com a escala do impacto para evitar repetir a mesma batida.",
+      "duracao_s": 0.091063,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.65,
+      "sha256": "c2abae55d621030cb76ff6a81522e7c2a1c2ca0965dab0c6a07fbfbe035a095a"
+    },
+    {
+      "id": "smw-kick3",
+      "caminho": "arquivos/kick3.wav",
+      "nome_original": "kick3.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Variação 3 de pancada curta",
+      "aplicacoes": "Marcar o contato de um golpe ou rebote. Alternar a intensidade com a escala do impacto para evitar repetir a mesma batida.",
+      "duracao_s": 0.091063,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.61,
+      "sha256": "05d65a998febbf222200e902d39b646f251407686555b229e0650e2fa6de395c"
+    },
+    {
+      "id": "smw-kick4",
+      "caminho": "arquivos/kick4.wav",
+      "nome_original": "kick4.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Variação 4 de pancada curta",
+      "aplicacoes": "Marcar o contato de um golpe ou rebote. Alternar a intensidade com a escala do impacto para evitar repetir a mesma batida.",
+      "duracao_s": 0.091063,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.81,
+      "sha256": "b2cb3b8581a152b4b2f59b616e54b4f3f4289398bb9ab08483bf5eaa01e60493"
+    },
+    {
+      "id": "smw-kick5",
+      "caminho": "arquivos/kick5.wav",
+      "nome_original": "kick5.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Variação 5 de pancada curta",
+      "aplicacoes": "Marcar o contato de um golpe ou rebote. Alternar a intensidade com a escala do impacto para evitar repetir a mesma batida.",
+      "duracao_s": 0.091813,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.87,
+      "sha256": "7b3a4e0bd4914de3f864a1795f6e929a3a50f3ee628d0f0a18442fa9a075c691"
+    },
+    {
+      "id": "smw-kick6",
+      "caminho": "arquivos/kick6.wav",
+      "nome_original": "kick6.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Variação 6 de pancada curta",
+      "aplicacoes": "Marcar o contato de um golpe ou rebote. Alternar a intensidade com a escala do impacto para evitar repetir a mesma batida.",
+      "duracao_s": 0.09125,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.74,
+      "sha256": "25c9e07f8db361af591436d7176a14185a866926d8e9d3c490800a2ed5d8456d"
+    },
+    {
+      "id": "smw-kick7",
+      "caminho": "arquivos/kick7.wav",
+      "nome_original": "kick7.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Variação 7 de pancada curta",
+      "aplicacoes": "Marcar o contato de um golpe ou rebote. Alternar a intensidade com a escala do impacto para evitar repetir a mesma batida.",
+      "duracao_s": 0.091531,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.6,
+      "sha256": "572d8162fc045f29d1da9e448bc116c0b50efd60769d617ac2da762cbc95fbd3"
+    },
+    {
+      "id": "smw-kick8",
+      "caminho": "arquivos/kick8.wav",
+      "nome_original": "kick8.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Variação 8 de pancada curta",
+      "aplicacoes": "Marcar o contato de um golpe ou rebote. Alternar a intensidade com a escala do impacto para evitar repetir a mesma batida.",
+      "duracao_s": 0.09125,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.59,
+      "sha256": "f676d7b001e26dcb4a6e070e69bf7a952e34e7d3a0b982048d3b6f3e43cc88f7"
+    },
+    {
+      "id": "smw-magikoopa-magic",
+      "caminho": "arquivos/magikoopa-magic.wav",
+      "nome_original": "magikoopa-magic.wav",
+      "categoria": "transformacao",
+      "categorias": [
+        "transformacao",
+        "surpresa"
+      ],
+      "caracteristica": "Timbre mágico de ataque agudo",
+      "aplicacoes": "Recolorir, trocar forma ou provocar uma mudança de estado no quadro.",
+      "duracao_s": 0.646906,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.6,
+      "sha256": "e03034d165c065317deb41cf98f94493e5ec81dacf1ba5e6b77a8dbb2712a0ed"
+    },
+    {
+      "id": "smw-map-castle-destroy",
+      "caminho": "arquivos/map-castle-destroy.wav",
+      "nome_original": "map-castle-destroy.wav",
+      "categoria": "impacto",
+      "categorias": [
+        "impacto",
+        "desaparecimento"
+      ],
+      "caracteristica": "Quebra com sensação de desfecho",
+      "aplicacoes": "Marcar derrubada de uma hipótese ou objeto desmontando com impacto.",
+      "duracao_s": 0.866031,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -8.3,
+      "sha256": "a09a284d6277e08eab42b3c73f0e66adebde791bb3e8797222e905d519b589c5"
+    },
+    {
+      "id": "smw-map-move",
+      "caminho": "arquivos/map-move.wav",
+      "nome_original": "map-move.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "interface"
+      ],
+      "caracteristica": "Passos tonais curtos",
+      "aplicacoes": "Navegar por mapa, percorrer uma sequência de cards ou mudar foco.",
+      "duracao_s": 0.091531,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -20.62,
+      "sha256": "95f85731566c179c61c96faad6ac72993ed0a55929a8120fb19b3eb6500af664"
+    },
+    {
+      "id": "smw-map-path-unlock",
+      "caminho": "arquivos/map-path-unlock.wav",
+      "nome_original": "map-path-unlock.wav",
+      "categoria": "descoberta",
+      "categorias": [
+        "descoberta",
+        "recompensa"
+      ],
+      "caracteristica": "Frase ascendente de desbloqueio",
+      "aplicacoes": "Entrar em um novo tópico, revelar caminho ou ligar etapas.",
+      "duracao_s": 0.534719,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -15.43,
+      "sha256": "eb033a0fd53f612138869071baa232645e28e39aad6d7984372ed8178baeb752"
+    },
+    {
+      "id": "smw-map-switch-palace-spread",
+      "caminho": "arquivos/map-switch-palace-spread.wav",
+      "nome_original": "map-switch-palace-spread.wav",
+      "categoria": "transformacao",
+      "categorias": [
+        "transformacao",
+        "descoberta"
+      ],
+      "caracteristica": "Motivo que se espalha em série",
+      "aplicacoes": "Fazer elementos se multiplicarem ou mostrar uma informação se ampliando.",
+      "duracao_s": 0.852969,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -14.32,
+      "sha256": "d11d0eb0b08eb8390c340536274bbd9e2241af213f71e0ca1fadd1fd9d369d81"
+    },
+    {
+      "id": "smw-message-box",
+      "caminho": "arquivos/message-box.wav",
+      "nome_original": "message-box.wav",
+      "categoria": "aparecimento",
+      "categorias": [
+        "aparecimento",
+        "interface"
+      ],
+      "caracteristica": "Abertura tonal de caixa de mensagem",
+      "aplicacoes": "Exibir uma janela de texto ou uma informação revelada pelo computador.",
+      "duracao_s": 0.741875,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -18.39,
+      "sha256": "756bd62a3c07ca5f17bfdc1a9f4b762df72f9067a75d7cb0816091b6da16f013"
+    },
+    {
+      "id": "smw-p-balloon",
+      "caminho": "arquivos/p-balloon.wav",
+      "nome_original": "p-balloon.wav",
+      "categoria": "transformacao",
+      "categorias": [
+        "transformacao",
+        "comico"
+      ],
+      "caracteristica": "Inflação com curva de altura",
+      "aplicacoes": "Aumentar escala de um objeto de forma engraçada ou inflar um argumento.",
+      "duracao_s": 0.667094,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -16.55,
+      "sha256": "a90e3ceb4c52306ef4aa325dc9d30060d18f063c16ac6e116e37dbdd695b2b2c"
+    },
+    {
+      "id": "smw-p-switch-runout",
+      "caminho": "arquivos/p-switch-runout.wav",
+      "nome_original": "p-switch-runout.wav",
+      "categoria": "erro",
+      "categorias": [
+        "erro",
+        "desaparecimento"
+      ],
+      "caracteristica": "Aviso final de temporizador",
+      "aplicacoes": "Encerrar contagem, expirar oportunidade ou mostrar um elemento desaparecendo.",
+      "duracao_s": 0.867531,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -14.22,
+      "sha256": "4f4fcbe5ba7f376c683c51374431a579c1a24de9e74043ce4b595cb8ad778482"
+    },
+    {
+      "id": "smw-p-switch",
+      "caminho": "arquivos/p-switch.wav",
+      "nome_original": "p-switch.wav",
+      "categoria": "interface",
+      "categorias": [
+        "interface",
+        "transformacao"
+      ],
+      "caracteristica": "Ativação marcada e rítmica",
+      "aplicacoes": "Acionar botão, trocar estado de uma tela ou iniciar contagem.",
+      "duracao_s": 0.231094,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -20.21,
+      "sha256": "e365ec270640d7e9b06faa77e988df614cfc2674f87a6cb7ec3b30e8c07b43b5"
+    },
+    {
+      "id": "smw-pause",
+      "caminho": "arquivos/pause.wav",
+      "nome_original": "pause.wav",
+      "categoria": "interface",
+      "categorias": [
+        "interface",
+        "comico"
+      ],
+      "caracteristica": "Sinal imediato de pausa",
+      "aplicacoes": "Congelar uma reação, inserir pausa seca ou mostrar um painel interrompido.",
+      "duracao_s": 0.532469,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -11.07,
+      "sha256": "38b70e0297d56163ed753336c4003b7c32991a344dd41f1c823f88ef3897cf9a"
+    },
+    {
+      "id": "smw-peach-help",
+      "caminho": "arquivos/peach-help.wav",
+      "nome_original": "peach-help.wav",
+      "categoria": "surpresa",
+      "categorias": [
+        "surpresa",
+        "comico"
+      ],
+      "caracteristica": "Chamado agudo sintetizado",
+      "aplicacoes": "Interromper em tom de pedido de ajuda ou dar voz curta a um objeto.",
+      "duracao_s": 0.96025,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -17.84,
+      "sha256": "6ae800e78dcbc2128be54104a97a8ab5763d963c6fbe58da9e46164b3c03e4bf"
+    },
+    {
+      "id": "smw-pipe-power-down",
+      "caminho": "arquivos/pipe-power-down.wav",
+      "nome_original": "pipe-power-down.wav",
+      "categoria": "transicao",
+      "categorias": [
+        "transicao",
+        "desaparecimento"
+      ],
+      "caracteristica": "Glissando descendente com caráter de cano",
+      "aplicacoes": "Fazer uma imagem cair, reduzir tamanho ou sair por um portal.",
+      "duracao_s": 0.649906,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -8.72,
+      "sha256": "55a7ea5767e67aa252105f2e9734b6208daa2ef1a5927c2f29fa01e3fbd16883"
+    },
+    {
+      "id": "smw-podoboo",
+      "caminho": "arquivos/podoboo.wav",
+      "nome_original": "podoboo.wav",
+      "categoria": "pulo",
+      "categorias": [
+        "pulo",
+        "movimento"
+      ],
+      "caracteristica": "Ataque curto com salto de altura",
+      "aplicacoes": "Sincronizar uma aparição em arco ou um objeto saltando do rodapé.",
+      "duracao_s": 0.098562,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -20.5,
+      "sha256": "e8ad0366d9ffb5c1892e29628e282de88da715e9ea01b89c141c153f6634f109"
+    },
+    {
+      "id": "smw-power-up",
+      "caminho": "arquivos/power-up.wav",
+      "nome_original": "power-up.wav",
+      "categoria": "transformacao",
+      "categorias": [
+        "transformacao",
+        "recompensa"
+      ],
+      "caracteristica": "Arpejo ascendente de energização",
+      "aplicacoes": "Aumentar a escala de uma revelação ou animar um ganho de força.",
+      "duracao_s": 0.837,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.76,
+      "sha256": "a8cd8e3787f4420536622f1a8ace948af2098b7c879786f0979d41b6b8b3329c"
+    },
+    {
+      "id": "smw-quake",
+      "caminho": "arquivos/quake.wav",
+      "nome_original": "quake.wav",
+      "categoria": "impacto",
+      "categorias": [
+        "impacto",
+        "surpresa"
+      ],
+      "caracteristica": "Pulso grave e tremulante",
+      "aplicacoes": "Ligar shake localizado a um choque grande sem cobrir a voz.",
+      "duracao_s": 1.700063,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -8.07,
+      "sha256": "a665cd31e72a71d2e44177a214e1600ed3c95f5632925d8edd2a28aee74c36dd"
+    },
+    {
+      "id": "smw-reserve-drop",
+      "caminho": "arquivos/reserve-drop.wav",
+      "nome_original": "reserve-drop.wav",
+      "categoria": "desaparecimento",
+      "categorias": [
+        "desaparecimento",
+        "movimento"
+      ],
+      "caracteristica": "Queda curta e reconhecível",
+      "aplicacoes": "Soltar item de uma barra, derrubar um cartão ou fechar painel por baixo.",
+      "duracao_s": 0.806937,
+      "taxa_hz": 32000,
+      "canais": 2,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.96,
+      "sha256": "bafddfebffd3d01bb9f4b79e5a1c14c37532df31e65cb087f28274de75524252"
+    },
+    {
+      "id": "smw-score-tally-end",
+      "caminho": "arquivos/score-tally-end.wav",
+      "nome_original": "score-tally-end.wav",
+      "categoria": "recompensa",
+      "categorias": [
+        "recompensa",
+        "interface"
+      ],
+      "caracteristica": "Resolução de placar",
+      "aplicacoes": "Fechar comparação, destacar pontuação final ou concluir um gráfico.",
+      "duracao_s": 0.329813,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -10.26,
+      "sha256": "391e5750a831eaa2e3b899509758487a8a87febb89a307042137d49bb81a816a"
+    },
+    {
+      "id": "smw-score-tally-loop",
+      "caminho": "arquivos/score-tally-loop.wav",
+      "nome_original": "score-tally-loop.wav",
+      "categoria": "interface",
+      "categorias": [
+        "interface",
+        "movimento"
+      ],
+      "caracteristica": "Pulsos periódicos de contagem",
+      "aplicacoes": "Acompanhar contagem com repetição só enquanto os números mudarem.",
+      "duracao_s": 0.053281,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -28.34,
+      "sha256": "046772156729f787adddba3a307c54928f776f7dae649d1071e1b97fc7c9cb4c"
+    },
+    {
+      "id": "smw-score-tally-start",
+      "caminho": "arquivos/score-tally-start.wav",
+      "nome_original": "score-tally-start.wav",
+      "categoria": "interface",
+      "categorias": [
+        "interface",
+        "aparecimento"
+      ],
+      "caracteristica": "Ataque de início de contagem",
+      "aplicacoes": "Abrir um placar ou ativar um comparativo.",
+      "duracao_s": 0.237656,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -10.26,
+      "sha256": "0479eb38f0e388660518f709d0496b95f75772b571673f72f0ec3adf9d1c9803"
+    },
+    {
+      "id": "smw-screen-scroll",
+      "caminho": "arquivos/screen-scroll.wav",
+      "nome_original": "screen-scroll.wav",
+      "categoria": "transicao",
+      "categorias": [
+        "transicao",
+        "movimento"
+      ],
+      "caracteristica": "Varredura curta e granular",
+      "aplicacoes": "Sincronizar slide horizontal ou mudança de tela do computador.",
+      "duracao_s": 0.425906,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -12.26,
+      "sha256": "2ad1e3e5bb0d86dcedce5caf9e08fec2da942940b6e7876224770b2fda43fca7"
+    },
+    {
+      "id": "smw-spin-recoil",
+      "caminho": "arquivos/spin-recoil.wav",
+      "nome_original": "spin-recoil.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "golpe"
+      ],
+      "caracteristica": "Giro com retorno seco",
+      "aplicacoes": "Animar recoil depois de uma batida ou retrocesso de uma janela.",
+      "duracao_s": 0.388875,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -6.5,
+      "sha256": "0c6e4f0933967834ce9ab922f486512bb8c07e4011deca65b93d0f8f4768abd1"
+    },
+    {
+      "id": "smw-spin-stomp",
+      "caminho": "arquivos/spin-stomp.wav",
+      "nome_original": "spin-stomp.wav",
+      "categoria": "golpe",
+      "categorias": [
+        "golpe",
+        "impacto"
+      ],
+      "caracteristica": "Pancada giratória de ataque curto",
+      "aplicacoes": "Pontuar aterrissagem forte, golpe ou shake de um objeto atingido.",
+      "duracao_s": 0.505594,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -8.73,
+      "sha256": "af911f6dcda0652777764849107cc0e668ebd290373401440404b0ffab0a18b6"
+    },
+    {
+      "id": "smw-spin",
+      "caminho": "arquivos/spin.wav",
+      "nome_original": "spin.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "transicao"
+      ],
+      "caracteristica": "Sopro giratório curto",
+      "aplicacoes": "Acompanhar uma rotação rápida, recuo de cartão ou mudança lateral.",
+      "duracao_s": 0.422219,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -12.64,
+      "sha256": "ba4e65ac63a50c170a670300be2826ea46c06901e9fab55538b0564b466e0d4f"
+    },
+    {
+      "id": "smw-spring",
+      "caminho": "arquivos/spring.wav",
+      "nome_original": "spring.wav",
+      "categoria": "pulo",
+      "categorias": [
+        "pulo",
+        "comico"
+      ],
+      "caracteristica": "Mola com subida tonal elástica",
+      "aplicacoes": "Casar com o primeiro ponto de contato de um bounce ou salto cômico.",
+      "duracao_s": 0.641656,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -12.18,
+      "sha256": "b56ddf906c997f5e69def079a855d5ff59aa6876bef32d22ffd349bf4ecc44d3"
+    },
+    {
+      "id": "smw-sprout-vine",
+      "caminho": "arquivos/sprout-vine.wav",
+      "nome_original": "sprout-vine.wav",
+      "categoria": "transformacao",
+      "categorias": [
+        "transformacao",
+        "aparecimento"
+      ],
+      "caracteristica": "Crescimento tonal mais contínuo",
+      "aplicacoes": "Revelar barra de escala, vindimar uma seta ou fazer elemento crescer.",
+      "duracao_s": 0.70075,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -12.6,
+      "sha256": "1094fa32a707990e21d5d1d717814101886316b29ad4c3b8caad7f91fbd62cb1"
+    },
+    {
+      "id": "smw-sprout",
+      "caminho": "arquivos/sprout.wav",
+      "nome_original": "sprout.wav",
+      "categoria": "aparecimento",
+      "categorias": [
+        "aparecimento",
+        "descoberta"
+      ],
+      "caracteristica": "Abertura pequena com subida de altura",
+      "aplicacoes": "Marcar elemento que brota ou etiqueta que aparece com suavidade.",
+      "duracao_s": 0.429281,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -12.61,
+      "sha256": "25bb52181cf8bcdc0b29301fcff7607eb0a16f38302d16c75ee268cd6a765e84"
+    },
+    {
+      "id": "smw-swim",
+      "caminho": "arquivos/swim.wav",
+      "nome_original": "swim.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "comico"
+      ],
+      "caracteristica": "Gesto ondulante curto",
+      "aplicacoes": "Acompanhar deslizamento gracioso ou movimento que patina de propósito.",
+      "duracao_s": 0.284187,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -16.81,
+      "sha256": "c9d8c5726f0a579fa5505537e71f2c7912592d459efdfab8bafccc04847ef42c"
+    },
+    {
+      "id": "smw-swooper",
+      "caminho": "arquivos/swooper.wav",
+      "nome_original": "swooper.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "transicao"
+      ],
+      "caracteristica": "Passagem curta em curva",
+      "aplicacoes": "Acompanhar um objeto cruzando a lente ou uma janela atravessando o quadro.",
+      "duracao_s": 0.28675,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -20.27,
+      "sha256": "0689648fc9cf8d7924bf0d9633cf3137613321a6438ca8d0eccebdc4be220cb4"
+    },
+    {
+      "id": "smw-thunder",
+      "caminho": "arquivos/thunder.wav",
+      "nome_original": "thunder.wav",
+      "categoria": "impacto",
+      "categorias": [
+        "impacto",
+        "surpresa"
+      ],
+      "caracteristica": "Estouro grave com cauda",
+      "aplicacoes": "Dar peso a uma revelação, um trovão visual ou uma aparição repentina.",
+      "duracao_s": 2.18375,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -8.61,
+      "sha256": "4668085750343d8d09256aa0ab9ee36b4a1d1cb21cd940eff7e76f515c9b2db4"
+    },
+    {
+      "id": "smw-unused-sound",
+      "caminho": "arquivos/unused-sound.wav",
+      "nome_original": "unused-sound.wav",
+      "categoria": "surpresa",
+      "categorias": [
+        "surpresa",
+        "comico"
+      ],
+      "caracteristica": "Sinal curto incomum sem contexto original confirmado",
+      "aplicacoes": "Reservar para reação estranha ou quebra de padrão após ouvir no contexto.",
+      "duracao_s": 0.508844,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -12.09,
+      "sha256": "16fa1b4fc2fb81bcc78bca048e63adb204b40b15da434f0e1008771727e4b108"
+    },
+    {
+      "id": "smw-yoshi-gulp",
+      "caminho": "arquivos/yoshi-gulp.wav",
+      "nome_original": "yoshi-gulp.wav",
+      "categoria": "comico",
+      "categorias": [
+        "comico",
+        "desaparecimento"
+      ],
+      "caracteristica": "Engolida curta e marcada",
+      "aplicacoes": "Fazer elemento desaparecer como se tivesse sido engolido.",
+      "duracao_s": 0.472656,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -9.7,
+      "sha256": "e42533f2df20782d4733844032bcd8c1cfb031304bf836ba9bba0c97034532cc"
+    },
+    {
+      "id": "smw-yoshi-hatch",
+      "caminho": "arquivos/yoshi-hatch.wav",
+      "nome_original": "yoshi-hatch.wav",
+      "categoria": "aparecimento",
+      "categorias": [
+        "aparecimento",
+        "descoberta"
+      ],
+      "caracteristica": "Quebra seguida de nascimento tonal",
+      "aplicacoes": "Revelar item, personagem ou informação saindo de uma moldura.",
+      "duracao_s": 0.480125,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -15.27,
+      "sha256": "31d727dc2163de64e21e26ae42990f451a56f5c020be31bb79aa02cc5f44bba5"
+    },
+    {
+      "id": "smw-yoshi-lose",
+      "caminho": "arquivos/yoshi-lose.wav",
+      "nome_original": "yoshi-lose.wav",
+      "categoria": "erro",
+      "categorias": [
+        "erro",
+        "comico"
+      ],
+      "caracteristica": "Resposta de perda com curva brusca",
+      "aplicacoes": "Sublinhar perda de controle, erro ou frustração cômica.",
+      "duracao_s": 0.175313,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -21.58,
+      "sha256": "1d244bce6e22d951aa4b5e8b95532a38bd39cd96fa7e440bbb310fd70a987a9d"
+    },
+    {
+      "id": "smw-yoshi-spit",
+      "caminho": "arquivos/yoshi-spit.wav",
+      "nome_original": "yoshi-spit.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "comico"
+      ],
+      "caracteristica": "Expulsão percussiva e curta",
+      "aplicacoes": "Arremessar uma janela ou expulsar um cartão com humor.",
+      "duracao_s": 0.230344,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -11.22,
+      "sha256": "23b6ec9971ba051bd3c8a813fa0ec2f23530c115153c001702098b5668f59f6b"
+    },
+    {
+      "id": "smw-yoshi-stomp",
+      "caminho": "arquivos/yoshi-stomp.wav",
+      "nome_original": "yoshi-stomp.wav",
+      "categoria": "impacto",
+      "categorias": [
+        "impacto",
+        "golpe"
+      ],
+      "caracteristica": "Batida grave curta de pisada",
+      "aplicacoes": "Sincronizar aterrissagem, pisada ou impacto acompanhado de tremor.",
+      "duracao_s": 0.121156,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -8.72,
+      "sha256": "cd955672f7f90ee77e0c4035b71a073c968beae754776169e85ebbd36e4f2092"
+    },
+    {
+      "id": "smw-yoshi-tongue",
+      "caminho": "arquivos/yoshi-tongue.wav",
+      "nome_original": "yoshi-tongue.wav",
+      "categoria": "movimento",
+      "categorias": [
+        "movimento",
+        "aparecimento"
+      ],
+      "caracteristica": "Ataque elástico de língua",
+      "aplicacoes": "Puxar janela ou objeto de fora do quadro para o centro.",
+      "duracao_s": 0.257063,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -25.54,
+      "sha256": "1ed3609df7c39e715cc8db47626c1a363ea59735f4f189c4466dc286e1cb2cbb"
+    },
+    {
+      "id": "smw-yoshi",
+      "caminho": "arquivos/yoshi.wav",
+      "nome_original": "yoshi.wav",
+      "categoria": "surpresa",
+      "categorias": [
+        "surpresa",
+        "comico"
+      ],
+      "caracteristica": "Voz sintetizada curta",
+      "aplicacoes": "Reação surpresa ou entrada de personagem com ar bem-humorado.",
+      "duracao_s": 0.510031,
+      "taxa_hz": 32000,
+      "canais": 1,
+      "ataque_ms": 0.0,
+      "pico_dbfs": -11.39,
+      "sha256": "f302459c4515642893edc8797ef73797b78f216e3e7a9a88c201d00cbda51273"
+    }
+  ]
+}
