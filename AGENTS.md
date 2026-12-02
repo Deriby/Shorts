@@ -8,6 +8,17 @@ Cada formato tem regras, configurações e padrões de edição próprios. Aplic
 
 # Produção de shorts
 
+## Edição de entretenimento com foco em retenção no Filmora
+
+O usuário definiu este padrão para as próximas edições no Filmora e pediu um primeiro teste em *Enfeitiçadas*. A aprovação do teste depende do retorno dele.
+
+- Ler a narração e o roteiro antes de editar. Pesquisar e baixar mídias novas que ilustrem cada trecho. Usar o material enviado como referência e variar os takes, os assuntos e as fontes para evitar repetição.
+- Preparar enquadramentos próprios para o formato. Buscar uma mudança visual relevante a cada 2 a 4 segundos e tratar os primeiros 30 segundos com atenção especial. Cortar conforme as pausas, os acentos e as mudanças de assunto da fala.
+- Usar keyframes de câmera, zooms, movimentos laterais e entradas ou saídas quando ajudarem a ler a cena. Reservar shakes e impactos para viradas que peçam ênfase. Escolher cada transição pelo que ela comunica.
+- Usar reações do Dery, memes e pausas secas quando combinarem com a fala. Destacar palavras-chave com textos animados no estilo do Massacote Tube e dosar a quantidade de estímulos.
+- Manter a narração limpa e à frente. Sincronizar sons com as mudanças visuais, variar a trilha por assunto e deixar silêncio antes de revelações ou piadas quando favorecer a cena.
+- Preservar os originais e partir de uma cópia do projeto. Usar recursos compatíveis com a versão do Filmora do usuário e conferir composição, mídias, vínculos e render. Informar quando a abertura ou a exportação nativa ainda não tiver sido testada.
+
 - **Dery Vivo aprovado pelo usuário como referência do Massacote Tube.** O usuário aprovou a montagem refeita de Bob Esponja no GTA 6 do commit `a6ae61fff38612714482d5f185e5fc079384be46`. Usar essa versão como referência para atuação, ritmo e montagem leve no Filmora. A entrega Dery Vivo em `shorts/013-bob-esponja-no-gta-6/output/` tem MP4 16:9 de 2min22s e WFP com 24 tomadas contínuas. Atuação por frase em sete tomadas no PC e quatro nas nuvens, com mídia entrando por movimento e a narração, o MP3, memes e efeitos nativos do WFP do usuário. O WFP principal tem 44 clipes e quatro MOVs ProRes com alfa. A variante de compatibilidade tem 40 clipes e usa MP4 H.264 nas nuvens. Os vínculos e a reprodução dos arquivos foram verificados. Teste no Filmora pendente.
 
 - **Direção atual do Dery chibi no Massacote Tube.** O usuário alinhou a atuação e a montagem usando o Garfield 2D como referência. Em pé nas nuvens e sentado no PC, postura, expressão, reação, gesto e olhar seguem a frase. Dar tempo à atuação, cortar nas mudanças de foco e trabalhar entradas e saídas com movimento. Retirar os fades de entrada e saída e levar cada tomada ao Filmora como clipe contínuo para aliviar a timeline. O teste de sete cenas nas nuvens recebeu pedido de revisão por repetição de movimentos e peso do projeto. Consultar a [direção combinada](shorts/013-bob-esponja-no-gta-6/README.md#direção-combinada) antes da próxima edição.
