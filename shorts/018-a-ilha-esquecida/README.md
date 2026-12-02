@@ -1,0 +1,19 @@
+# A Ilha Esquecida · Massacote Tube V2.0
+
+Vídeo longo de 13min59s, em 1920 × 1080 a 24 fps. Dery comenta a bilheteria, a linguagem visual e o folclore do filme da DreamWorks e discute a divulgação de animações originais. As tomadas do PC usam o quarto original, com novos enquadramentos. Nas cenas externas, o Dery aparece de corpo inteiro sobre o loop vermelho de *Enfeitiçadas*, ao lado das janelas.
+
+- [Baixar o MP4](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/A_Ilha_Esquecida_Massacote_Tube_V2.mp4)
+- [Baixar o projeto Filmora com mídias (ZIP)](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/A_Ilha_Esquecida_Massacote_Tube_V2_Filmora.zip)
+- [Baixar a voz tratada (WAV)](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/A_Ilha_Esquecida_Voz_Tratada.wav)
+
+Extraia todo o ZIP e execute `Abrir_no_Filmora.cmd` no Windows para gerar o WFP com os vínculos locais. As 54 transições ficam nas divisões do clipe composto na timeline principal. Abra o composto para editar locução, trilha, efeitos do Mario, céu, tomadas, janelas e textos. O pacote inclui as tomadas renderizadas da atuação 3D do Dery. Foram conferidos o MP4, os vínculos e a estrutura da timeline. A abertura e a exportação no Filmora 14.9.3 ainda precisam ser verificadas no aplicativo. O MP4 usa a composição com as transições renderizadas externamente.
+
+A locução é a gravação original, com 138 pausas ajustadas. O WAV mono a 48 kHz tem graves atenuados, de-esser, compressão leve e volume nivelado. Os efeitos acompanham o ponto de ataque de cada ação. [Padrão de edição V2.0](../../docs/padrao-edicao-massacote-tube-v2.md) · [Banco de Super Mario World](../../assets/banco_efeitos_sonoros/super_mario_world/)
+
+## Pesquisa de mídia
+
+- Trailers, clipe da formatura e bastidores de Jo, Raissa, da animação e da cultura filipina. [DreamWorks](https://www.dreamworks.com/movies/forgotten-island) · [Vídeos de A Ilha Esquecida](https://www.rottentomatoes.com/m/forgotten_island/videos)
+- Comparações de linguagem visual com trailers de animação e um quadro de *A Viagem de Chihiro*. [Aranhaverso](https://www.rottentomatoes.com/m/spider_man_into_the_spider_verse/videos) · [Gato de Botas 2](https://www.rottentomatoes.com/m/puss_in_boots_the_last_wish/videos) · [O Robô Selvagem](https://www.rottentomatoes.com/m/the_wild_robot/videos) · [Galeria do Studio Ghibli](https://www.ghibli.jp/works/chihiro/)
+- Imagens de *Forza Motorsport* e trecho de gameplay de *Driver* do próprio canal. [Forza no Steam](https://store.steampowered.com/app/2440510/Forza_Motorsport/) · [Arquivo do episódio de Driver](../007-verdadeiro-chefe-driver/)
+- A piada sobre a ressaca usa o pôster de *Se Beber, Não Case*. A comparação com franquias usa o trailer de *Shrek*. [Se Beber, Não Case](https://www.rottentomatoes.com/m/the_hangover) · [Shrek](https://www.rottentomatoes.com/m/shrek/videos)
+- As ilustrações da Iara e do Saci são de selos brasileiros preservados pela [Associação Cultural Saci-Pererê](https://sacipontal.org/). A estreia brasileira e os números de bilheteria têm como referências [CNN Brasil](https://www.cnnbrasil.com.br/pop/cinema/a-ilha-esquecida-conheca-nova-aposta-de-animacao-da-dreamworks/) e [The Numbers](https://www.the-numbers.com/movie/Forgotten-Island-(2026)#tab=summary).

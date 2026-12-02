@@ -4,6 +4,8 @@
 
 O vídeo longo usa 16:9 e a estética cartoon, retrô e low poly do canal. Reaproveite os cenários, as poses, os gestos e a lógica das composições já desenvolvidas. Mantenha as tomadas do Dery sentado, as reações na cadeira e os planos do monitor no quarto original do Massacote. Use o loop vermelho das nuvens de *Enfeitiçadas* nas cenas do Dery em pé e nas composições com janelas fora do quarto.
 
+Enquadre o Dery com margem acima do boné e abaixo do rosto nos closes. Use o espaço do plano aberto para mostrar a mesa, o monitor e o cenário. Nas cenas em pé, coloque a janela ao lado do personagem e confira a separação também durante a entrada e a saída. Mantenha o Dery de corpo inteiro nesses planos.
+
 ## Ritmo, atuação e pesquisa
 
 Ouça a narração e analise as referências antes de definir a montagem. Pesquise e baixe mídias novas para cada assunto. Use a referência enviada para entender o vídeo e procure takes de outras fontes para ampliar o repertório visual. Consulte trailers, clipes, bastidores, imagens e materiais de arquivo conforme a fala. Confira o enquadramento, o conteúdo e o ponto da fala em que cada mídia entra. Varie fontes e trechos para evitar repetição. Use memes e shitposts quando fizerem parte da piada e registre as fontes dos trechos usados.
