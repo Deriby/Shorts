@@ -2,6 +2,17 @@
 
 Vídeo narrado em 16:9 baseado no roteiro em português do usuário. O pacote enviado pelo Drive contém a gravação integral e o vídeo de referência *Disney’s Hexed Is a MESS*. [Pacote original](https://drive.google.com/file/d/1DUYRhf2eMTqKeYEZXIaJXZ5Oh5aZ9V8R/view?usp=sharing)
 
+## Remontagem 9:16
+
+O Short tem 1min22,83s em 1080 × 1920 a 24 fps. Abre com “Cara, o que tá acontecendo com a Disney?” na voz original. A explicação da pulseira de Billie começa aos 5s. A crítica entra aos 45s, passa por *Lilo & Stitch* e volta ao conflito de *Enfeitiçadas* antes do encerramento. O Dery aparece de corpo inteiro nas nuvens aos 26s, 45s e 1min12s.
+
+- [Assistir ao MP4](https://raw.githubusercontent.com/Deriby/Shorts/3eca3e9b32022c2bc83774760df7f860c6b5b6ff/Enfeiticadas_Short_9x16_Remontagem.mp4)
+- [Baixar o projeto Filmora com as mídias](https://raw.githubusercontent.com/Deriby/Shorts/3eca3e9b32022c2bc83774760df7f860c6b5b6ff/Enfeiticadas_Short_9x16_Projeto_Filmora.zip)
+
+Extraia o ZIP inteiro no Windows e execute `Abrir_no_Filmora.cmd`. O atalho cria uma cópia do WFP com os vínculos locais. A voz, a trilha, os efeitos sonoros, as tomadas, a atuação nas nuvens e os títulos ficam em faixas próprias. Os vínculos para as 43 mídias foram conferidos após extrair o ZIP. A abertura no aplicativo Filmora está pendente.
+
+A comparação de *Lilo & Stitch* usa imagens dos dois filmes. [Disney Movies · 2002](https://movies.disney.com/lilo-stitch) · [Disney Movies · 2025](https://movies.disney.com/lilo-and-stitch-2025) · [Cena da Lilo](https://www.tmz.com/watch/0-tihquju8/) · [Cena da Nani](https://www.scarymommy.com/entertainment/nani-lilo-stitch-most-underrated-disney-character-tribute-post) · [Imagem da família](https://www.imdb.com/title/tt0275847/mediaviewer/rm4048525568/)
+
 ## Short 9:16
 
 O short tem 1min14,29s em 1080 × 1920 a 24 fps e reaproveita a voz tratada do vídeo longo. A primeira parte apresenta a pulseira de Billie e o segredo de Alice. A crítica à Disney começa aos 44,5 segundos, passa por *Lilo & Stitch* e termina defendendo que o estúdio volte a arriscar nas histórias. A tomada nas nuvens mostra o Dery de corpo inteiro com a atuação da fala.
