@@ -12,6 +12,6 @@ A V2.1 complementa o [padrão V2.0](padrao-edicao-massacote-tube-v2.md) nos víd
 
 ## Pesquisa, organização e entrega
 
-Pesquise os materiais que a fala pede, confira a licença de cada download e guarde os reutilizáveis com seus créditos no banco. Use memes e referências de acordo com o contexto. Registre as principais inserções e seus timestamps.
+Pesquise os materiais que a fala pede, confira a licença de cada download e guarde os reutilizáveis com seus créditos no banco. Use memes e referências de acordo com o contexto. Registre as principais inserções e seus timestamps. Confira o conteúdo dos takes em ordem no monitor e nas janelas. Um trailer e um making of podem repetir a mesma tomada mesmo quando os arquivos e os pontos de entrada são diferentes. Pesquise mais vídeos quando o material disponível deixar a montagem repetitiva.
 
 Confira os minutos um a um e valide os vínculos, as faixas, a duração, a renderização e a reprodução do MP4. Registre separadamente os testes realizados no Filmora. [Revisão de A Ilha Esquecida](../shorts/018-a-ilha-esquecida/) · [Banco de mídia V2.1](../assets/banco_midia_v21/)

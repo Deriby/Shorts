@@ -1,5 +1,15 @@
 # A Ilha Esquecida · Massacote Tube V2.0
 
+## Revisão das mídias do monitor e das janelas
+
+A edição parte do projeto que o Deriby ajustou. As novas mídias acompanham as falas sobre o filme, Manila, a linguagem visual da animação e a divulgação.
+
+- [Projeto Filmora revisado com mídias (ZIP)](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/A_Ilha_Esquecida_Massacote_Tube_Midias_Revisadas_Filmora.zip)
+- [Amostra antes e depois com a voz do Dery (MP4)](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/Amostra_Midias_Revisadas.mp4)
+- [Tempos e fontes das mídias](MIDIAS_REVISADAS.md)
+
+Extraia o ZIP e execute **Abrir_no_Filmora.cmd**. As imagens inseridas pelo Deriby e o efeito sonoro baixado pelo Filmora continuam nos caminhos de origem. A exportação do projeto completo aguarda o Filmora.
+
 ## Revisão com GIFs no monitor
 
 Esta edição de 13min59s usa 28 GIFs cômicos dentro do monitor do quarto. Os cortes acompanham palavras e viradas da narração. Na passagem das contas, o Gato de Botas tenta entender os números. Na fala sobre conversar a cada seis meses, aparece o cachorro ao telefone. As faixas de voz, trilha e efeitos da edição de base estão no projeto.
