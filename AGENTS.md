@@ -8,6 +8,8 @@ Cada formato tem regras, configurações e padrões de edição próprios. Aplic
 
 ## Massacote Tube · padrão de edição V2.0
 
+Nos vídeos longos, aplique também a [V2.1](docs/padrao-edicao-massacote-tube-v2-1.md). Distribua pelo menos duas cenas encenadas por minuto, com o Dery como único personagem e ações próprias ligadas à narração. Use cores vivas, cenários reconhecíveis e ações que mostrem situação, gesto e consequência. Registre os tempos, os créditos e a validação da edição.
+
 O usuário definiu a V2.0 como padrão para as próximas edições e iniciou o próximo vídeo longo com *A Ilha Esquecida*. Preserve a identidade cartoon, retrô e low poly. Dery sentado no PC, reações na cadeira e detalhes do monitor ficam no quarto original do Massacote. Nas cenas nas nuvens e nas composições com janelas fora do quarto, use o loop vermelho do céu já usado em *Enfeitiçadas*.
 
 No palco das nuvens, centralize o Dery de corpo inteiro nas falas diretas à câmera. Use a plataforma baixa de grama como apoio e preserve as proporções do modelo. Abra espaço lateral quando houver mídia de apoio e sincronize olhares e gestos com a janela visível.

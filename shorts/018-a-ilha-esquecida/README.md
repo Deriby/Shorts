@@ -1,5 +1,18 @@
 # A Ilha Esquecida · Massacote Tube V2.0
 
+## Revisão criativa V2.1
+
+A revisão de 13min59s inclui 28 cenas encenadas pelo Dery, duas por minuto, e uma inserção de cinema vazio no monitor. O projeto organiza as novas cenas, os sons e a inserção do CRT em faixas separadas. Há 63 transições nativas na timeline, incluindo as nove acrescentadas à revisão.
+
+- [MP4 revisado](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/A_Ilha_Esquecida_Massacote_Tube_V2_1.mp4)
+- [Projeto Filmora V2.1 e mídias](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/A_Ilha_Esquecida_Massacote_Tube_V2_1_Filmora.zip)
+- [Tempos e ações das 28 cenas](CENAS_V2_1.md)
+- [Fontes e licenças dos materiais novos](../../assets/banco_midia_v21/)
+
+O MP4 foi renderizado externamente. O ZIP foi extraído e os vínculos foram testados. A abertura e a exportação no Filmora 14.9.3 aguardam validação no aplicativo.
+
+## Edição V2.0
+
 Vídeo longo de 13min59s, em 1920 × 1080 a 24 fps. Dery comenta a bilheteria, a linguagem visual e o folclore do filme da DreamWorks e discute a divulgação de animações originais. As tomadas do PC usam o quarto original. Nas cenas externas, o Dery aparece de corpo inteiro no loop vermelho de *Enfeitiçadas*, apoiado numa plataforma baixa de grama. As falas para a câmera ficam centralizadas. Quando entra uma janela, ele divide o quadro com a mídia e reage à sua aparição.
 
 - [Baixar o MP4](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/A_Ilha_Esquecida_Massacote_Tube_V2.mp4)
