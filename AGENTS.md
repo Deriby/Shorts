@@ -8,9 +8,9 @@ Cada formato tem regras, configurações e padrões de edição próprios. Aplic
 
 ## Massacote Tube · padrão de edição V2.0
 
-O usuário definiu a V2.0 como padrão para as próximas edições e iniciou o próximo vídeo longo com *A Ilha Esquecida*. Preserve a identidade cartoon, retrô e low poly, a atuação do Dery no PC, os planos do monitor, as janelas e as cenas nas nuvens. O loop do céu com as nuvens é obrigatório no fundo de toda composição que tenha fundo.
+O usuário definiu a V2.0 como padrão para as próximas edições e iniciou o próximo vídeo longo com *A Ilha Esquecida*. Preserve a identidade cartoon, retrô e low poly. Dery sentado no PC, reações na cadeira e detalhes do monitor ficam no quarto original do Massacote. Nas cenas nas nuvens e nas composições com janelas fora do quarto, use o loop vermelho do céu já usado em *Enfeitiçadas*.
 
-- Ouça a narração e pesquise as mídias por assunto. Busque mudanças relevantes a cada 2 a 4 segundos com atuação, câmera, entradas, saídas, bounce, antecipação e humor ligado à fala. Planeje os primeiros 30 segundos com atenção especial.
+- Ouça a narração, pesquise e baixe mídias novas por assunto. Use a referência do usuário para entender o vídeo. Varie as fontes e os takes e considere memes e shitposts quando reforçarem uma reação ou piada. Busque mudanças relevantes a cada 2 a 4 segundos com atuação, câmera, entradas, saídas, bounce, antecipação e humor ligado à fala. Planeje os primeiros 30 segundos com atenção especial.
 - Aplique transições de vídeo reais na timeline do Filmora nas mudanças de cenário e composição. Use versões compatíveis, exemplares nativos dos projetos salvos e cortes secos nos pontos em que funcionarem melhor.
 - Consulte o banco permanente por categoria, duração, timbre e ataque. Alinhe o ataque dos efeitos ao quadro da janela, movimento, reação, revelação ou contato. Mantenha a narração à frente.
 - Trabalhe a partir de cópias, preserve fontes e confira a timeline, as composições, os vínculos e a renderização. Registre o que foi validado dentro do Filmora e o que foi conferido externamente.

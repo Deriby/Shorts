@@ -2,11 +2,11 @@
 
 ## Identidade e composições
 
-O vídeo longo usa 16:9 e a estética cartoon, retrô e low poly do canal. Preserve a atuação do Dery no computador, o detalhe do monitor, as cenas nas nuvens e as janelas que acompanham a explicação. Reaproveite os cenários, as poses, os gestos e a lógica das composições já desenvolvidas. Use o loop do céu com as nuvens como fundo de toda composição que tenha fundo. Integre o computador, a mesa, o personagem e as janelas acima desse loop.
+O vídeo longo usa 16:9 e a estética cartoon, retrô e low poly do canal. Reaproveite os cenários, as poses, os gestos e a lógica das composições já desenvolvidas. Mantenha as tomadas do Dery sentado, as reações na cadeira e os planos do monitor no quarto original do Massacote. Use o loop vermelho das nuvens de *Enfeitiçadas* nas cenas do Dery em pé e nas composições com janelas fora do quarto.
 
 ## Ritmo, atuação e pesquisa
 
-Ouça a narração e analise as referências antes de definir a montagem. Pesquise e baixe mídias complementares para cada assunto. Confira o enquadramento, o conteúdo e o ponto da fala em que cada mídia entra.
+Ouça a narração e analise as referências antes de definir a montagem. Pesquise e baixe mídias novas para cada assunto. Use a referência enviada para entender o vídeo e procure takes de outras fontes para ampliar o repertório visual. Consulte trailers, clipes, bastidores, imagens e materiais de arquivo conforme a fala. Confira o enquadramento, o conteúdo e o ponto da fala em que cada mídia entra. Varie fontes e trechos para evitar repetição. Use memes e shitposts quando fizerem parte da piada e registre as fontes dos trechos usados.
 
 Nos primeiros 30 segundos, dê atenção ao gancho, à primeira demonstração e à virada. Busque um estímulo relevante a cada 2 a 4 segundos conforme o contexto. Um gesto, uma reação, uma janela, um reenquadramento ou uma animação interna pode fazer a mudança. Alterne explicação, humor, pausas e impacto. Destaque palavras importantes com textos curtos.
 
