@@ -1,5 +1,16 @@
 # A Ilha Esquecida · Massacote Tube V2.0
 
+## Revisão com GIFs no monitor
+
+Esta edição de 13min59s usa 28 GIFs cômicos dentro do monitor do quarto. Os cortes acompanham palavras e viradas da narração. Na passagem das contas, o Gato de Botas tenta entender os números. Na fala sobre conversar a cada seis meses, aparece o cachorro ao telefone. As faixas de voz, trilha e efeitos da edição de base estão no projeto.
+
+- [MP4 com GIFs no monitor](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/A_Ilha_Esquecida_Massacote_Tube_GIFs.mp4)
+- [Projeto Filmora com mídias e GIFs](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/A_Ilha_Esquecida_Massacote_Tube_GIFs_Filmora.zip)
+- [Amostra com a narração e três GIFs](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/Amostra_GIFs_no_Monitor.mp4)
+- [GIFs, frases, timestamps e créditos](CREDITOS_GIFS.md)
+
+Abra o clipe composto para localizar a faixa **GIFs no monitor**. O ZIP inclui os arquivos GIF recortados e os planos do CRT compostos em MP4 para a timeline. A abertura e a exportação no Filmora 14.9.3 aguardam validação no aplicativo.
+
 ## Revisão criativa V2.1
 
 A revisão de 13min59s inclui 28 cenas encenadas pelo Dery, duas por minuto, e uma inserção de cinema vazio no monitor. O projeto organiza as novas cenas, os sons e a inserção do CRT em faixas separadas. Há 63 transições nativas na timeline, incluindo as nove acrescentadas à revisão.
