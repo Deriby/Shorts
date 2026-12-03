@@ -60,6 +60,8 @@ Os tempos abaixo seguem a exportação aprovada. Os milissegundos indicam marca�
 
 ## Como aplicar na próxima edição
 
+Para uma nova sessão, comece pelo [guia de continuidade da edição](../../docs/continuidade-edicao-massacote-tube.md). Ele indica a base, as composições e os trechos para comparar.
+
 1. **Mapeie a narração antes dos efeitos.** Marque cada mudança de assunto, palavra de ênfase, oportunidade de reação e pausa de interpretação. Escolha onde o Dery conduz, onde a janela explica e onde a mídia toma a tela.
 2. **Feche a base editável.** Conserve originais e backups. Deixe voz, trilhas, efeitos, tomadas, janelas e cartelas organizados. Pesquise e baixe vídeos por assunto. Revise os takes em sequência para reconhecer a mesma entrevista ou imagem repetida em fontes promocionais diferentes.
 3. **Faça a passada de acabamento.** Use um composto editável ou um render intermediário conforme o trabalho pedir. Quando partir de um render, guarde o WFP da montagem e o projeto de acabamento. Concentre os cortes de ênfase, keyframes, memes, trilhas e transições na edição de cima. Trabalhe com a versão instalada do Filmora e verifique os efeitos na timeline.
