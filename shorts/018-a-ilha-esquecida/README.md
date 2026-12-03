@@ -1,5 +1,7 @@
 # A Ilha Esquecida · Massacote Tube V2.0
 
+[Short vertical de 1min28s](../019-a-ilha-esquecida-short/)
+
 ## Acabamento final aprovado pelo Deriby
 
 O Deriby aprovou a versão final de 14min13s depois de uma segunda passada no Filmora sobre a montagem renderizada. O registro reúne a comparação dos dois WFPs, a análise do MP4, os exemplos por tempo e as decisões de câmera, memes, transições e mixagem que servirão de referência para os próximos vídeos longos. [Referência de edição aprovada](REFERENCIA_EDICAO_APROVADA.md)

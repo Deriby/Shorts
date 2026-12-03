@@ -111,3 +111,5 @@ shorts/016-tipo-irmas/output/Tipo_Irmas_Historia_do_Filme_Filmora_9x16.zip filte
 shorts/016-tipo-irmas/output/Tipo_Irmas_O_Comeco_e_o_Racismo_Filmora_9x16.zip filter=lfs diff=lfs merge=lfs -text
 
 shorts/018-a-ilha-esquecida/output/*_Filmora.zip filter=lfs diff=lfs merge=lfs -text
+
+shorts/019-a-ilha-esquecida-short/output/*_Filmora.zip filter=lfs diff=lfs merge=lfs -text
