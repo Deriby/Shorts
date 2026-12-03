@@ -1,5 +1,9 @@
 # A Ilha Esquecida · Massacote Tube V2.0
 
+## Acabamento final aprovado pelo Deriby
+
+O Deriby aprovou a versão final de 14min13s depois de uma segunda passada no Filmora sobre a montagem renderizada. O registro reúne a comparação dos dois WFPs, a análise do MP4, os exemplos por tempo e as decisões de câmera, memes, transições e mixagem que servirão de referência para os próximos vídeos longos. [Referência de edição aprovada](REFERENCIA_EDICAO_APROVADA.md)
+
 ## Revisão das mídias do monitor e das janelas
 
 A edição parte do projeto que o Deriby ajustou. As novas mídias acompanham as falas sobre o filme, Manila, a linguagem visual da animação e a divulgação.
@@ -8,7 +12,7 @@ A edição parte do projeto que o Deriby ajustou. As novas mídias acompanham as
 - [Amostra antes e depois com a voz do Dery (MP4)](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/018-a-ilha-esquecida/output/Amostra_Midias_Revisadas.mp4)
 - [Tempos e fontes das mídias](MIDIAS_REVISADAS.md)
 
-Extraia o ZIP e execute **Abrir_no_Filmora.cmd**. As imagens inseridas pelo Deriby e o efeito sonoro baixado pelo Filmora continuam nos caminhos de origem. A exportação do projeto completo aguarda o Filmora.
+Extraia o ZIP e execute **Abrir_no_Filmora.cmd**. As imagens inseridas pelo Deriby e o efeito sonoro baixado pelo Filmora continuam nos caminhos de origem. O Deriby usou esta revisão como base para o acabamento final registrado acima.
 
 ## Revisão com GIFs no monitor
 
