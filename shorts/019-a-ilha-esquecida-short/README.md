@@ -2,21 +2,26 @@
 
 Short vertical de **1min28,29s**, em **1080 × 1920 a 24 fps**, montado com a voz original do Dery. O gancho parte da boa recepção do filme. Em seguida, o Dery apresenta Jo e Raissa, o portal pra Nakali e o risco de perder as lembranças da amizade. O fechamento apresenta o orçamento e a abertura nos cinemas e desenvolve a leitura de que a campanha poderia ter vendido melhor o que diferenciava a história.
 
-- [Baixar o MP4](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16.mp4)
-- [Baixar o projeto Filmora com mídias](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16_Filmora.zip)
+- [Baixar o MP4 revisado](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16_Dery_Vivo.mp4)
+- [Baixar o projeto Filmora revisado com mídias](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16_Dery_Vivo_Filmora.zip)
 - [Edição longa e acabamento aprovado](../018-a-ilha-esquecida/)
 
 ## Montagem
 
 | Tempo | O que entra |
 | --- | --- |
-| 00:00–00:17 | Contraste entre a aprovação alta e a pouca procura. O close do Dery no quarto prepara a pausa, e a varredura na sala vazia fecha a piada. |
+| 00:00–00:17 | Da aprovação alta à pouca procura. O close do Dery no quarto prepara a pausa. A reação com X vermelho e a varredura na sala vazia fecham a piada. |
 | 00:17–00:36 | Jo e Raissa, as Filipinas nos anos 90 e a última noite das duas. O portal muda a escala e leva a Nakali. |
 | 00:36–00:49 | Voltar pra casa ameaça as memórias da amizade. O plano com a fotografia dá tempo à ideia antes de voltar pras personagens. |
-| 00:49–01:03 | Comparação entre os US$ 80 milhões de orçamento e os US$ 13 milhões da abertura nos EUA e no Canadá. |
+| 00:49–01:03 | O Dery reage à escala do orçamento estimado de US$ 80 milhões. Os US$ 13 milhões da abertura nos EUA e no Canadá entram sobre a sala de cinema. |
 | 01:03–01:28 | A campanha existiu. Dery explica por que a amizade e o medo de crescer poderiam ter dado ao público um motivo para ir ao cinema e fecha com uma pergunta. |
 
-O ZIP tem 29 planos montados para o vertical, títulos em faixa própria, locução, trilha e efeitos sonoros separados e seis transições nativas. Extraia o ZIP e execute **Abrir_no_Filmora.cmd** no Windows. A estrutura, os vínculos e a geração do WFP local foram conferidos. A abertura no aplicativo continua pendente. O MP4 foi renderizado externamente com movimentos equivalentes nas transições.
+A revisão tem 29 planos verticais e 21 tomadas novas de atuação do Dery. As 16 janelas têm entradas e saídas animadas em faixa própria. O WFP inclui 11 transições nativas e mantém títulos, locução, trilha e efeitos sonoros em faixas separadas. A atuação do Dery integra os clipes de cena.
+
+Extraia o ZIP e execute **Abrir_no_Filmora.cmd** no Windows. A estrutura, os vínculos e a geração do WFP local foram conferidos. A abertura no aplicativo continua pendente. O MP4 foi renderizado externamente com movimentos equivalentes nas transições. O projeto e o render da versão anterior seguem disponíveis.
+
+- [MP4 da primeira versão](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16.mp4)
+- [Projeto Filmora da primeira versão](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16_Filmora.zip)
 
 ## Fontes
 

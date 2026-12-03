@@ -6,6 +6,8 @@
 
 Cada formato tem regras, configurações e padrões de edição próprios. Aplicar as instruções do formato solicitado. Modelos, animações, cenários e demais assets podem ser reutilizados entre os três formatos. Preservar integralmente os padrões já estabelecidos dos SHORTS e dos VÍDEOS LONGOS ao produzir SHITPOST.
 
+**Preferência permanente do Deriby.** Usar edição dopaminérgica em todo Short e vídeo longo do Massacote Tube. Marcar na voz as perguntas, viradas, revelações e piadas. Em cada uma, escolher como o olhar e o gesto do Dery, a câmera, as entradas e saídas das janelas, a transição e o som acompanham a fala. Alternar antecipação, impacto e respiro. Conferir esses momentos no render, com atenção especial aos primeiros 30 segundos. Usar o [acabamento longo aprovado de A Ilha Esquecida](shorts/018-a-ilha-esquecida/REFERENCIA_EDICAO_APROVADA.md) para comparar movimento e ritmo.
+
 ## Massacote Tube · padrão de edição V2.0
 
 Nos vídeos longos, aplique também a [V2.1](docs/padrao-edicao-massacote-tube-v2-1.md). Distribua pelo menos duas cenas encenadas por minuto, com o Dery como único personagem e ações próprias ligadas à narração. Use cores vivas, cenários reconhecíveis e ações que mostrem situação, gesto e consequência. Registre os tempos, os créditos e a validação da edição.
