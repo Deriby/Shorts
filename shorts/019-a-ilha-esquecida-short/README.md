@@ -1,10 +1,31 @@
 # A Ilha Esquecida · Short do Massacote Tube
 
+## Short da edição aprovada
+
+Versão de **1min29,87s**, em **1080 × 1920 a 60 fps**, feita com cinco trechos do MP4 longo aprovado pelo Deriby. A abertura mantém a pergunta sobre o sucesso, o Homer, o X vermelho e o meme no CRT. A história apresenta Jo e Raissa, o portal pra Nakali e o risco de perder as memórias. A conclusão retoma o argumento sobre como a divulgação precisa dar ao público vontade de assistir.
+
+- [Baixar o MP4 desta versão](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16_Da_Edicao_Aprovada.mp4)
+- [Baixar o projeto Filmora com mídias](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16_Da_Edicao_Aprovada_Filmora.zip)
+- [Edição longa e acabamento aprovado](../018-a-ilha-esquecida/REFERENCIA_EDICAO_APROVADA.md)
+
+| Tempo no Short | Trecho do MP4 aprovado | Assunto |
+| --- | --- | --- |
+| 00:00,00–00:37,93 | 00:00,00–00:37,93 | Gancho, reação e identificação do filme |
+| 00:37,93–00:45,98 | 02:18,90–02:26,95 | Filipinas nos anos 90, Jo e Raissa |
+| 00:45,98–00:55,42 | 02:51,17–03:00,60 | Portal pra Nakali |
+| 00:55,42–01:11,35 | 06:56,97–07:12,90 | A amizade e o preço da volta |
+| 01:11,35–01:29,87 | 10:20,80–10:39,32 | Por que divulgar a existência de um filme pode ser insuficiente |
+
+O MP4 mantém todos os quadros internos dos cinco trechos. O enquadramento foi ajustado por plano. Nas nuvens, as tomadas com janela e personagem lado a lado passam a mostrar a janela acima e o Dery de corpo inteiro embaixo. As emendas foram conferidas na faixa da voz e na mixagem final.
+
+O ZIP tem 31 planos verticais e cinco clipes da mixagem original em faixas separadas. Os movimentos, memes, transições e efeitos do longo integram o vídeo e o áudio dessas mídias. Extraia o ZIP e execute **Abrir_no_Filmora.cmd** no Windows. A estrutura, as mídias e o WFP local foram conferidos. A abertura no Filmora continua pendente.
+
+## Montagens anteriores com cenas refeitas
+
 Short vertical de **1min28,29s**, em **1080 × 1920 a 24 fps**, montado com a voz original do Dery. O gancho parte da boa recepção do filme. Em seguida, o Dery apresenta Jo e Raissa, o portal pra Nakali e o risco de perder as lembranças da amizade. O fechamento apresenta o orçamento e a abertura nos cinemas e desenvolve a leitura de que a campanha poderia ter vendido melhor o que diferenciava a história.
 
 - [Baixar o MP4 revisado](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16_Dery_Vivo.mp4)
 - [Baixar o projeto Filmora revisado com mídias](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16_Dery_Vivo_Filmora.zip)
-- [Edição longa e acabamento aprovado](../018-a-ilha-esquecida/)
 
 ## Montagem
 

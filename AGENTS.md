@@ -33,6 +33,7 @@ O usuário definiu este padrão para as próximas edições no Filmora e pediu u
 
 - Ler a narração e o roteiro antes de editar. Pesquisar e baixar mídias novas que ilustrem cada trecho. Usar o material enviado como referência e variar os takes, os assuntos e as fontes para evitar repetição.
 - Preparar enquadramentos próprios para o formato. Buscar uma mudança visual relevante a cada 2 a 4 segundos e tratar os primeiros 30 segundos com atenção especial. Cortar conforme as pausas, os acentos e as mudanças de assunto da fala.
+- Quando o Deriby pedir um Short a partir de um vídeo longo já aprovado, monte com trechos contínuos do MP4 final para preservar a atuação, as transições, os memes e a mixagem que ele aprovou. Selecione frases completas, confira a voz nas emendas e reenquadre cada plano para 9:16. Use o WFP de acabamento e a composição original como referência de quadro e de tempo. O [Short da edição aprovada de A Ilha Esquecida](shorts/019-a-ilha-esquecida-short/) registra o processo.
 - Usar keyframes de câmera, zooms, movimentos laterais e entradas ou saídas quando ajudarem a ler a cena. Reservar shakes e impactos para viradas que peçam ênfase. Escolher cada transição pelo que ela comunica.
 - Usar reações do Dery, memes e pausas secas quando combinarem com a fala. Destacar palavras-chave com textos animados no estilo do Massacote Tube e dosar a quantidade de estímulos.
 - Manter a narração limpa e à frente. Sincronizar sons com as mudanças visuais, variar a trilha por assunto e deixar silêncio antes de revelações ou piadas quando favorecer a cena.
