@@ -2,6 +2,8 @@
 
 ## Short com cenas recompostas em 9:16
 
+**Referência de estilo aprovada para os próximos Shorts do Massacote Tube.** O Deriby aprovou esta versão em 4 de dezembro de 2026. Os arquivos aprovados são os identificados por `Cenas_Recompostas`, entregues no commit `a30373a`. Use o quarto com câmeras verticais, as composições nas nuvens com o Dery de corpo inteiro e as entradas de mídia, reações e viradas no ritmo da fala como referência.
+
 Versão de **1min29,87s**, em **1080 × 1920 a 60 fps**. A montagem parte do WFP em camadas para compor o vertical e do WFP de acabamento para conservar os pontos de transição da edição aprovada. O quarto foi renderizado com três câmeras verticais. Nas nuvens, as poses do Dery foram renderizadas sobre a plataforma original e o céu vermelho. Os takes das janelas e as cartelas originais ganharam posição e escala para o vertical, com o tempo da entrada e da saída baseado nas curvas do projeto.
 
 - [Baixar o MP4 recomposto](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/019-a-ilha-esquecida-short/output/A_Ilha_Esquecida_Short_9x16_Cenas_Recompostas.mp4)

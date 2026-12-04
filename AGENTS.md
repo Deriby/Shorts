@@ -29,7 +29,7 @@ No palco das nuvens, centralize o Dery de corpo inteiro nas falas diretas à câ
 
 ## Edição de entretenimento com foco em retenção no Filmora
 
-O usuário definiu este padrão para as próximas edições no Filmora e pediu um primeiro teste em *Enfeitiçadas*. A aprovação do teste depende do retorno dele.
+**Referência aprovada para os próximos Shorts.** Em 4 de dezembro de 2026, o Deriby aprovou [*A Ilha Esquecida* com as cenas recompostas em 9:16](shorts/019-a-ilha-esquecida-short/#short-com-cenas-recompostas-em-916) como padrão de estilo. Compare o gancho, uma piada e um trecho explicativo com o MP4 e o WFP dessa versão. Use câmeras verticais no quarto, o CRT com mídia ligada à fala e, nas nuvens vermelhas, o Dery de corpo inteiro sobre a plataforma com o rosto livre. Mantenha o ritmo dopaminérgico com atuação, movimentos de câmera, janelas animadas, transições e som sincronizados com a narração. Os tempos exatos, as piadas e as músicas seguem o conteúdo de cada Short.
 
 - Ler a narração e o roteiro antes de editar. Pesquisar e baixar mídias novas que ilustrem cada trecho. Usar o material enviado como referência e variar os takes, os assuntos e as fontes para evitar repetição.
 - Preparar enquadramentos próprios para o formato. Buscar uma mudança visual relevante a cada 2 a 4 segundos e tratar os primeiros 30 segundos com atenção especial. Cortar conforme as pausas, os acentos e as mudanças de assunto da fala.
