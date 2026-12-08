@@ -113,3 +113,5 @@ shorts/016-tipo-irmas/output/Tipo_Irmas_O_Comeco_e_o_Racismo_Filmora_9x16.zip fi
 shorts/018-a-ilha-esquecida/output/*_Filmora.zip filter=lfs diff=lfs merge=lfs -text
 
 shorts/019-a-ilha-esquecida-short/output/*_Filmora.zip filter=lfs diff=lfs merge=lfs -text
+
+shorts/020-chapeuzinho-no-seculo-xxi/output/*.zip filter=lfs diff=lfs merge=lfs -text
