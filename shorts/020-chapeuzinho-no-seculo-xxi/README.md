@@ -9,6 +9,10 @@ A revisão traz os planos de fala do Dery nos ângulos aprovados, janelas com ma
 
 Extraia o ZIP inteiro e execute `Abrir_no_Filmora.cmd` no Windows para religar as mídias.
 
+## Vinheta independente
+
+Abertura de 6 segundos com o capuz vermelho em 3D low poly e o título do vídeo, em MP4 1080p a 60 fps. [Baixar a vinheta](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/020-chapeuzinho-no-seculo-xxi/vinheta/Vinheta_Chapeuzinho_Vermelho_no_Seculo_XXI_Massacote_Tube.mp4)
+
 ## Primeira entrega
 
 Vídeo longo de 18min28s, em 1920 × 1080 a 60 fps, com áudio a 48 kHz. O projeto usa o quarto original do Dery e o céu vermelho. Os seis trechos com áudio do filme passam dentro do CRT.
