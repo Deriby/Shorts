@@ -1,5 +1,15 @@
 # Chapeuzinho no Século XXI · Massacote Tube
 
+## Projeto Filmora revisado
+
+A revisão traz os planos de fala do Dery nos ângulos aprovados, janelas com mais margem e a mixagem com trilha e efeitos mais baixos. Os trechos com áudio do filme aparecem dentro do CRT.
+
+- [Baixar o projeto Filmora revisado com as mídias](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/020-chapeuzinho-no-seculo-xxi/output/Chapeuzinho_no_Seculo_XXI_Filmora_Revisado.zip)
+
+Extraia o ZIP inteiro e execute `Abrir_no_Filmora.cmd` no Windows para religar as mídias.
+
+## Primeira entrega
+
 Vídeo longo de 18min28s, em 1920 × 1080 a 60 fps, com áudio a 48 kHz. O projeto usa o quarto original do Dery e o céu vermelho. Os seis trechos com áudio do filme passam dentro do CRT.
 
 - [Baixar o MP4 final](https://media.githubusercontent.com/media/Deriby/Shorts/main/shorts/020-chapeuzinho-no-seculo-xxi/output/Chapeuzinho_no_Seculo_XXI_Massacote_Tube.mp4)
