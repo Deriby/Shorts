@@ -1,4 +1,4 @@
-// Massacote Tube • capa V2 do Short de Bob Esponja
+// Massacote Tube • capa V3 do Short de Bob Esponja
 // Rode com Node 24 e @napi-rs/canvas 1.2.1 numa pasta de trabalho.
 // node capa.cjs cria a arte, o JPG, o PNG e as provas de leitura.
 // node capa.cjs --letreiro exporta apenas o adesivo em PNG transparente.
@@ -370,12 +370,21 @@ function brush(){
  p.bezierCurveTo(126,1301,86,1247,60,1196);p.closePath();return p
 }
 function pointer(){
- let path='M436 415 C615 456 550 641 603 733 L627 671 L654 863 L532 745 L571 745 C516 617 578 495 436 415Z'
- line(path,'#fff8fb',13,0);line(path,'#170014',8,0)
- sh(path,'#6a0010',0)
- let front='M436 415 C588 451 533 608 585 742 L544 746 L641 830 L626 684 L602 732 C552 630 614 457 436 415Z'
- sh(front,'#f2140a',0)
- facets(curve(front),['#dc0000','#ce0000','#ff0705','#ff1402','#ef0902','#fa2313','#ff0402'],49)
+ // Um único contorno une o arco e a ponta. A profundidade acompanha a mesma curva.
+ const p=curve('M903 546 C981 555 1027 643 987 718 L1019 728 L931 811 L911 693 L942 704 C968 639 943 577 903 546Z')
+ c.save()
+ c.lineJoin='round'
+ const offset=(px,py,fn)=>{c.save();c.translate(px,py);fn();c.restore()}
+ for(const [width,color] of [[17,'#fffdfd'],[8,'#180419']]){
+  for(let i=0;i<=9;i+=3)offset(-i*.25,i,()=>line(p,color,width,0))
+ }
+ for(let i=9;i>0;i--)offset(-i*.25,i,()=>fill(p,'#850018',0))
+ fill(p,'#fa0000',0)
+ facets(p,['#df0011','#ff0800','#ff2410','#f40105','#e60202','#ff0800'],36)
+ line(p,'#650016',1.5,0)
+ c.restore()
+ // Mantém as facetas do texto e o grão do papel idênticos ao render da V2.
+ seed=1861983463
 }
 function art(){
  sheet()
@@ -398,9 +407,9 @@ function exportFile(){let data=c.getImageData(0,0,W*K,H*K), buf=data.data
   for(let channel=0;channel<3;channel++)buf[idx+channel]=old[q+channel]*.74+old[idx+channel]*.26+tooth;
  }
  c.putImageData(data,0,0);
- png("aprovacao",540);png("feed",225);png("Bob_Esponja_Anos_60_Thumb_V2_1080x1920",1080)
+ png("aprovacao",540);png("feed",225);png("Bob_Esponja_Anos_60_Thumb_V3_1080x1920",1080)
  let jpg=createCanvas(1080,1920),ctx=jpg.getContext('2d');ctx.imageSmoothingQuality='high';ctx.drawImage(canvas,0,0,1080,1920)
- fs.writeFileSync('Bob_Esponja_Anos_60_Thumb_V2_1080x1920.jpg',jpg.toBuffer('image/jpeg',96))
+ fs.writeFileSync('Bob_Esponja_Anos_60_Thumb_V3_1080x1920.jpg',jpg.toBuffer('image/jpeg',96))
 }
 
 if (process.argv.includes('--letreiro')) {
