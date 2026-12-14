@@ -117,3 +117,4 @@ shorts/019-a-ilha-esquecida-short/output/*_Filmora.zip filter=lfs diff=lfs merge
 shorts/020-chapeuzinho-no-seculo-xxi/output/*.zip filter=lfs diff=lfs merge=lfs -text
 shorts/021-youtube-animadores/output/*_Filmora.zip filter=lfs diff=lfs merge=lfs -text
 shorts/022-ela-foi-cancelada/output/Goommymuffin_Ela_Foi_Cancelada_9x16.mp4 -filter -diff -merge -text
+shorts/023-bob-esponja-anos-60/output/Bob_Esponja_Anos_60_Massacote_Tube.mp4 -filter -diff -merge -text
