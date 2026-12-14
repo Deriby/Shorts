@@ -1,0 +1,101 @@
+{
+  "codec_video": "h264",
+  "resolucao": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "quadros": 3597,
+  "duracao_video_s": 59.95,
+  "codec_audio": "aac",
+  "duracao_audio_s": 59.95,
+  "amostragem_hz": 48000,
+  "canais": 2,
+  "lufs_i": -15.5,
+  "pico_verdadeiro_dbtp": -2.5,
+  "lra_lu": 0.9,
+  "decodificacao_completa": true,
+  "intervalos_pretos_45ms": 0,
+  "diferenca_maxima_pcm16_entre_soma_wfp_e_mix": 2,
+  "comparacao_de_audio_nos_cortes": [
+    {
+      "corte_quadro": 423,
+      "desvio_amostras": 0,
+      "correlacao": 0.999884
+    },
+    {
+      "corte_quadro": 1029,
+      "desvio_amostras": 0,
+      "correlacao": 0.999865
+    },
+    {
+      "corte_quadro": 1227,
+      "desvio_amostras": 0,
+      "correlacao": 0.99999
+    },
+    {
+      "corte_quadro": 1752,
+      "desvio_amostras": 0,
+      "correlacao": 0.999964
+    },
+    {
+      "corte_quadro": 2369,
+      "desvio_amostras": 0,
+      "correlacao": 0.999918
+    },
+    {
+      "corte_quadro": 2625,
+      "desvio_amostras": 0,
+      "correlacao": 0.999896
+    },
+    {
+      "corte_quadro": 2772,
+      "desvio_amostras": 0,
+      "correlacao": 0.999916
+    },
+    {
+      "corte_quadro": 3116,
+      "desvio_amostras": 0,
+      "correlacao": 0.999966
+    },
+    {
+      "corte_quadro": 3453,
+      "desvio_amostras": 0,
+      "correlacao": 0.999808
+    }
+  ],
+  "filmora": {
+    "arquivo": "Bob_Esponja_Anos_60_Massacote_Tube.wfp",
+    "sha256": "8b44986502aa72920e173e6f6cf24645630f63d995c5c2e967f3f6c920b258b5",
+    "faixas": {
+      "Musica": 1,
+      "Dery": 10,
+      "Mario": 43,
+      "Impactos": 3,
+      "Cenas · 9x16": 30,
+      "Janelas e memes": 6,
+      "Texto e nomes": 24,
+      "Reações": 5,
+      "Destaques": 2,
+      "Comentários e corações": 2,
+      "Corações 2": 1
+    },
+    "clipes": 127,
+    "midias": 118,
+    "transicoes": {
+      "Warp Zoom 6": 5,
+      "Vibrate": 3,
+      "SwingLeft": 7
+    },
+    "sobreposicoes": 40,
+    "quadros_chave": 243,
+    "efeitos_mario": 46,
+    "cortes_internos_de_voz": 9,
+    "quadros_retirados_entre_frases": 531,
+    "zip_crc_ok": true,
+    "religador_em_modo_verificacao_ok": true,
+    "midias_e_vinculos_conferidos": true,
+    "voz_pcm_reconstruida_identica_a_voz_tratada_cortada": true,
+    "aberto_no_aplicativo_filmora_nesta_validacao": false
+  }
+}

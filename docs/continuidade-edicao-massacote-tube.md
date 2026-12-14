@@ -1,5 +1,28 @@
 # Massacote Tube · continuidade da edição entre sessões
 
+## Shorts em 9:16
+
+| Ponto de partida | Referência aprovada | O que reproduzir |
+| --- | --- | --- |
+| Trechos de um longo do canal | [019 · A Ilha Esquecida](../shorts/019-a-ilha-esquecida-short/) | Parta do projeto em camadas. Mantenha as falas completas, as músicas, as cenas e o tempo das reações. Refaça câmera, escala e posição para o quadro vertical. |
+| Uma história com virada e reação | [022 · Ela foi CANCELADA!](../shorts/022-ela-foi-cancelada/) | Compare os primeiros 6,95 s com o trecho de 17 a 27,60 s. No primeiro, a pergunta conduz as entradas. No segundo, o ritmo e a reação no monitor fazem a piada. |
+| Comparação de dois desenhos | [023 · Bob Esponja nos anos 60](../shorts/023-bob-esponja-anos-60/) | Abra com os exemplos lado a lado. Aproxime o detalhe no instante em que é mencionado. Entre 39,45 e 46,22 s, observe quanto tempo os dois figurinos ficam visíveis para o público comparar. |
+
+O [relatório 020–023](relatorio-020-023.md) leva aos mapas de montagem com entradas, saídas, movimentos, sons e transições. As quantidades de cortes e efeitos dependem da gravação. Os dois vídeos mais recentes duram cerca de um minuto. Para cada novo pedido, observe a duração solicitada.
+
+1. **Voz primeiro.** Guarde o original. Reduza os graves excessivos e as plosivas, nivele a fala e encurte silêncios de gravação. Escute a emenda com o fim da palavra anterior e o início da próxima. Preserve a pausa que faz a piada funcionar. Mantenha voz, música e efeitos em faixas separadas. Confira a altura da voz depois de exportar, especialmente ao usar clipes compostos.
+2. **Ação e reação.** Marque as mudanças de ideia, escolha mídia que demonstre a frase e sincronize o efeito com o quadro do movimento. Use 2 a 4 segundos como referência para uma mudança visual com propósito. Um olhar, uma aproximação ou a entrada de uma janela podem sustentar o plano. Evite repetir a mesma tomada para falas diferentes.
+3. **Enquadramento.** Mantenha o Dery sentado no quarto e confira o encaixe na cadeira. Nas nuvens vermelhas, mostre o corpo inteiro sobre a plataforma e centralize quando ele fala sozinho. Deixe a janela do lado para onde ele olha. Confira o rosto, os pés, as bordas e o tamanho da mídia no ponto máximo do zoom.
+4. **Entrega.** Guarde o WFP e as mídias junto do MP4 correspondente. Confira a religação em outra pasta, os cortes de fala, os picos e as transições. Registre separadamente os testes no arquivo, no MP4 e no Filmora.
+
+### Capas de Shorts
+
+O modelo fixo é a capa do Sonic **OS FÃS ESTÃO PISTOLA** enviada pelo Deriby. Use papel branco com rabiscos nos cantos, lápis de cor saturado e traços visíveis. Agrupe personagens e letreiro no centro da arte vertical, mantendo margens que funcionem também na grade do celular. O título fica na base em duas linhas compactas, branca e vermelha, com faces low poly, profundidade escura e contorno branco. Confira a seta curva vermelha em tamanho pequeno. A ponta deve apontar para o detalhe sem cobrir o rosto.
+
+No [histórico da capa 023](../shorts/023-bob-esponja-anos-60/#capa-mais-recente), a chamada é **OS FÃS FICARAM PISTOLA**. A V3 corrige a seta da V2 e aguarda avaliação. Use a referência do Sonic nas próximas artes. Registre o retorno sobre uma capa separadamente da aprovação do vídeo.
+
+## Vídeos longos em 16:9
+
 A referência para vídeos longos é o acabamento de *A Ilha Esquecida* editado e aprovado pelo Deriby. A decisão de seguir essa versão já está tomada. Comece pelo [registro da edição aprovada](../shorts/018-a-ilha-esquecida/REFERENCIA_EDICAO_APROVADA.md) e pelo [padrão V2.1](padrao-edicao-massacote-tube-v2-1.md).
 
 ## De qual material partir
