@@ -1,0 +1,306 @@
+﻿Plano;Início mm:ss:ff;Fim exclusivo;Trecho de voz;Cenário;Base;Camadas;Fonte do recorte;Segundo na fonte;Transição de entrada;Som do Mario iniciado neste plano
+1;00:00:00;00:01:17;1;Quarto;Dery_17.mp4;;;;;00:01:15 Mario_swooper_25.wav
+2;00:01:17;00:03:18;1;Monitor;Monitor.png;Tela_002_g106.mp4;Tenor / drawing-tablet https://media1.tenor.com/m/OWBjCAPdcXkAAAAC/pov-artist.gif;0.0;Warp Zoom 6;
+3;00:03:18;00:05:04;1;Monitor;Monitor.png;Tela_003_g127.mp4, Destaque_003.png;Tenor / pay-me https://media1.tenor.com/m/q37vAG_sEswAAAAC/pay-me.gif;0.0;;00:03:26 Mario_coin_21.wav
+4;00:05:04;00:07:01;1;Nuvens • janela lateral;Dery_46.mp4;Tela_004_23.mp4;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;16.0;;00:05:09 Mario_clap-pop_25.wav
+5;00:07:01;00:08:17;2;Quarto • detalhe;Dery_13.mp4;;;;;
+6;00:08:17;00:09:23;2;Quarto;Dery_38.mp4;;;;;00:08:17 Mario_jump_25.wav
+7;00:09:23;00:11:17;2;Monitor;Monitor.png;Tela_007_g129.mp4;Tenor / dog-side-eye https://media1.tenor.com/m/5laBYESlyu8AAAAC/side-eye-dog-side-eye.gif;0.0;;00:09:24 Mario_bump_22.wav
+8;00:11:17;00:14:11;2;Nuvens • janela lateral;Dery_39.mp4;Tela_008_g88.mp4;Tenor / money-counting https://media1.tenor.com/m/DOgH4EVC2wgAAAAC/kat.gif;0.0;;00:11:24 Mario_score-tally-start_26.wav
+9;00:14:11;00:15:18;2;Quarto • detalhe;Dery_09.mp4;;;;;
+10;00:15:18;00:17:02;2;Monitor;Monitor.png;Tela_010_g14.mp4, Destaque_010.png;Tenor / evil-laugh https://media1.tenor.com/m/GrXlp-GqIgEAAAAC/deep-roy-laughing.gif;0.0;Vibrate;00:15:20 Mario_correct_24.wav
+11;00:17:02;00:19:16;3;Quarto;Dery_57.mp4;;;;;
+12;00:19:16;00:21:07;3;Monitor;Monitor.png;Tela_012_g103.mp4;Tenor / sketchbook https://media1.tenor.com/m/JyX0M-emFewAAAAC/art-drawing.gif;0.0;;
+13;00:21:07;00:22:26;3;Tela cheia;Tela_013_57.mp4;;Sweet Bite (1080p_24fps_H264-128kbit_AAC-inglês).mp4;1.0;Warp Zoom 6;00:21:07 Mario_sprout_26.wav
+14;00:22:26;00:24:19;3;Quarto • detalhe;Dery_59.mp4;;;;;
+15;00:24:19;00:25:28;3;Monitor;Monitor.png;Tela_015_g140.mp4;Tenor / folder https://media1.tenor.com/m/3OttOiE-u6wAAAAC/carpeta-infinity-folder.gif;0.0;;00:24:20 Mario_door_26.wav
+16;00:25:28;00:28:00;3;Tela cheia;Tela_016_62.png;Destaque_016.png;Untitled-design-2024-08-24T110727.520-1074288761.png;0.0;Vibrate;00:26:01 Mario_thunder_24.wav
+17;00:28:00;00:29:28;4;Nuvens • Dery ao centro;Dery_93.mp4;;;;SwingLeft;
+18;00:29:28;00:32:06;4;Nuvens • janela lateral;Dery_18.mp4;Tela_018_31.mp4;Marvel & Capcom Hug It Out (1080p_24fps_H264-128kbit_AAC-inglês).mp4;36.0;;
+19;00:32:06;00:34:04;4;Nuvens • janela central;Nuvens.mp4;Tela_019_37.mp4;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;2.0;;
+20;00:34:04;00:36:10;4;Monitor;Monitor.png;Tela_020_g21.mp4;Tenor / confused https://media1.tenor.com/m/TsmJ8yVex4kAAAAC/what-the-dog-dog-loading.gif;0.0;;00:34:05 Mario_incorrect_25.wav
+21;00:36:10;00:38:08;5;Quarto;Dery_38.mp4;;;;;
+22;00:38:08;00:41:18;5;Cartela;Fundo_Z0.png;Cartela_0.png;;;Warp Zoom 6;00:38:09 Mario_power-up_27.wav
+23;00:41:18;00:43:18;5;Cartela;Fundo_Z34.png;Cartela_34.png;;;Vibrate;00:41:22 Mario_yoshi-stomp_18.wav, 00:43:15 Mario_screen-scroll_24.wav
+24;00:43:18;00:45:12;6;Capítulo;Fundo_A1.png;Retrato_1.png, Nome_1.png;;;Neon Mosaic Transition 01;00:44:01 Mario_item-reserve_24.wav
+25;00:45:12;00:47:03;7;Quarto • detalhe;Dery_16.mp4;;;;;
+26;00:47:03;00:50:10;7;Nuvens • janela lateral;Dery_63.mp4;Tela_026_53.png;speed.png;0.0;;00:47:08 Mario_map-move_25.wav, 00:50:08 Mario_cape-fly_25.wav
+27;00:50:10;00:52:22;7;Nuvens • janela central;Nuvens.mp4;Tela_027_52.mp4, Destaque_027.png;something happened to gogo (2160p_24fps_AV1-128kbit_AAC-inglês).mp4;1.0;Warp Zoom 6;
+28;00:52:22;00:55:19;7;Nuvens • janela central;Nuvens.mp4;Tela_028_52.mp4;something happened to gogo (2160p_24fps_AV1-128kbit_AAC-inglês).mp4;16.0;;00:52:23 Mario_jump_26.wav
+29;00:55:19;00:57:27;8;Quarto;Dery_76.mp4;;;;;
+30;00:57:27;01:01:04;8;Nuvens • janela lateral;Dery_43.mp4;Tela_030_54.png, Destaque_030.png;speedo2.png;0.0;;00:57:28 Mario_message-box_26.wav
+31;01:01:04;01:03:21;8;Monitor;Monitor.png;Tela_031_54.png;speedo2.png;0.0;Warp Zoom 6;
+32;01:03:21;01:06:06;8;Tela cheia;Tela_032_59.mp4;;Tekken - The Mishima Hairline (1080p_25fps_H264-128kbit_AAC-inglês).mp4;51.0;;01:03:24 Mario_kick1_24.wav
+33;01:06:06;01:08:23;8;Tela cheia;Tela_033_31.mp4;;Marvel & Capcom Hug It Out (1080p_24fps_H264-128kbit_AAC-inglês).mp4;47.0;;
+34;01:08:23;01:11:04;9;Quarto • detalhe;Dery_03.mp4;;;;;
+35;01:11:04;01:14:05;9;Nuvens • janela lateral;Dery_65.mp4;Tela_035_59.mp4;Tekken - The Mishima Hairline (1080p_25fps_H264-128kbit_AAC-inglês).mp4;100.0;;01:11:09 Mario_clap-pop_25.wav
+36;01:14:05;01:15:23;9;Tela cheia;Tela_036_59.mp4;;Tekken - The Mishima Hairline (1080p_25fps_H264-128kbit_AAC-inglês).mp4;15.0;;01:14:09 Mario_bump_21.wav
+37;01:15:23;01:17:07;9;Monitor;Monitor.png;Tela_037_25.mp4;gogo-stare-3674608528.gif;0.0;;01:15:25 Mario_spring_24.wav, 01:17:03 Mario_screen-scroll_26.wav
+38;01:17:07;01:19:23;10;Quarto;Dery_38.mp4;;;;SwingLeft;
+39;01:19:23;01:21:19;10;Nuvens • janela central;Nuvens.mp4;Tela_039_6.png;9726abd2bcf2cc3c517822809de55e8703cb3bfc-366464257.jpg;0.0;;
+40;01:21:19;01:23:27;10;Monitor;Monitor.png;Tela_040_g71.mp4;Tenor / awkward-look https://media1.tenor.com/m/KzF1D7PzEOIAAAAC/dog-meme.gif;0.0;;01:21:19 Mario_bump_24.wav
+41;01:23:27;01:25:23;11;Nuvens • Dery ao centro;Dery_92.mp4;;;;;
+42;01:25:23;01:27:11;11;Nuvens • janela lateral;Dery_86.mp4;Tela_042_g49.mp4;Tenor / cat-sunglasses https://media1.tenor.com/m/7WZF22MQob8AAAAC/minhdzhihi.gif;0.0;;01:25:28 Mario_clap-pop_25.wav
+43;01:27:11;01:29:23;11;Monitor;Monitor.png;Tela_043_g92.mp4;Tenor / nervous-laugh https://media1.tenor.com/m/iUQsEEfut44AAAAC/nervous.gif;0.0;Vibrate;01:27:15 Mario_pipe-power-down_25.wav
+44;01:29:23;01:32:18;12;Nuvens • janela lateral;Dery_73.mp4;Tela_044_53.png;speed.png;0.0;SwingLeft;
+45;01:32:18;01:35:06;12;Monitor;Monitor.png;Tela_045_g35.mp4;Tenor / mind-blown https://media1.tenor.com/m/IklKDJCAZHgAAAAC/confused-cat.gif;0.0;;01:32:20 Mario_jump_25.wav, 01:35:04 Mario_cape-fly_25.wav
+46;01:35:06;01:37:27;12;Nuvens • janela central;Nuvens.mp4;Tela_046_52.mp4;something happened to gogo (2160p_24fps_AV1-128kbit_AAC-inglês).mp4;24.0;;
+47;01:37:27;01:40:21;13;Quarto;Dery_38.mp4;;;;;
+48;01:40:21;01:43:15;13;Tela cheia;Tela_048_31.mp4;;Marvel & Capcom Hug It Out (1080p_24fps_H264-128kbit_AAC-inglês).mp4;85.0;;
+49;01:43:15;01:45:17;13;Quarto • detalhe;Dery_29.mp4;;;;;
+50;01:45:17;01:48:12;13;Nuvens • janela central;Nuvens.mp4;Tela_050_52.mp4;something happened to gogo (2160p_24fps_AV1-128kbit_AAC-inglês).mp4;31.0;Warp Zoom 6;01:45:17 Mario_spin_27.wav
+51;01:48:12;01:50:23;14;Nuvens • Dery ao centro;Dery_74.mp4;;;;;
+52;01:50:23;01:54:05;14;Nuvens • janela lateral;Dery_23.mp4;Tela_052_55.png;speedoru-PUNCH-PUNCH-FOREVER-Мультфильмы-cartoon-ero-8963788-4277839564.jpg;0.0;;01:50:28 Mario_clap-pop_25.wav
+53;01:54:05;01:57:00;14;Monitor;Monitor.png;Tela_053_g66.mp4;Tenor / applause https://media1.tenor.com/m/52m2xgRJeSgAAAAC/clapping-clap.gif;0.0;;01:54:07 Mario_1up_25.wav
+54;01:57:00;01:59:23;15;Quarto;Dery_57.mp4;;;;;
+55;01:59:23;02:02:03;15;Monitor;Monitor.png;Tela_055_g69.mp4;Tenor / awkward-look https://media1.tenor.com/m/tEEjB0RnxyAAAAAC/puppet-awkward.gif;0.0;;01:59:26 Mario_yoshi-gulp_24.wav, 02:02:00 Mario_screen-scroll_24.wav
+56;02:02:03;02:04:12;16;Capítulo;Fundo_A2.png;Retrato_2.png, Nome_2.png;;;Neon Mosaic Transition 01;02:02:16 Mario_item-reserve_24.wav
+57;02:04:12;02:07:06;17;Nuvens • janela lateral;Dery_02.mp4;Tela_057_4.png;800x450-1451278780.jpg;0.0;SwingLeft;02:04:17 Mario_map-move_25.wav, 02:07:04 Mario_swooper_25.wav
+58;02:07:06;02:10:05;17;Nuvens • janela central;Nuvens.mp4;Tela_058_41.mp4;Pac-Man Ghost Girls Chase! animation by minus8 (1080p_60fps_H264-128kbit_AAC).mp4;1.0;;
+59;02:10:05;02:13:07;17;Tela cheia;Tela_059_37.mp4;Destaque_059.png;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;6.0;;
+60;02:13:07;02:16:23;17;Tela cheia;Tela_060_37.mp4;;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;10.0;;
+61;02:16:23;02:19:19;18;Quarto;Dery_38.mp4;;;;;
+62;02:19:19;02:22:21;18;Nuvens • janela lateral;Dery_08.mp4;Tela_062_41.mp4;Pac-Man Ghost Girls Chase! animation by minus8 (1080p_60fps_H264-128kbit_AAC).mp4;45.0;;02:19:24 Mario_clap-pop_25.wav
+63;02:22:21;02:25:19;18;Monitor;Monitor.png;Tela_063_g86.mp4;Tenor / watching-you https://media1.tenor.com/m/NlrNZEHvXRwAAAAC/watching-you-2025-memes.gif;0.0;Warp Zoom 6;02:22:21 Mario_message-box_26.wav
+64;02:25:19;02:28:13;19;Quarto • detalhe;Dery_25.mp4;;;;;
+65;02:28:13;02:31:25;19;Nuvens • janela central;Nuvens.mp4;Tela_065_l37.mp4, Destaque_065.png;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;13.0;;02:28:18 Mario_spin_25.wav
+66;02:31:25;02:34:27;19;Tela cheia;Tela_066_l37.mp4;;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;13.0;;02:31:25 Mario_map-move_24.wav
+67;02:34:27;02:37:17;20;Monitor;Monitor.png;Tela_067_g115.mp4;Tenor / cassette https://media1.tenor.com/m/okaOzA7E7N4AAAAC/cassette-tape.gif;0.0;SwingLeft;02:34:28 Mario_bump_24.wav
+68;02:37:17;02:39:21;20;Tela cheia;Tela_068_37.mp4;;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;25.0;;
+69;02:39:21;02:41:25;20;Monitor;Monitor.png;Tela_069_g28.mp4;Tenor / cat-vibing https://media1.tenor.com/m/3fWNoUgRYFEAAAAC/cat-vibe-cat-meme.gif;0.0;;02:39:22 Mario_jump_26.wav
+70;02:41:25;02:43:15;21;Quarto • detalhe;Dery_71.mp4;;;;;
+71;02:43:15;02:45:06;21;Monitor;Monitor.png;Tela_071_g18.mp4;Tenor / embarrassed https://media1.tenor.com/m/aNTP2Pm5Av4AAAAC/dog-staring.gif;0.0;;02:43:16 Mario_incorrect_25.wav
+72;02:45:06;02:48:10;22;Nuvens • janela lateral;Dery_58.mp4;Tela_072_38.png;minus8.jpg;0.0;;
+73;02:48:10;02:51:01;22;Nuvens • janela central;Nuvens.mp4;Tela_073_41.mp4;Pac-Man Ghost Girls Chase! animation by minus8 (1080p_60fps_H264-128kbit_AAC).mp4;18.0;;02:48:11 Mario_spin_26.wav
+74;02:51:01;02:53:07;22;Quarto;Dery_38.mp4;;;;;
+75;02:53:07;02:55:23;22;Nuvens • janela lateral;Dery_28.mp4;Tela_075_21.png;E0ZseFxwrlHBDpYg-3289464541.jpg;0.0;;02:53:12 Mario_clap-pop_25.wav
+76;02:55:23;02:58:13;23;Quarto;Dery_57.mp4;;;;;
+77;02:58:13;03:01:11;23;Cartela;Fundo_Zgal.png;Cartela_gal.png;;;Warp Zoom 6;02:58:17 Mario_message-box_25.wav
+78;03:01:11;03:03:24;23;Cartela;Fundo_Zguy.png;Cartela_guy.png;;;;03:01:15 Mario_map-move_25.wav
+79;03:03:24;03:05:29;23;Quarto • detalhe;Dery_49.mp4;;;;;
+80;03:05:29;03:07:25;24;Nuvens • Dery ao centro;Dery_80.mp4;;;;SwingLeft;
+81;03:07:25;03:10:24;24;Nuvens • janela lateral;Dery_11.mp4;Tela_081_37.mp4;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;32.0;;03:07:26 Mario_jump_26.wav
+82;03:10:24;03:13:26;24;Quarto • detalhe;Dery_56.mp4;;;;;03:13:24 Mario_cape-fly_25.wav
+83;03:13:26;03:17:00;25;Nuvens • janela central;Nuvens.mp4;Tela_083_8.mp4;Camel by Camel - Sandy Marton ¦ Zone Ankha (Cover⁄Remake with lyrics) (1080p_24fps_H264-128kbit_AAC).mp4;77.0;;
+84;03:17:00;03:19:01;26;Monitor;Monitor.png;Tela_084_g43.mp4;Tenor / shocked-cat https://media1.tenor.com/m/xQM3D2rSud0AAAAC/shocked-cat.gif;0.0;;03:17:01 Mario_pause_23.wav
+85;03:19:01;03:20:29;27;Quarto • detalhe;Dery_34.mp4;;;;SwingLeft;03:19:03 Mario_bump_20.wav
+86;03:20:29;03:23:18;28;Quarto;Dery_38.mp4;;;;;
+87;03:23:18;03:26:09;28;Nuvens • janela lateral;Dery_77.mp4;Tela_087_41.mp4;Pac-Man Ghost Girls Chase! animation by minus8 (1080p_60fps_H264-128kbit_AAC).mp4;29.0;;03:23:23 Mario_map-move_25.wav, 03:26:07 Mario_cape-fly_25.wav
+88;03:26:09;03:29:02;28;Nuvens • janela central;Nuvens.mp4;Tela_088_41.mp4;Pac-Man Ghost Girls Chase! animation by minus8 (1080p_60fps_H264-128kbit_AAC).mp4;61.0;Warp Zoom 6;
+89;03:29:02;03:31:15;28;Tela cheia;Tela_089_37.mp4;;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;39.0;;
+90;03:31:15;03:33:28;28;Nuvens • janela central;Nuvens.mp4;Tela_090_37.mp4;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;55.0;;03:31:16 Mario_spin-recoil_24.wav
+91;03:33:28;03:36:08;29;Quarto;Dery_76.mp4;;;;;
+92;03:36:08;03:38:09;29;Monitor;Monitor.png;Tela_092_g120.mp4;Tenor / thinking-cat https://media1.tenor.com/m/sF-65FzDeFIAAAAC/cat-pondering-cat.gif;0.0;;03:36:11 Mario_message-box_25.wav
+93;03:38:09;03:39:27;29;Monitor;Monitor.png;Tela_093_g25.mp4;Tenor / dancing-dog https://media1.tenor.com/m/NVP2kRD7CHsAAAAC/dancing-dog.gif;0.0;;03:38:10 Mario_jump_25.wav
+94;03:39:27;03:41:23;29;Monitor;Monitor.png;Tela_094_g17.mp4;Tenor / close-laptop https://media1.tenor.com/m/gh5_5xsZvr4AAAAC/closing-computer.gif;0.0;;03:40:05 Mario_yoshi-stomp_18.wav, 03:41:20 Mario_screen-scroll_24.wav
+95;03:41:23;03:43:23;30;Capítulo;Fundo_A3.png;Retrato_3.png, Nome_3.png;;;Neon Mosaic Transition 01;03:42:06 Mario_item-reserve_24.wav
+96;03:43:23;03:45:07;31;Quarto;Dery_38.mp4;;;;;
+97;03:45:07;03:47:13;31;Monitor;Monitor.png;Tela_097_g109.mp4, Destaque_097.png;Tenor / tiktok https://media1.tenor.com/m/bzDX8n8D1WEAAAAC/meme.gif;0.0;Warp Zoom 6;03:45:13 Mario_map-move_25.wav
+98;03:47:13;03:49:16;31;Quarto • detalhe;Dery_79.mp4;;;;;
+99;03:49:16;03:52:16;31;Nuvens • janela lateral;Dery_45.mp4;Tela_099_77.mp4;최면술 Vs Ankha Vs Howcow Dance Battle #최면술 #howcow #ankha (1080p_60fps_H264-128kbit_AAC).mp4;2.0;;03:49:21 Mario_clap-pop_25.wav
+100;03:52:16;03:54:23;31;Tela cheia;Tela_100_8.mp4;Destaque_100.png;Camel by Camel - Sandy Marton ¦ Zone Ankha (Cover⁄Remake with lyrics) (1080p_24fps_H264-128kbit_AAC).mp4;110.0;;
+101;03:54:23;03:57:07;32;Nuvens • janela lateral;Dery_52.mp4;Tela_101_8.mp4;Camel by Camel - Sandy Marton ¦ Zone Ankha (Cover⁄Remake with lyrics) (1080p_24fps_H264-128kbit_AAC).mp4;127.0;SwingLeft;
+102;03:57:07;04:00:03;32;Nuvens • janela central;Nuvens.mp4;Tela_102_35.mp4;Merry Merry Christmas (And A Happy New Horizons) (3840p_30fps_AV1-128kbit_AAC).mp4;70.0;;
+103;04:00:03;04:01:00;33;Tela cheia;Tela_103_8.mp4;Destaque_103.png;Camel by Camel - Sandy Marton ¦ Zone Ankha (Cover⁄Remake with lyrics) (1080p_24fps_H264-128kbit_AAC).mp4;130.0;Vibrate;04:00:05 Mario_correct_23.wav
+104;04:01:00;04:03:08;34;Quarto • detalhe;Dery_85.mp4;;;;;04:03:06 Mario_swooper_25.wav
+105;04:03:08;04:06:15;34;Monitor;Monitor.png;Tela_105_g153.mp4;Tenor / spinning-record https://media1.tenor.com/m/ylmhPKyCg_sAAAAC/no-background-spinning-record.gif;0.0;;
+106;04:06:15;04:09:02;34;Cartela;Fundo_Z85.png;Cartela_85.png;;;;04:06:20 Mario_coin_24.wav
+107;04:09:02;04:11:07;34;Cartela;Fundo_Zmarton.png;Cartela_marton.png;;;;
+108;04:11:07;04:14:00;35;Quarto;Dery_38.mp4;;;;;
+109;04:14:00;04:16:15;35;Nuvens • janela lateral;Dery_54.mp4;Tela_109_g114.mp4;Tenor / cassette https://media1.tenor.com/m/PjXg6OK_mmUAAAAC/dude-bro-party-massacre-iii-party-hard.gif;0.0;;
+110;04:16:15;04:18:27;35;Monitor;Monitor.png;Tela_110_g33.mp4;Tenor / mind-blown https://media1.tenor.com/m/3eIvVsG3yPYAAAAC/the-universe-tim-and-eric-mind-blown.gif;0.0;;04:16:15 Mario_magikoopa-magic_26.wav
+111;04:18:27;04:21:19;35;Nuvens • janela central;Nuvens.mp4;Tela_111_8.mp4;Camel by Camel - Sandy Marton ¦ Zone Ankha (Cover⁄Remake with lyrics) (1080p_24fps_H264-128kbit_AAC).mp4;153.0;Warp Zoom 6;
+112;04:21:19;04:24:19;36;Nuvens • janela lateral;Dery_89.mp4;Tela_112_71.png;zone sama.png;0.0;;04:21:24 Mario_map-move_25.wav
+113;04:24:19;04:27:17;36;Monitor;Monitor.png;Tela_113_45.png;Screenshot_1.png;0.0;;
+114;04:27:17;04:30:13;36;Nuvens • janela central;Nuvens.mp4;Tela_114_38.png;minus8.jpg;0.0;;04:30:09 Mario_screen-scroll_26.wav
+115;04:30:13;04:33:10;37;Quarto;Dery_57.mp4;;;;SwingLeft;
+116;04:33:10;04:36:00;37;Nuvens • janela lateral;Dery_39.mp4;Tela_116_75.png;Zone_tan_Zone_sama_Halloween-78345-1326913585.png;0.0;;
+117;04:36:00;04:39:08;37;Monitor;Monitor.png;Tela_117_73.mp4;Zone-tan Has No Regrets (2160p_60fps_AV1-128kbit_AAC).mp4;0.0;;04:36:01 Mario_bump_24.wav
+118;04:39:08;04:40:23;38;Quarto • detalhe;Dery_13.mp4;;;;;
+119;04:40:23;04:43:29;38;Nuvens • janela central;Nuvens.mp4;Tela_119_74.png, Destaque_119.png;Zone_tan_Zone_sama-182969-3219505193.png;0.0;;04:40:28 Mario_clap-pop_25.wav
+120;04:43:29;04:47:22;39;Nuvens • janela lateral;Dery_81.mp4;Tela_120_73.mp4;Zone-tan Has No Regrets (2160p_60fps_AV1-128kbit_AAC).mp4;3.3;;
+121;04:47:22;04:50:05;39;Tela cheia;Tela_121_74.png;;Zone_tan_Zone_sama-182969-3219505193.png;0.0;Warp Zoom 6;04:47:22 Mario_item-reserve_24.wav
+122;04:50:05;04:52:19;39;Monitor;Monitor.png;Tela_122_75.png;Zone_tan_Zone_sama_Halloween-78345-1326913585.png;0.0;;
+123;04:52:19;04:55:02;39;Cartela;Fundo_Znews.png;Cartela_news.png;;;;04:52:20 Mario_message-box_25.wav
+124;04:55:02;04:57:27;39;Tela cheia;Tela_124_73.mp4;;Zone-tan Has No Regrets (2160p_60fps_AV1-128kbit_AAC).mp4;6.5;;
+125;04:57:27;04:59:19;40;Quarto;Dery_38.mp4;;;;;
+126;04:59:19;05:01:11;40;Quarto • detalhe;Dery_59.mp4;;;;;04:59:22 Mario_clap-pop_21.wav, 05:01:07 Mario_screen-scroll_26.wav
+127;05:01:11;05:03:16;41;Nuvens • Dery ao centro;Dery_93.mp4;;;;SwingLeft;
+128;05:03:16;05:06:20;41;Nuvens • janela lateral;Dery_83.mp4;Tela_128_8.mp4;Camel by Camel - Sandy Marton ¦ Zone Ankha (Cover⁄Remake with lyrics) (1080p_24fps_H264-128kbit_AAC).mp4;106.0;;05:03:21 Mario_clap-pop_25.wav
+129;05:06:20;05:09:07;41;Tela cheia;Tela_129_77.mp4;;최면술 Vs Ankha Vs Howcow Dance Battle #최면술 #howcow #ankha (1080p_60fps_H264-128kbit_AAC).mp4;18.0;;
+130;05:09:07;05:11:24;41;Monitor;Monitor.png;Tela_130_g29.mp4;Tenor / cat-vibing https://media1.tenor.com/m/aNKgtdT5ymEAAAAC/cat-dance-cat.gif;0.0;;05:11:22 Mario_swooper_25.wav
+131;05:11:24;05:14:11;42;Monitor;Monitor.png;Tela_131_20.mp4;dog of camel (1080p_60fps_H264-128kbit_AAC).mp4;1.0;Warp Zoom 6;
+132;05:14:11;05:16:12;42;Tela cheia;Tela_132_20.mp4;Destaque_132.png;dog of camel (1080p_60fps_H264-128kbit_AAC).mp4;5.0;Vibrate;05:14:13 Mario_yoshi_25.wav
+133;05:16:12;05:18:20;42;Nuvens • janela central;Nuvens.mp4;Tela_133_35.mp4;Merry Merry Christmas (And A Happy New Horizons) (3840p_30fps_AV1-128kbit_AAC).mp4;92.0;;05:16:12 Mario_spin_25.wav
+134;05:18:20;05:20:27;42;Tela cheia;Tela_134_77.mp4;;최면술 Vs Ankha Vs Howcow Dance Battle #최면술 #howcow #ankha (1080p_60fps_H264-128kbit_AAC).mp4;39.0;;
+135;05:20:27;05:23:13;43;Quarto;Dery_38.mp4;;;;;
+136;05:23:13;05:26:18;43;Monitor;Monitor.png;Tela_136_g161.mp4;Tenor / dancing-cat https://media1.tenor.com/m/_NakKlSorF8AAAAC/dance-dance-dance-cute.gif;0.0;;
+137;05:26:18;05:28:13;44;Quarto • detalhe;Dery_16.mp4;;;;;
+138;05:28:13;05:31:12;44;Cartela;Fundo_Z21.png;Cartela_21.png;;;;05:28:15 Mario_map-move_23.wav
+139;05:31:12;05:34:10;44;Nuvens • janela lateral;Dery_20.mp4;Tela_139_8.mp4;Camel by Camel - Sandy Marton ¦ Zone Ankha (Cover⁄Remake with lyrics) (1080p_24fps_H264-128kbit_AAC).mp4;162.0;;05:31:17 Mario_clap-pop_25.wav
+140;05:34:10;05:35:24;45;Nuvens • Dery ao centro;Dery_24.mp4;;;;;
+141;05:35:24;05:37:20;45;Monitor;Monitor.png;Tela_141_g67.mp4;Tenor / applause https://media1.tenor.com/m/nnS2iivMglgAAAAC/very-good.gif;0.0;;05:35:24 Mario_correct_25.wav
+142;05:37:20;05:40:16;46;Quarto;Dery_57.mp4;;;;SwingLeft;
+143;05:40:16;05:43:04;46;Nuvens • janela lateral;Dery_70.mp4;Tela_143_35.mp4;Merry Merry Christmas (And A Happy New Horizons) (3840p_30fps_AV1-128kbit_AAC).mp4;122.0;;
+144;05:43:04;05:45:05;46;Nuvens • janela central;Nuvens.mp4;Tela_144_77.mp4;최면술 Vs Ankha Vs Howcow Dance Battle #최면술 #howcow #ankha (1080p_60fps_H264-128kbit_AAC).mp4;30.0;;
+145;05:45:05;05:46:29;46;Monitor;Monitor.png;Tela_145_g160.mp4;Tenor / dancing-cat https://media1.tenor.com/m/5BYK-WS0__gAAAAC/cool-fun.gif;0.0;;
+146;05:46:29;05:49:01;47;Quarto • detalhe;Dery_29.mp4;;;;;
+147;05:49:01;05:51:10;47;Nuvens • janela lateral;Dery_18.mp4;Tela_147_8.mp4;Camel by Camel - Sandy Marton ¦ Zone Ankha (Cover⁄Remake with lyrics) (1080p_24fps_H264-128kbit_AAC).mp4;52.0;;
+148;05:51:10;05:54:00;47;Monitor;Monitor.png;Tela_148_g131.mp4;Tenor / dog-side-eye https://media1.tenor.com/m/_i0guq0Kh_8AAAAC/ayo-dog.gif;0.0;Vibrate;05:51:12 Mario_pause_24.wav, 05:53:27 Mario_screen-scroll_24.wav
+149;05:54:00;05:56:03;48;Capítulo;Fundo_A4.png;Retrato_4.png, Nome_4.png;;;Neon Mosaic Transition 01;05:54:13 Mario_item-reserve_24.wav
+150;05:56:03;05:58:13;49;Quarto;Dery_38.mp4;;;;;
+151;05:58:13;06:01:01;49;Nuvens • janela lateral;Dery_32.mp4;Tela_151_12.png, Destaque_151.png;derp.png;0.0;;05:58:18 Mario_map-move_25.wav
+152;06:01:01;06:03:21;49;Nuvens • janela central;Nuvens.mp4;Tela_152_13.png;derp2.png;0.0;;06:01:04 Mario_map-move_25.wav, 06:03:19 Mario_cape-fly_25.wav
+153;06:03:21;06:06:27;49;Tela cheia;Tela_153_23.mp4;Destaque_153.png;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;1.0;Warp Zoom 6;
+154;06:06:27;06:08:29;50;Quarto • detalhe;Dery_03.mp4;;;;;
+155;06:08:29;06:12:17;50;Tela cheia;Tela_155_23.mp4;;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;5.3;;06:09:07 Mario_thunder_25.wav
+156;06:12:17;06:15:03;51;Tela cheia;Tela_156_23.mp4;;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;11.0;;
+157;06:15:03;06:17:25;51;Tela cheia;Tela_157_23.mp4;;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;27.6;;06:15:04 Mario_bump_22.wav
+158;06:17:25;06:19:22;51;Nuvens • janela lateral;Dery_46.mp4;Tela_158_24.png;fjCoBq-3994058076.jpg;0.0;SwingLeft;06:18:00 Mario_clap-pop_25.wav
+159;06:19:22;06:22:01;51;Nuvens • janela central;Nuvens.mp4;Tela_159_9.png;chuchu-(derpixon)-bonbon-(derpixon)-Maid-7051890-1850658302.jpg;0.0;;
+160;06:22:01;06:24:25;52;Nuvens • janela lateral;Dery_05.mp4;Tela_160_3.png;505d56a4be6b31bed333609610b7a62a20e7284e-142283363.png;0.0;;
+161;06:24:25;06:27:14;52;Quarto;Dery_38.mp4;;;;;
+162;06:27:14;06:29:28;52;Nuvens • janela central;Nuvens.mp4;Tela_162_62.png;Untitled-design-2024-08-24T110727.520-1074288761.png;0.0;;06:27:14 Mario_magikoopa-magic_26.wav
+163;06:29:28;06:32:10;53;Quarto • detalhe;Dery_66.mp4;;;;;
+164;06:32:10;06:34:26;53;Monitor;Monitor.png;Tela_164_g41.mp4;Tenor / typing-cat https://media1.tenor.com/m/EKmO2VWYor4AAAAC/typing-typing-furiously.gif;0.0;;
+165;06:34:26;06:37:21;53;Nuvens • janela central;Nuvens.mp4;Tela_165_26.png;HGYNgDHa4AAYPy1-2533291638.jpg;0.0;;
+166;06:37:21;06:40:19;53;Monitor;Monitor.png;Tela_166_g31.mp4;Tenor / wait-a-minute https://media1.tenor.com/m/kGTtCmYYmvsAAAAC/confused-what.gif;0.0;;06:37:21 Mario_incorrect_26.wav
+167;06:40:19;06:43:05;54;Quarto;Dery_76.mp4;;;;;06:43:03 Mario_swooper_25.wav
+168;06:43:05;06:45:25;54;Nuvens • janela central;Nuvens.mp4;Tela_168_23.mp4;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;14.0;;
+169;06:45:25;06:48:14;54;Tela cheia;Tela_169_23.mp4;;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;17.2;Warp Zoom 6;06:45:29 Mario_thunder_26.wav
+170;06:48:14;06:50:14;54;Nuvens • janela lateral;Dery_86.mp4;Tela_170_23.mp4;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;8.8;;06:48:19 Mario_clap-pop_25.wav
+171;06:50:14;06:52:00;54;Tela cheia;Tela_171_23.mp4;;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;25.5;;
+172;06:52:00;06:54:03;55;Quarto • detalhe;Dery_71.mp4;;;;;
+173;06:54:03;06:56:16;55;Nuvens • janela lateral;Dery_48.mp4;Tela_173_13.png;derp2.png;0.0;;
+174;06:56:16;06:58:26;55;Monitor;Monitor.png;Tela_174_g68.mp4;Tenor / applause https://media1.tenor.com/m/MZvYakVtb2sAAAAC/standing-ovation.gif;0.0;;06:56:19 Mario_1up_26.wav
+175;06:58:26;07:01:10;56;Cartela;Fundo_Z25.png;Cartela_25.png;;;SwingLeft;
+176;07:01:10;07:03:14;56;Quarto;Dery_38.mp4;;;;;
+177;07:03:14;07:06:04;56;Cartela;Fundo_Zpause.png;Cartela_pause.png;;;;07:03:18 Mario_pause_25.wav
+178;07:06:04;07:07:29;56;Quarto • detalhe;Dery_09.mp4;Destaque_178.png;;;;
+179;07:07:29;07:09:29;57;Nuvens • Dery ao centro;Dery_94.mp4;;;;;
+180;07:09:29;07:12:12;57;Monitor;Monitor.png;Tela_180_g23.mp4;Tenor / confused https://media1.tenor.com/m/Q1CNnkTVw9IAAAAC/confused-confused-look.gif;0.0;Vibrate;07:10:03 Mario_bump_23.wav
+181;07:12:12;07:15:13;57;Nuvens • janela lateral;Dery_61.mp4;Tela_181_3.png;505d56a4be6b31bed333609610b7a62a20e7284e-142283363.png;0.0;;07:12:17 Mario_clap-pop_25.wav
+182;07:15:13;07:17:23;58;Quarto;Dery_17.mp4;;;;;
+183;07:17:23;07:20:00;58;Monitor;Monitor.png;Tela_183_g156.mp4;Tenor / deadline https://media1.tenor.com/m/hgBGSTgt8qsAAAAC/work-stressed.gif;0.0;Warp Zoom 6;
+184;07:20:00;07:22:14;58;Monitor;Monitor.png;Tela_184_g151.mp4;Tenor / clock https://media1.tenor.com/m/Yid1CaUUSAMAAAAC/clock-time.gif;0.0;;07:20:00 Mario_map-move_25.wav
+185;07:22:14;07:24:13;59;Quarto • detalhe;Dery_49.mp4;;;;;
+186;07:24:13;07:26:22;59;Nuvens • janela lateral;Dery_46.mp4;Tela_186_g52.mp4;Tenor / popcorn https://media1.tenor.com/m/n-HR8RFneYIAAAAC/bill-hader-eating-popcorn.gif;0.0;;07:24:18 Mario_clap-pop_25.wav
+187;07:26:22;07:28:28;59;Nuvens • janela central;Nuvens.mp4;Tela_187_23.mp4;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;22.7;;
+188;07:28:28;07:31:13;60;Quarto;Dery_22.mp4;;;;;
+189;07:31:13;07:33:24;60;Nuvens • janela lateral;Dery_73.mp4;Tela_189_9.png;chuchu-(derpixon)-bonbon-(derpixon)-Maid-7051890-1850658302.jpg;0.0;SwingLeft;
+190;07:33:24;07:36:01;60;Nuvens • janela central;Nuvens.mp4;Tela_190_24.png;fjCoBq-3994058076.jpg;0.0;;
+191;07:36:01;07:37:28;60;Quarto • detalhe;Dery_34.mp4;;;;;07:37:25 Mario_screen-scroll_24.wav
+192;07:37:28;07:40:00;61;Capítulo;Fundo_A5.png;Retrato_5.png, Nome_5.png;;;Neon Mosaic Transition 01;07:38:11 Mario_item-reserve_24.wav
+193;07:40:00;07:42:02;62;Quarto;Dery_38.mp4;;;;;
+194;07:42:02;07:44:22;62;Nuvens • janela lateral;Dery_02.mp4;Tela_194_17.png;diives.png;0.0;;07:42:07 Mario_map-move_25.wav, 07:44:20 Mario_cape-fly_25.wav
+195;07:44:22;07:47:21;62;Tela cheia;Tela_195_57.mp4;Destaque_195.png;Sweet Bite (1080p_24fps_H264-128kbit_AAC-inglês).mp4;3.8;Warp Zoom 6;
+196;07:47:21;07:49:27;63;Nuvens • janela central;Nuvens.mp4;Tela_196_14.png;dfdo50a-513e763a-1e50-4d4f-92e5-ccf803c63539-1425777597.png;0.0;SwingLeft;
+197;07:49:27;07:52:04;63;Tela cheia;Tela_197_57.mp4;;Sweet Bite (1080p_24fps_H264-128kbit_AAC-inglês).mp4;6.7;;07:49:28 Mario_clap-pop_24.wav
+198;07:52:04;07:54:19;63;Nuvens • janela lateral;Dery_65.mp4;Tela_198_10.mp4;ddyukr4-374e6993-2568-40d8-8407-ddb5dc4fb489-4251094723.gif;0.0;;
+199;07:54:19;07:57:05;63;Nuvens • janela central;Nuvens.mp4;Tela_199_18.png;diivesart_discord_by_diives_ddxp76r-fullview-1503654638.jpg;0.0;;07:54:22 Mario_correct_26.wav
+200;07:57:05;07:59:09;64;Nuvens • Dery ao centro;Dery_62.mp4;;;;;
+201;07:59:09;08:02:02;64;Nuvens • janela lateral;Dery_63.mp4;Tela_201_16.mp4;dg428x6-bd146056-2a41-4705-8e04-c0870d460bc1-3799074144.gif;0.0;;07:59:14 Mario_clap-pop_25.wav
+202;08:02:02;08:04:29;64;Monitor;Monitor.png;Tela_202_g90.mp4;Tenor / nervous-laugh https://media1.tenor.com/m/--r7UspHXuwAAAAC/ehh-idk.gif;0.0;;08:02:04 Mario_pipe-power-down_25.wav
+203;08:04:29;08:07:16;65;Quarto;Dery_57.mp4;;;;;
+204;08:07:16;08:09:27;65;Nuvens • janela central;Nuvens.mp4;Tela_204_17.png;diives.png;0.0;;
+205;08:09:27;08:11:29;65;Quarto • detalhe;Dery_33.mp4;;;;;
+206;08:11:29;08:15:12;66;Nuvens • janela lateral;Dery_30.mp4;Tela_206_14.png;dfdo50a-513e763a-1e50-4d4f-92e5-ccf803c63539-1425777597.png;0.0;;08:12:04 Mario_clap-pop_25.wav, 08:15:10 Mario_swooper_25.wav
+207;08:15:12;08:17:27;66;Nuvens • janela central;Nuvens.mp4;Tela_207_11.png;de1v9pj-97299af4-dc7e-4dc6-bb10-207ee4f5c308-4294038492.png;0.0;SwingLeft;
+208;08:17:27;08:20:15;66;Nuvens • janela lateral;Dery_28.mp4;Tela_208_18.png;diivesart_discord_by_diives_ddxp76r-fullview-1503654638.jpg;0.0;;08:18:02 Mario_clap-pop_25.wav
+209;08:20:15;08:22:20;66;Quarto;Dery_38.mp4;;;;;
+210;08:22:20;08:24:15;66;Monitor;Monitor.png;Tela_210_g10.mp4;Tenor / suspicious-eyes https://media1.tenor.com/m/pFwWLk4VF5wAAAAC/really-what.gif;0.0;;08:22:21 Mario_spring_25.wav, 08:24:13 Mario_swooper_25.wav
+211;08:24:15;08:27:02;67;Nuvens • janela central;Nuvens.mp4;Tela_211_68.mp4, Destaque_211.png;Xingzuo Temple - Merry Christmas 2019 (720p_24fps_H264-128kbit_AAC-inglês).mp4;28.75;Warp Zoom 6;
+212;08:27:02;08:29:16;67;Nuvens • janela lateral;Dery_77.mp4;Tela_212_68.mp4;Xingzuo Temple - Merry Christmas 2019 (720p_24fps_H264-128kbit_AAC-inglês).mp4;4.0;;08:27:07 Mario_clap-pop_25.wav
+213;08:29:16;08:32:14;67;Nuvens • janela central;Nuvens.mp4;Tela_213_68.mp4;Xingzuo Temple - Merry Christmas 2019 (720p_24fps_H264-128kbit_AAC-inglês).mp4;7.4;;
+214;08:32:14;08:34:25;68;Nuvens • janela central;Nuvens.mp4;Tela_214_11.png;de1v9pj-97299af4-dc7e-4dc6-bb10-207ee4f5c308-4294038492.png;0.0;;
+215;08:34:25;08:36:18;68;Tela cheia;Tela_215_57.mp4;;Sweet Bite (1080p_24fps_H264-128kbit_AAC-inglês).mp4;10.6;;
+216;08:36:18;08:38:13;68;Tela cheia;Tela_216_57.mp4;;Sweet Bite (1080p_24fps_H264-128kbit_AAC-inglês).mp4;14.8;;08:36:22 Mario_bump_22.wav, 08:38:09 Mario_screen-scroll_26.wav
+217;08:38:13;08:40:23;69;Quarto;Dery_76.mp4;;;;SwingLeft;
+218;08:40:23;08:43:17;69;Nuvens • janela lateral;Dery_43.mp4;Tela_218_17.png;diives.png;0.0;;08:40:28 Mario_map-move_25.wav
+219;08:43:17;08:45:23;70;Quarto • detalhe;Dery_25.mp4;;;;;
+220;08:45:23;08:48:19;70;Nuvens • janela lateral;Dery_11.mp4;Tela_220_68.mp4;Xingzuo Temple - Merry Christmas 2019 (720p_24fps_H264-128kbit_AAC-inglês).mp4;11.1;;
+221;08:48:19;08:51:24;70;Monitor;Monitor.png;Tela_221_g145.mp4;Tenor / computer-crash https://media1.tenor.com/m/sSYnkkUnFyIAAAAC/error-fail.gif;0.0;;08:48:21 Mario_incorrect_24.wav
+222;08:51:24;08:54:01;71;Nuvens • Dery ao centro;Dery_74.mp4;;;;;
+223;08:54:01;08:56:20;71;Nuvens • janela lateral;Dery_08.mp4;Tela_223_68.mp4;Xingzuo Temple - Merry Christmas 2019 (720p_24fps_H264-128kbit_AAC-inglês).mp4;22.0;;08:54:06 Mario_clap-pop_25.wav
+224;08:56:20;08:58:18;71;Monitor;Monitor.png;Tela_224_g42.mp4;Tenor / shocked-cat https://media1.tenor.com/m/CNI1fSM1XSoAAAAC/shocked-surprised.gif;0.0;Vibrate;08:56:21 Mario_jump_25.wav
+225;08:58:18;08:59:27;71;Tela cheia;Tela_225_57.mp4;;Sweet Bite (1080p_24fps_H264-128kbit_AAC-inglês).mp4;18.41;;08:59:24 Mario_screen-scroll_24.wav
+226;08:59:27;09:02:06;72;Capítulo;Fundo_A6.png;Retrato_6.png, Nome_6.png;;;Neon Mosaic Transition 01;09:00:10 Mario_bump_24.wav
+227;09:02:06;09:04:23;73;Quarto;Dery_38.mp4;;;;SwingLeft;09:04:21 Mario_swooper_25.wav
+228;09:04:23;09:07:08;73;Monitor;Monitor.png;Tela_228_g104.mp4;Tenor / sketchbook https://media1.tenor.com/m/a9qHNenK1eAAAAAC/alexboya-draw.gif;0.0;;
+229;09:07:08;09:10:28;73;Nuvens • janela central;Nuvens.mp4;Tela_229_47.png, Destaque_229.png;shadbase.png;0.0;;
+230;09:10:28;09:13:15;74;Cartela;Fundo_Z09.png;Cartela_09.png;;;;09:11:00 Mario_map-move_26.wav
+231;09:13:15;09:15:20;74;Quarto • detalhe;Dery_79.mp4;;;;;
+232;09:15:20;09:18:21;74;Nuvens • janela lateral;Dery_37.mp4;Tela_232_47.png;shadbase.png;0.0;Warp Zoom 6;09:15:25 Mario_map-move_25.wav
+233;09:18:21;09:21:03;74;Monitor;Monitor.png;Tela_233_g72.mp4;Tenor / typing-fast https://media1.tenor.com/m/tzFw_oW3F8wAAAAC/typing-fast.gif;0.0;;
+234;09:21:03;09:23:13;74;Monitor;Monitor.png;Tela_234_g102.mp4;Tenor / sketchbook https://media1.tenor.com/m/biV3swK93TAAAAAC/nina-cosford-sketchbook.gif;0.0;;
+235;09:23:13;09:25:25;75;Quarto;Dery_57.mp4;;;;;
+236;09:25:25;09:28:14;75;Nuvens • janela lateral;Dery_58.mp4;Tela_236_47.png;shadbase.png;0.0;;
+237;09:28:14;09:30:27;75;Cartela;Fundo_Zink.png;Cartela_ink.png;;;;
+238;09:30:27;09:33:05;75;Quarto • detalhe;Dery_85.mp4;;;;;
+239;09:33:05;09:36:00;76;Quarto;Dery_38.mp4;;;;SwingLeft;
+240;09:36:00;09:38:06;76;Nuvens • Dery ao centro;Dery_80.mp4;;;;;
+241;09:38:06;09:40:21;76;Nuvens • janela lateral;Dery_39.mp4;Tela_241_48.png;shadbasetwt.png;0.0;;09:38:11 Mario_bump_26.wav
+242;09:40:21;09:42:13;76;Quarto • detalhe;Dery_13.mp4;;;;;
+243;09:42:13;09:44:21;77;Nuvens • Dery ao centro;Dery_92.mp4;;;;;
+244;09:44:21;09:46:28;77;Quarto;Dery_57.mp4;;;;;
+245;09:46:28;09:49:18;78;Quarto • detalhe;Dery_56.mp4;;;;;
+246;09:49:18;09:51:28;78;Cartela;Fundo_Zlim.png;Cartela_lim.png;;;;
+247;09:51:28;09:54:00;78;Quarto;Dery_76.mp4;;;;;
+248;09:54:00;09:56:20;79;Nuvens • Dery ao centro;Dery_93.mp4;;;;;
+249;09:56:20;09:58:16;79;Cartela;Fundo_Zinf.png;Cartela_inf.png;;;;
+250;09:58:16;10:00:26;79;Cartela;Fundo_Zreal.png;Cartela_real.png;;;;
+251;10:00:26;10:03:03;79;Cartela;Fundo_Zrac.png;Cartela_rac.png;;;;
+252;10:03:03;10:05:19;80;Quarto • detalhe;Dery_03.mp4;;;;;
+253;10:05:19;10:08:15;81;Quarto;Dery_38.mp4;;;;SwingLeft;
+254;10:08:15;10:10:29;81;Nuvens • Dery ao centro;Dery_74.mp4;;;;;
+255;10:10:29;10:14:15;81;Cartela;Fundo_Z18.png;Cartela_18.png;;;;
+256;10:14:15;10:17:07;81;Quarto • detalhe;Dery_66.mp4;;;;;
+257;10:17:07;10:20:10;82;Nuvens • janela lateral;Dery_23.mp4;Tela_257_48.png;shadbasetwt.png;0.0;;
+258;10:20:10;10:23:11;82;Quarto;Dery_57.mp4;;;;;
+259;10:23:11;10:25:23;83;Cartela;Fundo_Zwhy.png;Cartela_why.png;;;Warp Zoom 6;10:23:14 Mario_message-box_25.wav
+260;10:25:23;10:28:17;83;Quarto • detalhe;Dery_59.mp4;;;;;10:28:13 Mario_screen-scroll_26.wav
+261;10:28:17;10:31:02;84;Quarto;Dery_76.mp4;;;;SwingLeft;
+262;10:31:02;10:33:07;84;Monitor;Monitor.png;Tela_262_g136.mp4;Tenor / no-money https://media1.tenor.com/m/FG4sZ943N-YAAAAC/broke-wallet.gif;0.0;;10:33:05 Mario_swooper_25.wav
+263;10:33:07;10:35:24;84;Monitor;Monitor.png;Tela_263_g144.mp4;Tenor / computer-crash https://media1.tenor.com/m/hKTCoKfeJGQAAAAC/hate-this.gif;0.0;;
+264;10:35:24;10:38:03;85;Quarto;Dery_17.mp4;;;;;
+265;10:38:03;10:40:18;85;Monitor;Monitor.png;Tela_265_g152.mp4, Destaque_265.png;Tenor / clock https://media1.tenor.com/m/cWiA76y9jDEAAAAC/clock-stopwatch.gif;0.0;;10:38:07 Mario_map-move_25.wav
+266;10:40:18;10:42:25;85;Monitor;Monitor.png;Tela_266_g133.mp4;Tenor / calculator https://media1.tenor.com/m/GwqPmhyZ23wAAAAC/calculator-sxx-sxx-syy-calculator.gif;0.0;;10:40:24 Mario_score-tally-start_24.wav
+267;10:42:25;10:44:27;85;Quarto • detalhe;Dery_16.mp4;;;;;
+268;10:44:27;10:47:16;86;Nuvens • Dery ao centro;Dery_62.mp4;;;;;
+269;10:47:16;10:48:29;86;Cartela;Fundo_Zcomm.png;Cartela_comm.png;;;;10:47:19 Mario_coin_25.wav
+270;10:48:29;10:50:02;86;Cartela;Fundo_Zsub.png;Cartela_sub.png;;;;10:49:02 Mario_coin_24.wav
+271;10:50:02;10:52:00;86;Cartela;Fundo_Zex.png;Cartela_ex.png;;;;10:50:05 Mario_dragon-coin_25.wav
+272;10:52:00;10:54:13;86;Quarto;Dery_38.mp4;;;;;
+273;10:54:13;10:56:25;87;Quarto • detalhe;Dery_29.mp4;;;;;
+274;10:56:25;10:59:11;87;Monitor;Monitor.png;Tela_274_g6.mp4;Tenor / money-rain https://media1.tenor.com/m/CJHh0mRjSWAAAAAC/making-it-rain.gif;0.0;Warp Zoom 6;10:57:01 Mario_score-tally-start_24.wav
+275;10:59:11;11:01:27;88;Quarto;Dery_57.mp4;;;;;
+276;11:01:27;11:04:08;88;Nuvens • janela lateral;Dery_18.mp4;Tela_276_31.mp4;Marvel & Capcom Hug It Out (1080p_24fps_H264-128kbit_AAC-inglês).mp4;65.0;;11:02:02 Mario_clap-pop_25.wav
+277;11:04:08;11:06:11;88;Nuvens • janela central;Nuvens.mp4;Tela_277_41.mp4;Pac-Man Ghost Girls Chase! animation by minus8 (1080p_60fps_H264-128kbit_AAC).mp4;71.0;;
+278;11:06:11;11:08:18;88;Quarto • detalhe;Dery_49.mp4;;;;;
+279;11:08:18;11:10:24;89;Monitor;Monitor.png;Tela_279_g97.mp4;Tenor / artist-drawing https://media1.tenor.com/m/LlEJMfc14pkAAAAC/approved-give-the-thumbs-up.gif;0.0;;11:08:21 Mario_correct_25.wav
+280;11:10:24;11:12:24;89;Quarto • detalhe;Dery_71.mp4;;;;;
+281;11:12:24;11:14:13;90;Quarto;Dery_38.mp4;;;;;
+282;11:14:13;11:16:05;90;Monitor;Monitor.png;Tela_282_g57.mp4;Tenor / screaming-goat https://media1.tenor.com/m/JEBHQ33YWfAAAAAC/goat.gif;0.0;;11:14:14 Mario_bump_20.wav, 11:16:01 Mario_screen-scroll_26.wav
+283;11:16:05;11:18:13;91;Nuvens • Dery ao centro;Dery_80.mp4;;;;SwingLeft;
+284;11:18:13;11:20:20;91;Nuvens • janela lateral;Dery_46.mp4;Tela_284_23.mp4;Electric Flirt (1080p_24fps_H264-128kbit_AAC).mp4;20.2;;11:18:18 Mario_clap-pop_25.wav
+285;11:20:20;11:23:05;91;Tela cheia;Tela_285_59.mp4;;Tekken - The Mishima Hairline (1080p_25fps_H264-128kbit_AAC-inglês).mp4;67.0;;11:20:26 Mario_kick1_24.wav
+286;11:23:05;11:25:05;91;Nuvens • janela central;Nuvens.mp4;Tela_286_68.mp4;Xingzuo Temple - Merry Christmas 2019 (720p_24fps_H264-128kbit_AAC-inglês).mp4;18.0;;
+287;11:25:05;11:26:29;92;Nuvens • janela lateral;Dery_86.mp4;Tela_287_53.png;speed.png;0.0;;11:25:10 Mario_map-move_25.wav, 11:26:27 Mario_cape-fly_25.wav
+288;11:26:29;11:29:26;92;Nuvens • janela central;Nuvens.mp4;Tela_288_52.mp4, Destaque_288.png;something happened to gogo (2160p_24fps_AV1-128kbit_AAC-inglês).mp4;39.4;Warp Zoom 6;
+289;11:29:26;11:32:10;93;Quarto;Dery_57.mp4;;;;;
+290;11:32:10;11:34:21;93;Nuvens • janela lateral;Dery_45.mp4;Tela_290_57.mp4;Sweet Bite (1080p_24fps_H264-128kbit_AAC-inglês).mp4;12.2;;11:32:15 Mario_clap-pop_25.wav
+291;11:34:21;11:37:17;93;Nuvens • janela central;Nuvens.mp4;Tela_291_52.mp4;something happened to gogo (2160p_24fps_AV1-128kbit_AAC-inglês).mp4;7.0;;11:37:13 Mario_screen-scroll_26.wav
+292;11:37:17;11:39:09;94;Nuvens • Dery ao centro;Dery_24.mp4;;;;SwingLeft;
+293;11:39:09;11:42:25;94;Cartela;Fundo_Zall.png;Cartela_all.png;;;;11:39:13 Mario_message-box_24.wav
+294;11:42:25;11:45:23;95;Quarto;Dery_38.mp4;;;;;
+295;11:45:23;11:47:19;95;Quarto • detalhe;Dery_34.mp4;;;;;
+296;11:47:19;11:49:23;95;Nuvens • janela lateral;Dery_52.mp4;Tela_296_37.mp4;MINUS8 Ghost Dance (720p_30fps_H264-128kbit_AAC).mp4;20.0;;11:47:24 Mario_clap-pop_25.wav
+297;11:49:23;11:51:27;95;Tela cheia;Tela_297_59.mp4;;Tekken - The Mishima Hairline (1080p_25fps_H264-128kbit_AAC-inglês).mp4;115.0;;
+298;11:51:27;11:54:01;96;Quarto;Dery_57.mp4;;;;;
+299;11:54:01;11:56:06;96;Monitor;Monitor.png;Tela_299_g39.mp4;Tenor / typing-cat https://media1.tenor.com/m/jNgKSlUpmkEAAAAC/typing-laptop.gif;0.0;;11:54:02 Mario_map-move_24.wav
+300;11:56:06;11:58:18;96;Nuvens • Dery ao centro;Dery_74.mp4;;;;;
+301;11:58:18;12:01:16;96;Cartela;Fundo_Zpart.png;Cartela_part.png;;;Warp Zoom 6;11:58:22 Mario_power-up_23.wav
+302;12:01:16;12:03:15;97;Quarto;Dery_90.mp4;Destaque_302.png;;;;12:01:25 Mario_coin_22.wav
+303;12:03:15;12:05:09;97;Quarto • detalhe;Dery_09.mp4;;;;;
+304;12:05:09;12:07:04;98;Nuvens • Dery ao centro;Dery_92.mp4;;;;;
+305;12:07:04;12:08:16;98;Nuvens • Dery ao centro;Dery_94.mp4;;;;;12:07:06 Mario_1up_22.wav
