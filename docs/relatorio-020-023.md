@@ -6,7 +6,7 @@
 
 | Projeto | Versão de trabalho | O que ficou registrado |
 | --- | --- | --- |
-| [023 · Bob Esponja nos anos 60](../shorts/023-bob-esponja-anos-60/) | MP4 aprovado, Filmora e [capa V3](../shorts/023-bob-esponja-anos-60/output/Bob_Esponja_Anos_60_Thumb_V3_1080x1920.jpg) | A seta agora fica à direita, junto da última pérola. A avaliação da V3 está em aberto. |
+| [023 · Bob Esponja nos anos 60](../shorts/023-bob-esponja-anos-60/) | MP4 aprovado, Filmora e [capa V4](../shorts/023-bob-esponja-anos-60/output/Bob_Esponja_Anos_60_Thumb_V4_1080x1920.jpg) | Na V4, Bob reage ao colar do Patrick. A avaliação da nova capa está em aberto. |
 | [022 · Ela foi CANCELADA!](../shorts/022-ela-foi-cancelada/) | MP4 aprovado e Filmora | O ritmo do vídeo virou referência para o 023. Os testes de enquadramento da capa estão arquivados separadamente. |
 | [021 · YouTube e animadores](../shorts/021-youtube-animadores/) | `Cadeira_Corrigida_Mario` | Reúne a correção do Dery sentado e a revisão de som. A página identifica a miniatura aprovada. |
 | [020 · Chapeuzinho no Século XXI](../shorts/020-chapeuzinho-no-seculo-xxi/) | WFP `Acabamento` para editar | O WFP mais recente inclui ajustes em 52 planos e 44 pausas. O MP4 `Revisado` é anterior a esse acabamento. |
@@ -39,7 +39,7 @@ Os dois vídeos usam H.264 vertical, 1080 × 1920, 60 fps e AAC estéreo a 48 kH
 - **Voz.** A concatenação dos dez trechos de cada WFP reproduziu a respectiva narração tratada e cortada, amostra por amostra. A soma dos WAVs do projeto diferiu da mixagem anterior à compressão em no máximo duas unidades de PCM de 16 bits.
 - **Sincronismo do áudio.** Em cada corte da voz, a correlação entre o canal esquerdo do AAC decodificado e a soma das faixas foi calculada de meio segundo antes até um segundo depois. Nos 18 pontos o pico ocorreu sem deslocamento. Este teste mede o áudio exportado. A correspondência entre ação e fala pode ser revista nos mapas de montagem.
 - **Filmora.** Os dois ZIPs passaram na verificação de integridade. O religador foi executado em modo de verificação em uma pasta com espaços e acentos. Foram conferidos caminhos, identificadores, hashes das mídias, faixas, duração, continuidade da voz e da base, transições e movimentos. A abertura e a exportação dentro do Filmora para Windows não foram testadas. O MP4 de cada Short foi renderizado separadamente.
-- **Capa 023.** A versão 3 preservou o texto e os personagens da versão 2. O projeto mantém as três artes e o código da mais recente. A referência principal de tipografia e composição continua sendo o Sonic enviado pelo Deriby.
+- **Capa 023.** A V4 redesenha a dupla e mantém o título. O projeto preserva as quatro artes. A [atualização da capa](https://github.com/Deriby/Shorts/commit/0ee8486d1dff9481f6d68a8a69627176a1f912df) inclui os dois arquivos da imagem e o código, posteriores ao inventário abaixo. A referência principal de tipografia e composição continua sendo o Sonic enviado pelo Deriby.
 
 ## Alcance do inventário
 

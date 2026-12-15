@@ -6,19 +6,20 @@
 
 ## Capa mais recente
 
-<a href="output/Bob_Esponja_Anos_60_Thumb_V3_1080x1920.png"><img src="output/Bob_Esponja_Anos_60_Thumb_V3_1080x1920.jpg" width="270" alt="Bob Esponja olha de lado para o colar de pérolas do Patrick. Uma seta vermelha à direita aponta para o colar. A chamada na base diz Os fãs ficaram pistola."></a>
+<a href="output/Bob_Esponja_Anos_60_Thumb_V4_1080x1920.png"><img src="output/Bob_Esponja_Anos_60_Thumb_V4_1080x1920.jpg" width="270" alt="Patrick sorri com o colar de pérolas. Bob arregala os olhos e seu boné salta. Uma seta vermelha à esquerda aponta para o colar. A chamada na base diz Os fãs ficaram pistola."></a>
 
-[Baixar JPG](https://raw.githubusercontent.com/Deriby/Shorts/67bb4eef2bf7ef704b9a5fea49a8e2b7c58bde00/shorts/023-bob-esponja-anos-60/output/Bob_Esponja_Anos_60_Thumb_V3_1080x1920.jpg) · [Baixar PNG](https://raw.githubusercontent.com/Deriby/Shorts/67bb4eef2bf7ef704b9a5fea49a8e2b7c58bde00/shorts/023-bob-esponja-anos-60/output/Bob_Esponja_Anos_60_Thumb_V3_1080x1920.png) · [Código da arte](arte/capa.cjs)
+[Baixar JPG](https://raw.githubusercontent.com/Deriby/Shorts/0ee8486d1dff9481f6d68a8a69627176a1f912df/shorts/023-bob-esponja-anos-60/output/Bob_Esponja_Anos_60_Thumb_V4_1080x1920.jpg) · [Baixar PNG](https://raw.githubusercontent.com/Deriby/Shorts/0ee8486d1dff9481f6d68a8a69627176a1f912df/shorts/023-bob-esponja-anos-60/output/Bob_Esponja_Anos_60_Thumb_V4_1080x1920.png) · [Código da arte](arte/capa-v4.cjs)
 
-A aprovação do vídeo veio antes das revisões de capa. A V3 é a última entregue e segue sem aprovação explícita.
+A aprovação do vídeo veio antes das revisões de capa. A V4 é a versão mais recente da capa e aguarda avaliação.
 
 | Versão | Mudança | Avaliação |
 | --- | --- | --- |
 | [V1](output/Bob_Esponja_Anos_60_Thumb_1080x1920.jpg) | Bob e Patrick na releitura dos anos 60, título no topo. | A tipografia e o desenho ficaram distantes da referência do Sonic. |
 | [V2](output/Bob_Esponja_Anos_60_Thumb_V2_1080x1920.jpg) | Título na base, duas linhas, faces facetadas, profundidade escura e contorno branco. | A seta ficou espremida entre o rosto do Patrick e o nariz do Bob. |
-| [V3](output/Bob_Esponja_Anos_60_Thumb_V3_1080x1920.jpg) | Curva e ponta redesenhadas à direita, indicando a última pérola. | Na comparação dos PNGs, 47.891 pixels mudaram dentro das duas regiões da seta. Nenhum mudou fora delas. |
+| [V3](output/Bob_Esponja_Anos_60_Thumb_V3_1080x1920.jpg) | Curva e ponta redesenhadas à direita, indicando a última pérola. | Na comparação dos PNGs, 47.891 pixels mudaram dentro das duas regiões da seta. O Deriby pediu uma nova composição. |
+| [V4](output/Bob_Esponja_Anos_60_Thumb_V4_1080x1920.jpg) | Patrick à esquerda exibindo as pérolas e Bob à direita com o boné no ar. A seta sobe pela esquerda. | Conferida em 1080 × 1920 e em 225 × 400. Aguarda avaliação. |
 
-O texto desta capa é **OS FÃS FICARAM PISTOLA**. A referência permanente é a capa do Sonic **OS FÃS ESTÃO PISTOLA**. As letras da V3 foram reconstruídas em vetor e os glifos do código cobrem essa chamada específica. Para gerar o letreiro separado, use Node.js 24 com `@napi-rs/canvas@1.2.1` e rode `node capa.cjs --letreiro` na pasta de trabalho. Para gerar a capa e as provas de leitura, rode `node capa.cjs` numa cópia dessa pasta.
+O texto desta capa é **OS FÃS FICARAM PISTOLA**. A referência permanente é a capa do Sonic **OS FÃS ESTÃO PISTOLA**. O [arquivo da V3](arte/capa.cjs) conserva a opção de exportar o letreiro separado. Para reproduzir a V4, coloque o [código da nova composição](arte/capa-v4.cjs) em uma pasta vazia. Com Node.js 24, execute `npm install @napi-rs/canvas@1.2.1` e `node capa-v4.cjs`. O script gera o PNG, o JPG e duas provas em tamanho reduzido.
 
 ## Como a história foi montada
 

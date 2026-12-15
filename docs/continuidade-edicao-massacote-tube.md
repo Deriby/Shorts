@@ -19,7 +19,7 @@ O [relatório 020–023](relatorio-020-023.md) leva aos mapas de montagem com en
 
 O modelo fixo é a capa do Sonic **OS FÃS ESTÃO PISTOLA** enviada pelo Deriby. Use papel branco com rabiscos nos cantos, lápis de cor saturado e traços visíveis. Agrupe personagens e letreiro no centro da arte vertical, mantendo margens que funcionem também na grade do celular. O título fica na base em duas linhas compactas, branca e vermelha, com faces low poly, profundidade escura e contorno branco. Confira a seta curva vermelha em tamanho pequeno. A ponta deve apontar para o detalhe sem cobrir o rosto.
 
-No [histórico da capa 023](../shorts/023-bob-esponja-anos-60/#capa-mais-recente), a chamada é **OS FÃS FICARAM PISTOLA**. A V3 corrige a seta da V2 e aguarda avaliação. Use a referência do Sonic nas próximas artes. Registre o retorno sobre uma capa separadamente da aprovação do vídeo.
+No [histórico da capa 023](../shorts/023-bob-esponja-anos-60/#capa-mais-recente), a chamada é **OS FÃS FICARAM PISTOLA**. Depois da correção da seta na V3, o Deriby pediu uma nova composição. A V4 traz o Patrick à esquerda e o Bob reagindo ao colar. A capa aguarda avaliação. Use a referência do Sonic nas próximas artes. Registre o retorno sobre uma capa separadamente da aprovação do vídeo.
 
 ## Vídeos longos em 16:9
 

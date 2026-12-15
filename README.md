@@ -30,7 +30,7 @@ Shorts, vídeos longos e memes do Massacote Tube com o Dery, narração própria
 | 020 | **Chapeuzinho no Século XXI** | [WFP de acabamento, edições anteriores e vinheta](shorts/020-chapeuzinho-no-seculo-xxi/) |
 | 021 | **O YouTube quer acabar com os animadores?** | [Cadeira corrigida, efeitos do Mario e capa](shorts/021-youtube-animadores/) |
 | 022 | **Ela foi CANCELADA! · Goommymuffin** | [Short aprovado, Filmora, capas e relatórios](shorts/022-ela-foi-cancelada/) |
-| 023 | **Bob Esponja nos anos 60** | [Short aprovado, Filmora, capa V3 e relatórios](shorts/023-bob-esponja-anos-60/) |
+| 023 | **Bob Esponja nos anos 60** | [Short aprovado, Filmora, capa V4 e relatórios](shorts/023-bob-esponja-anos-60/) |
 
 ## Memes e projetos especiais
 
