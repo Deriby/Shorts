@@ -1,0 +1,11 @@
+MASSACOTE TUBE  |  O lado PROIBIDO dos ANIMADORES da internet!
+
+No Windows, extraia o ZIP inteiro e dê dois cliques em Montar_MP4.cmd. O comando usa os quatro arquivos .bin da pasta e confere a integridade do vídeo. Mantenha cerca de 400 MB livres além do espaço da extração. O arquivo final fica nesta mesma pasta.
+
+No macOS ou Linux, abra o terminal nesta pasta e execute
+cat Video_01.bin Video_02.bin Video_03.bin Video_04.bin > Lado_Proibido_dos_Animadores_Massacote_Tube.mp4
+
+A montagem é uma cópia binária sem recodificação e funciona offline. O MP4 original tem 368952420 bytes, 1920 × 1080, 30 fps e áudio estéreo a 48 kHz.
+
+SHA-256
+5c28492ac6ffb079c95e9987cbdb1ccb3c4340c4753ec73056f57ae40b5bce44
