@@ -31,6 +31,7 @@ Shorts, vídeos longos e memes do Massacote Tube com o Dery, narração própria
 | 021 | **O YouTube quer acabar com os animadores?** | [Cadeira corrigida, efeitos do Mario e capa](shorts/021-youtube-animadores/) |
 | 022 | **Ela foi CANCELADA! · Goommymuffin** | [Short aprovado, Filmora, capas e relatórios](shorts/022-ela-foi-cancelada/) |
 | 023 | **Bob Esponja nos anos 60** | [Short aprovado, Filmora, capa V4 e relatórios](shorts/023-bob-esponja-anos-60/) |
+| 024 | **O lado PROIBIDO dos ANIMADORES da internet!** | [Vídeo longo, Filmora, capítulos e fontes](shorts/024-lado-proibido-dos-animadores/) |
 
 ## Memes e projetos especiais
 

@@ -1,0 +1,85 @@
+{
+  "quadros": 21856,
+  "duracao_segundos": 728.5333333333333,
+  "fps": 30,
+  "planos": 305,
+  "janelas_com_dery": 51,
+  "intervalo_janela_personagem_px_minimo_estimado": 63,
+  "planos_com_midia_do_Tenor": 53,
+  "gifs_distintos_tenor": 53,
+  "transicoes": {
+    "Warp Zoom 6": 23,
+    "Vibrate": 9,
+    "SwingLeft": 23,
+    "Neon Mosaic Transition 01": 6
+  },
+  "audios": {
+    "Trilhas": 30,
+    "Dery": 98,
+    "Mario": 152
+  },
+  "sons_distintos": 29,
+  "faixas_sobrepostas": {
+    "1": 149,
+    "3": 21,
+    "2": 29
+  },
+  "arquivos_em_midias": 411,
+  "formato": "16:9",
+  "arquivos_em_pacotes": {
+    "video": "f8dd746e4bd39873a5289b0af770a0f7d5c68f15",
+    "filmora": "da55d03ab19606c0ad6b8a2055019e5e75d0949e"
+  },
+  "midias_conferidas_em_outra_pasta": true,
+  "exportacao_dentro_do_filmora_testada": false,
+  "duracao_original_s": 817.424,
+  "trechos_de_voz": 98,
+  "pausas_encurtadas": 97,
+  "lufs_integrados_1080p": -15.9,
+  "pico_real_dbTP_1080p": -3.0,
+  "streams_1080p": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "start_time": "0.000000",
+      "duration": "728.533333",
+      "nb_frames": "21856"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_time": "0.000000",
+      "duration": "728.533000",
+      "nb_frames": "34151"
+    }
+  ],
+  "checagem": [
+    {
+      "arquivo": "Lado_Proibido_dos_Animadores_Massacote_Tube.mp4",
+      "bytes": 368952420,
+      "sha256": "5c28492ac6ffb079c95e9987cbdb1ccb3c4340c4753ec73056f57ae40b5bce44",
+      "trechos_conferidos": 98,
+      "desvio_maximo_de_sincronia_em_amostras": 0,
+      "quadros_amostrados": 24
+    },
+    {
+      "arquivo": "Animadores_024_720p.mp4",
+      "bytes": 99750551,
+      "sha256": "ad292f33a82e80ebb6128166770f12978d84537833381d383b2eca36c39c2212",
+      "trechos_conferidos": 98,
+      "desvio_maximo_de_sincronia_em_amostras": 0,
+      "quadros_amostrados": 24
+    },
+    {
+      "arquivo": "Lado_Proibido_dos_Animadores_Massacote_Tube.wfp",
+      "bytes": 672203,
+      "sha256": "cfb8db81727a4d34db4922c7a0dbc7335c823824ceeaadd1f7f2354b4c478a9e"
+    }
+  ]
+}
