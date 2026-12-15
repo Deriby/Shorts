@@ -1,0 +1,13 @@
+MASSACOTE TUBE  |  O lado PROIBIDO dos ANIMADORES da internet!
+Vídeo horizontal • 1920 x 1080 • 30 fps • áudio PCM 48 kHz
+Duração de 12 min 08,53 s
+
+1. Extraia o ZIP inteiro em uma pasta do Windows.
+2. Execute Abrir_no_Filmora.cmd. O comando lê o WFP e cria a cópia _Local.wfp com os caminhos do seu computador. Guarde essa cópia com um nome novo antes de editar. Se mover a pasta, religue a mídia na sua edição pelo próprio Filmora. Rodar o comando de novo recria a cópia a partir do WFP inicial.
+3. Outra opção é abrir o WFP diretamente e selecionar a pasta midias quando o Filmora pedir.
+
+A voz tratada fica na faixa Dery, em 98 trechos, em velocidade natural e fora de composições. Os WAVs da trilha e dos sons do Mario já têm os respectivos níveis de mixagem. Mantenha a exportação em 48 kHz.
+
+Cenas, janelas, retratos, letreiros e destaques estão em faixas de vídeo distintas. Posição e escala são ajustáveis por keyframes. Os gestos do Dery já fazem parte dos takes do canal. Os títulos são imagens PNG. As transições são nativas dos projetos de referência. A base do projeto vem do Filmora 14.9.3.14445. O MP4 foi renderizado à parte. Transições, interpolação e mixagem podem variar ao exportar no Filmora.
+
+Para publicar, revise os direitos dos trechos de animações, GIFs e músicas de terceiros. Os arquivos de fontes e de montagem registram as escolhas por plano.
