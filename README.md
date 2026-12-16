@@ -33,6 +33,7 @@ Shorts, vídeos longos e memes do Massacote Tube com o Dery, narração própria
 | 023 | **Bob Esponja nos anos 60** | [Short aprovado, Filmora, capa V4 e relatórios](shorts/023-bob-esponja-anos-60/) |
 | 024 | **O lado PROIBIDO dos ANIMADORES da internet!** | [Vídeo longo, Filmora, capítulos e fontes](shorts/024-lado-proibido-dos-animadores/) |
 | 025 | **Ankha e Camel by Camel** | [Short 9:16, MP4, projeto Filmora e fontes](shorts/025-ankha-camel-by-camel/) |
+| 026 | **Derpixon** | [Short sem trilha, MP4, Filmora e fontes](shorts/026-derpixon/) |
 
 ## Memes e projetos especiais
 

@@ -1,0 +1,37 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "duration": "58.283333",
+      "nb_frames": "3497"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "58.283000",
+      "nb_frames": "2734"
+    }
+  ],
+  "format": {
+    "duration": "58.283333"
+  },
+  "correlacao": 0.99998,
+  "LUFS": -16.0,
+  "pico_dBTP": -3.4,
+  "Derpixon_Massacote_Tube.mp4": {
+    "bytes": 41234982,
+    "sha256": "330c4b5ed3f5be5b7f91a850121dfd756a531f50d6706e9051c8fc727b7db796"
+  },
+  "Derpixon_Massacote_Tube_Filmora.zip": {
+    "bytes": 51996098,
+    "sha256": "6ba26fbd5cc4bf0665d87a58ba6b0f4a5f00182e231a5681886c5cd12354cdc3"
+  }
+}
