@@ -122,3 +122,5 @@ shorts/024-lado-proibido-dos-animadores/output/Animadores_024_720p.mp4 -filter -
 shorts/024-lado-proibido-dos-animadores/output/Previa_OST_024.mp3 -filter -diff -merge -text
 shorts/025-ankha-camel-by-camel/output/Ankha_Camel_by_Camel_Massacote_Tube.mp4 -filter -diff -merge -text
 shorts/025-ankha-camel-by-camel/output/Ankha_Camel_by_Camel_Massacote_Tube_Filmora.zip -filter -diff -merge -text
+shorts/026-derpixon/output/Derpixon_Massacote_Tube.mp4 -filter -diff -merge -text
+shorts/026-derpixon/output/Derpixon_Massacote_Tube_Filmora.zip -filter -diff -merge -text
