@@ -4,6 +4,14 @@
 
 [Baixar o MP4 em 720p](https://raw.githubusercontent.com/Deriby/Shorts/main/shorts/024-lado-proibido-dos-animadores/output/Animadores_024_720p.mp4) · [Baixar o original em Full HD, em ZIP](https://codeload.github.com/Deriby/Shorts/zip/f8dd746e4bd39873a5289b0af770a0f7d5c68f15) · [Baixar o projeto Filmora com mídias](https://codeload.github.com/Deriby/Shorts/zip/da55d03ab19606c0ad6b8a2055019e5e75d0949e)
 
+## Revisão da trilha sonora
+
+[Baixar o projeto revisado e os 23 WAVs novos](https://raw.githubusercontent.com/Deriby/Shorts/main/shorts/024-lado-proibido-dos-animadores/output/Animadores_OST_024.zip) · [Ouvir a prévia da mixagem em MP3](https://raw.githubusercontent.com/Deriby/Shorts/main/shorts/024-lado-proibido-dos-animadores/output/Previa_OST_024.mp3)
+
+Esta atualização usa a edição de 16/12 às 09h09 e mantém os cortes, os clipes compostos, a voz, os efeitos e a duração. Das 30 entradas musicais, 23 foram substituídas. Os exemplos de Ghost Dance e Camel by Camel continuam nos pontos comentados na narração. O vídeo e o pacote original acima continuam disponíveis com a primeira trilha.
+
+Extraia a atualização ao lado da pasta `midias` do projeto existente e execute `Abrir_OST.cmd`. O comando monta e abre `Animadores_OST_024_Local.wfp`. Também é possível abrir `Animadores_OST_024.wfp` diretamente. Mantenha as oito mídias adicionais da sua edição nos locais de origem. O pacote inclui uma lista das músicas em `Trilhas.txt`.
+
 ## Como abrir
 
 **MP4 em 1080p.** Extraia o ZIP inteiro e execute `Montar_MP4.cmd` no Windows. O comando junta os quatro arquivos de vídeo, sem recodificar, e confere o SHA-256 do MP4. O arquivo fica na mesma pasta. Para Linux e macOS, o `LEIA_PRIMEIRO.txt` contém o comando equivalente.
