@@ -32,6 +32,7 @@ Shorts, vídeos longos e memes do Massacote Tube com o Dery, narração própria
 | 022 | **Ela foi CANCELADA! · Goommymuffin** | [Short aprovado, Filmora, capas e relatórios](shorts/022-ela-foi-cancelada/) |
 | 023 | **Bob Esponja nos anos 60** | [Short aprovado, Filmora, capa V4 e relatórios](shorts/023-bob-esponja-anos-60/) |
 | 024 | **O lado PROIBIDO dos ANIMADORES da internet!** | [Vídeo longo, Filmora, capítulos e fontes](shorts/024-lado-proibido-dos-animadores/) |
+| 025 | **Ankha e Camel by Camel** | [Short 9:16, MP4, projeto Filmora e fontes](shorts/025-ankha-camel-by-camel/) |
 
 ## Memes e projetos especiais
 

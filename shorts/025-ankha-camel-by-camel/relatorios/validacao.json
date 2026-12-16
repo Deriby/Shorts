@@ -1,0 +1,37 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "duration": "59.850000",
+      "nb_frames": "3591"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "59.850000",
+      "nb_frames": "2807"
+    }
+  ],
+  "format": {
+    "duration": "59.850000"
+  },
+  "correlacao": 0.99975,
+  "LUFS": -15.9,
+  "pico_dBTP": -3.0,
+  "Ankha_Camel_by_Camel_Massacote_Tube.mp4": {
+    "bytes": 47870116,
+    "sha256": "2c66d2f200fdc02e06f0ba89ef9a7a22f977afd08a9f41d78bf77abe24edbb0d"
+  },
+  "Ankha_Camel_by_Camel_Massacote_Tube_Filmora.zip": {
+    "bytes": 62544605,
+    "sha256": "051093bc15a3569e66a3ce97231800eefcbccb4ba7a31b58fdf88f7464b210ec"
+  }
+}
