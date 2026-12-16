@@ -1,0 +1,33 @@
+﻿Plano;Início mm:ss:ff;Fim exclusivo;Cena;Camadas;Transição de entrada;Música;Efeitos iniciados no plano
+1;00:00:00;00:01:19;01_Lembra.mp4;Gancho.png;;OST_01_Camel_Intro.wav;00:01:16 Mario_swooper_25.wav
+2;00:01:19;00:02:30;02_Dery_PC.mp4;TikTok.png;Warp Zoom 6;OST_01_Camel_Intro.wav, OST_02_Able_Sisters.wav;00:02:26 Mario_clap-pop_21.wav
+3;00:02:30;00:04:18;03_TikTok.mp4;TikTok.png, Em_2021.png;;OST_02_Able_Sisters.wav;00:03:06 Mario_coin_22.wav, 00:04:14 Mario_spin_26.wav
+4;00:04:18;00:06:08;04_Dery_lembra.mp4;;SwingLeft;OST_02_Able_Sisters.wav;00:06:06 Mario_jump_25.wav
+5;00:06:08;00:08:20;05_Todo_mundo.mp4;Todo_mundo.png;Warp Zoom 6;OST_02_Able_Sisters.wav;00:06:58 Mario_bump_21.wav, 00:08:17 Mario_screen-scroll_26.wav
+6;00:08:20;00:10:29;06_Fita.mp4;Janela_06.mp4, A_musica.png;;OST_02_Able_Sisters.wav, OST_03_Camel_by_Camel.wav;00:09:17 Mario_map-move_24.wav, 00:10:28 Mario_clap-pop_21.wav
+7;00:10:29;00:12:07;07_Camel_by_Camel.mp4;Camel_by_Camel.png;Warp Zoom 6;OST_03_Camel_by_Camel.wav;00:12:06 Mario_sprout_26.wav
+8;00:12:07;00:14:29;08_A_danca.mp4;;;OST_03_Camel_by_Camel.wav, OST_04_Polymer.wav;00:14:27 Mario_cape-fly_25.wav
+9;00:14:29;00:17:21;09_Animal_Crossing.mp4;AC.png;SwingLeft;OST_04_Polymer.wav;00:15:53 Mario_message-box_24.wav
+10;00:17:21;00:18:21;10_Coracao.mp4;Nome.png;Warp Zoom 6;OST_04_Polymer.wav;00:17:26 Mario_dragon-coin_25.wav, 00:18:20 Mario_bump_22.wav
+11;00:18:21;00:20:14;11_Dery_curioso.mp4;Voce_sabia.png;Vibrate;OST_04_Polymer.wav;00:18:54 Mario_pause_25.wav, 00:20:10 Mario_screen-scroll_26.wav
+12;00:20:14;00:22:28;12_O_disco.mp4;Janela_12.mp4, Disco.png;SwingLeft;OST_04_Polymer.wav;00:22:23 Mario_spin-recoil_24.wav
+13;00:22:28;00:24:17;13_Rebobinando.mp4;Volta.png, Ano.png;;OST_04_Polymer.wav, OST_05_Camel_Disco.wav;00:23:58 Mario_swooper_25.wav, 00:24:16 Mario_bump_20.wav
+14;00:24:17;00:26:37;14_O_ano.mp4;Ano.png, Compacto.png;Warp Zoom 6;OST_05_Camel_Disco.wav;00:24:39 Mario_coin_22.wav
+15;00:26:37;00:28:35;15_O_cantor.mp4;Marton.png;;OST_05_Camel_Disco.wav, OST_06_Wii_Sports.wav;00:26:52 Mario_map-move_23.wav, 00:28:29 Mario_cape-fly_25.wav
+16;00:28:35;00:30:43;16_O_meme.mp4;Janela_16.mp4, Meme.png;SwingLeft;OST_06_Wii_Sports.wav;00:30:40 Mario_clap-pop_24.wav
+17;00:30:43;00:32:43;17_ZTV.mp4;Artista.png;;OST_06_Wii_Sports.wav;00:31:41 Mario_message-box_24.wav, 00:32:38 Mario_screen-scroll_26.wav
+18;00:32:43;00:34:33;18_O_canal.mp4;Janela_18.mp4, Inspiracao.png;;OST_06_Wii_Sports.wav;00:34:32 Mario_bump_21.wav
+19;00:34:33;00:36:01;19_Avatar.mp4;Minus.png;Warp Zoom 6;OST_06_Wii_Sports.wav;00:34:50 Mario_item-reserve_24.wav, 00:36:00 Mario_jump_25.wav
+20;00:36:01;00:38:34;20_A_trend.mp4;Entrou.png;SwingLeft;OST_06_Wii_Sports.wav;00:37:13 Mario_coin_24.wav
+21;00:38:34;00:40:02;21_Dery_espera.mp4;;;OST_06_Wii_Sports.wav;00:38:37 Mario_pause_24.wav, 00:39:59 Mario_yoshi-gulp_24.wav
+22;00:40:02;00:41:43;22_Carregando.mp4;Ue.png;Vibrate;OST_07_New_Donk_City.wav;00:40:41 Mario_incorrect_25.wav, 00:41:40 Mario_screen-scroll_24.wav
+23;00:41:43;00:43:54;23_A_repercussao.mp4;Janela_23.mp4;SwingLeft;OST_07_New_Donk_City.wav;00:43:52 Mario_spring_25.wav
+24;00:43:54;00:45:50;24_Setembro.mp4;Setembro.png;Warp Zoom 6;OST_07_New_Donk_City.wav;00:44:44 Mario_map-move_24.wav
+25;00:45:50;00:47:02;25_Zone_TV.mp4;Canal.png;;OST_07_New_Donk_City.wav;00:45:53 Mario_clap-pop_21.wav, 00:47:01 Mario_cape-fly_25.wav
+26;00:47:02;00:49:27;26_A_versao.mp4;Nova_versao.png;SwingLeft;OST_07_New_Donk_City.wav;00:49:23 Mario_spin_26.wav, 00:47:28 Mario_correct_25.wav
+27;00:49:27;00:51:18;27_Dery_familia.mp4;Versao.png;;OST_07_New_Donk_City.wav;00:51:08 Mario_bump_20.wav
+28;00:51:18;00:52:47;28_Natal.mp4;Versao.png, Vida_0.png, Vida_1.png, Vida_2.png;Warp Zoom 6;OST_07_New_Donk_City.wav;00:51:23 Mario_1up_22.wav, 00:52:44 Mario_door_26.wav
+29;00:52:47;00:55:10;29_Dery_olha.mp4;;SwingLeft;OST_08_Camel_Final.wav;
+30;00:55:10;00:56:45;30_O_refrao.mp4;;;OST_08_Camel_Final.wav;
+31;00:56:45;00:58:07;31_Desconfianca.mp4;Nota.png;Vibrate;OST_08_Camel_Final.wav;00:56:47 Mario_pause_23.wav, 00:58:06 Mario_bump_21.wav
+32;00:58:07;00:59:51;32_O_olhar.mp4;Olhar.png;Warp Zoom 6;;00:58:33 Mario_bump_24.wav, 00:59:11 Mario_incorrect_24.wav
