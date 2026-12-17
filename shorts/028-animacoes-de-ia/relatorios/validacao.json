@@ -1,0 +1,52 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "duration": "46.066667",
+      "nb_frames": "2764"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "46.066000",
+      "nb_frames": "2161"
+    }
+  ],
+  "format": {
+    "duration": "46.066667"
+  },
+  "correlacao": 0.99998,
+  "LUFS": -16.0,
+  "pico_dBTP": -3.4,
+  "Animacoes_de_IA_Massacote_Tube.mp4": {
+    "bytes": 49809476,
+    "sha256": "9c023b7d56d49bab0cacddf7307dca5bdf57098b8a38d9a2bdb518805397c99c"
+  },
+  "Animacoes_de_IA_Massacote_Tube.pt-BR.srt": {
+    "bytes": 1555,
+    "sha256": "af23222f41d83d6133aa25ad7bad3bd754e03b73988f11ab108a52ed077da38a"
+  },
+  "Animacoes_de_IA_Massacote_Tube_Filmora.zip": {
+    "bytes": 60798453,
+    "sha256": "85bdb56f5b0a9659db3da7dfa39c95151d56702e4b7003e072856c76fba0bd69"
+  },
+  "quadros_decodificados": 2764,
+  "quadros_pretos": 0,
+  "pausas_encurtadas": 7,
+  "clipes_voz": 8,
+  "planos": 26,
+  "janelas": 5,
+  "transicoes": 23,
+  "gifs_tenor": 8,
+  "midias_verificadas": 90,
+  "trechos_legenda": 25,
+  "musica": false
+}

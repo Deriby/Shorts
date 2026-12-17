@@ -35,6 +35,7 @@ Shorts, vídeos longos e memes do Massacote Tube com o Dery, narração própria
 | 025 | **Ankha e Camel by Camel** | [Short 9:16, MP4, projeto Filmora e fontes](shorts/025-ankha-camel-by-camel/) |
 | 026 | **Derpixon** | [Short sem trilha, MP4, Filmora e fontes](shorts/026-derpixon/) |
 | 027 | **Shrek 5** | [Short sem trilha, MP4, Filmora e fontes](shorts/027-shrek-5/) |
+| 028 | **As animações de IA estão ficando ASSUSTADORAS!** | [Short sem trilha, MP4, Filmora e fontes](shorts/028-animacoes-de-ia/) |
 
 ## Memes e projetos especiais
 
