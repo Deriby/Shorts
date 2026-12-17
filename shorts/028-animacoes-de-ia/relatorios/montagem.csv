@@ -1,0 +1,27 @@
+﻿Plano;Início mm:ss:ff;Fim exclusivo;Cena;Camadas;Transição de entrada;Música;Efeitos iniciados no plano
+1;00:00:00;00:01:26;01_A_cena.mp4;Gancho.png;;;00:00:02 Mario_clap-pop_24.wav, 00:00:37 Mario_sprout_26.wav
+2;00:01:26;00:03:04;02_O_ataque.mp4;Anime.png;;;00:01:26 Mario_swooper_25.wav, 00:02:14 Mario_bump_21.wav, 00:03:02 Mario_screen-scroll_26.wav
+3;00:03:04;00:04:31;03_Voce_perceberia.mp4;Notaria.png;Warp Zoom 6;;00:03:34 Mario_message-box_25.wav
+4;00:04:31;00:06:49;04_Revelacao.mp4;IA.png;Vibrate;;00:04:31 Mario_kick1_24.wav, 00:05:08 Mario_magikoopa-magic_26.wav, 00:06:28 Mario_bump_22.wav
+5;00:06:49;00:08:38;05_A_previa.mp4;Janela_05.mp4, Higgsfield.png;Warp Zoom 6;;00:06:49 Mario_jump_25.wav, 00:07:25 Mario_map-move_25.wav, 00:08:34 Mario_cape-fly_25.wav
+6;00:08:38;00:11:24;06_Kling_4_5.mp4;Kling.png;SwingLeft;;00:10:26 Mario_map-move_26.wav, 00:11:22 Mario_pause_24.wav, 00:08:57 Mario_coin_24.wav
+7;00:11:24;00:12:32;07_E_cara.mp4;Cara.png;Warp Zoom 6;;00:12:28 Mario_swooper_25.wav
+8;00:12:32;00:14:51;08_Fluidez.mp4;Fluidez.png;Warp Zoom 6;;00:13:03 Mario_clap-pop_24.wav, 00:13:35 Mario_kick1_24.wav, 00:14:48 Mario_spin_26.wav
+9;00:14:51;00:17:03;09_Novas_animacoes.mp4;Janela_09.mp4, Previa.png;SwingLeft;;00:15:32 Mario_bump_21.wav, 00:16:11 Mario_yoshi-stomp_18.wav, 00:17:01 Mario_screen-scroll_24.wav
+10;00:17:03;00:18:14;10_Internet.mp4;Internet.png;Warp Zoom 6;;00:17:31 Mario_map-move_24.wav, 00:17:44 Mario_map-move_25.wav, 00:17:56 Mario_map-move_26.wav, 00:18:12 Mario_bump_21.wav
+11;00:18:14;00:20:38;11_Tres_estilos.mp4;Animacoes.png;SwingLeft;;00:18:25 Mario_bump_22.wav, 00:18:38 Mario_bump_23.wav, 00:19:12 Mario_coin_25.wav, 00:20:34 Mario_cape-fly_25.wav
+12;00:20:38;00:22:40;12_Dery_divisao.mp4;Divisao.png;Warp Zoom 6;;00:21:23 Mario_message-box_25.wav, 00:22:37 Mario_clap-pop_24.wav
+13;00:22:40;00:24:10;13_Apoiando.mp4;Apoio.png;Vibrate;;00:23:10 Mario_correct_25.wav, 00:24:07 Mario_swooper_25.wav
+14;00:24:10;00:25:46;14_Criticando.mp4;Contra.png;SwingLeft;;00:24:38 Mario_incorrect_25.wav, 00:25:41 Mario_jump_25.wav
+15;00:25:46;00:27:14;15_O_post.mp4;Janela_15.mp4, Post.png;Warp Zoom 6;;00:26:38 Mario_bump_22.wav, 00:27:11 Mario_screen-scroll_26.wav
+16;00:27:14;00:29:22;16_Comentario.mp4;Comentarios.png, Trecho.png;SwingLeft;;00:27:38 Mario_map-move_24.wav, 00:28:10 Mario_map-move_25.wav, 00:29:20 Mario_spring_25.wav
+17;00:29:22;00:30:28;17_Comemoracao.mp4;Festa.png;Vibrate;;00:30:25 Mario_spin-recoil_24.wav
+18;00:30:28;00:31:44;18_Berserk.mp4;Guts.png, Berserk.png;Warp Zoom 6;;00:31:40 Mario_swooper_25.wav, 00:30:44 Mario_clap-pop_24.wav
+19;00:31:44;00:33:39;19_Hunter_x_Hunter.mp4;Gon.png, HxH.png;;;00:32:27 Mario_coin_24.wav, 00:33:35 Mario_screen-scroll_26.wav
+20;00:33:39;00:35:28;20_Pensando.mp4;Duvida.png;Warp Zoom 6;;00:34:25 Mario_pause_25.wav, 00:35:25 Mario_spin_26.wav
+21;00:35:28;00:37:20;21_Estudios.mp4;Janela_21.mp4, Estudios.png;SwingLeft;;00:36:09 Mario_map-move_25.wav, 00:37:17 Mario_cape-fly_25.wav
+22;00:37:20;00:39:06;22_Uso_da_ferramenta.mp4;Ferramenta.png;Warp Zoom 6;;00:37:55 Mario_sprout_26.wav, 00:39:05 Mario_bump_21.wav
+23;00:39:06;00:40:31;23_Dery_suspeita.mp4;Bom.png;SwingLeft;;00:40:28 Mario_swooper_25.wav
+24;00:40:31;00:41:47;24_Ja_usam.mp4;Ja.png;Warp Zoom 6;;00:41:03 Mario_message-box_25.wav, 00:41:46 Mario_bump_22.wav
+25;00:41:47;00:43:39;25_Segredo.mp4;Segredo.png;Vibrate;;00:42:35 Mario_yoshi-gulp_24.wav, 00:43:37 Mario_screen-scroll_26.wav
+26;00:43:39;00:46:04;26_Sua_opiniao.mp4;Janela_26.mp4, EVoce.png, Pergunta.png;Warp Zoom 6;;00:44:53 Mario_coin_22.wav, 00:44:02 Mario_clap-pop_24.wav
