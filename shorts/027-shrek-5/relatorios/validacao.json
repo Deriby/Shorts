@@ -1,0 +1,47 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "duration": "53.066667",
+      "nb_frames": "3184"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "53.066000",
+      "nb_frames": "2489"
+    }
+  ],
+  "format": {
+    "duration": "53.066667"
+  },
+  "correlacao": 0.99997,
+  "LUFS": -16.0,
+  "pico_dBTP": -3.5,
+  "Shrek_5_Massacote_Tube.mp4": {
+    "bytes": 43150263,
+    "sha256": "d1baa96145119ebce13060e4262a27ea41301c7423ec27b6800e2bf4ca3b1452"
+  },
+  "Shrek_5_Massacote_Tube_Filmora.zip": {
+    "bytes": 52047157,
+    "sha256": "6f145e6b8c9799857b49ae96aeb83f9555329c144e2f90da7c4823dea55bf247"
+  },
+  "quadros_decodificados": 3184,
+  "quadros_pretos": 0,
+  "pausas_encurtadas": 7,
+  "clipes_voz": 8,
+  "planos": 28,
+  "janelas": 6,
+  "transicoes": 25,
+  "gifs_tenor": 5,
+  "midias_verificadas": 99,
+  "musica": false
+}
