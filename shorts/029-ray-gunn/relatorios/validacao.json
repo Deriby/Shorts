@@ -1,0 +1,87 @@
+{
+  "quadros": 20728,
+  "duracao_segundos": 690.9333333333333,
+  "fps": 30,
+  "planos": 307,
+  "janelas_com_dery": 55,
+  "intervalo_janela_personagem_px_minimo_estimado": 104,
+  "planos_com_midia_do_Tenor": 48,
+  "gifs_distintos_tenor": 48,
+  "transicoes": {
+    "Warp Zoom 6": 47,
+    "SwingLeft": 39,
+    "Vibrate": 16,
+    "Neon Mosaic Transition 01": 4
+  },
+  "audios": {
+    "Trilhas": 33,
+    "Dery": 85,
+    "Mario": 152,
+    "Impactos": 1
+  },
+  "sons_distintos": 28,
+  "faixas_sobrepostas": {
+    "1": 142,
+    "2": 19,
+    "3": 71,
+    "4": 1
+  },
+  "arquivos_em_midias": 438,
+  "voz": {
+    "duração_inicial_s": 766.276,
+    "pausas_encurtadas": 84,
+    "velocidade": 1.0,
+    "taxa": 48000,
+    "comparacao_pcm_apos_religacao": "idêntica"
+  },
+  "filmora": {
+    "versao_modelo": "14.9.3.14445",
+    "total_clipes": 811,
+    "trechos_de_voz": 85,
+    "midias_verificadas": 438,
+    "teste_religacao": "aprovado por extração do pacote e comando em PowerShell",
+    "abertura_nativa": "não testada"
+  },
+  "entregas": {
+    "1080": {
+      "arquivo": "Ray_Gunn_Massacote_Tube.mp4",
+      "bytes": 614167212,
+      "sha256": "f0893688f6fd8b97828c108ac04a494ff88f4d3b9be67ff22708d23a7c4f9b3c",
+      "duracao": 690.933333,
+      "quadros": 20728,
+      "fps": 30,
+      "resolucao": "1920x1080",
+      "integrado_LUFS": -16.8,
+      "pico_dBTP": -2.9,
+      "desvio_maximo_amostras_audio": 0,
+      "quadros_comparados": 24
+    },
+    "720": {
+      "arquivo": "Ray_Gunn_720p.mp4",
+      "bytes": 101655929,
+      "sha256": "29313acc53218da628357358f300f5af0ff093e30015676229ba73feeea637f7",
+      "duracao": 690.933333,
+      "quadros": 20728,
+      "fps": 30,
+      "resolucao": "1280x720",
+      "integrado_LUFS": -16.8,
+      "pico_dBTP": -2.9,
+      "desvio_maximo_amostras_audio": 0,
+      "quadros_comparados": 24
+    }
+  },
+  "downloads": {
+    "filmora": "https://codeload.github.com/Deriby/Shorts/zip/10d51d89d071cbc592616eb4cdbc9f409a437943",
+    "video": "https://codeload.github.com/Deriby/Shorts/zip/f78fc68ccd103585c77872c9954aac67301f2b7e"
+  },
+  "downloads_verificados": {
+    "projetozip": {
+      "sha256": "791cebeb99b184af56ae7bb8f33e0141d45ec9c9c27f669c287c9fd8bfb55b2b",
+      "bytes": 524325888
+    },
+    "masterzip": {
+      "sha256": "f71abd37eb09c533894c9e3f5058f6fea8e4cfec2ecc9dddabf4d6149e9f1198",
+      "bytes": 613739773
+    }
+  }
+}
