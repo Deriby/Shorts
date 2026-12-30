@@ -1,0 +1,956 @@
+1
+00:00:00,000 --> 00:00:03,820
+Primeiramente, se você tá assistindo
+quando esse vídeo foi lançado,
+
+2
+00:00:03,820 --> 00:00:07,367
+um feliz Natal e um ótimo
+ano novo a todos!
+
+3
+00:00:07,367 --> 00:00:12,133
+E obrigado por todos vocês que assistem
+e interagem aqui nos vídeos!
+
+4
+00:00:12,133 --> 00:00:14,233
+Bom, então bora pro vídeo.
+
+5
+00:00:14,233 --> 00:00:18,593
+A Netflix lançou uma animação
+em que uma das cantoras mais famosas
+
+6
+00:00:18,593 --> 00:00:22,900
+do mundo é acusada de ter
+churrascado o próprio marido.
+
+7
+00:00:22,900 --> 00:00:25,967
+Bom, a carreira dessa mulher acabou, né?
+
+8
+00:00:25,967 --> 00:00:29,853
+Pelo contrário. O álbum dela,
+que até então não tava vendendo
+
+9
+00:00:29,853 --> 00:00:33,267
+muito bem, simplesmente virou um sucesso.
+
+10
+00:00:33,267 --> 00:00:36,147
+E o mais bizarro é que,
+pra empresa que cuida
+
+11
+00:00:36,147 --> 00:00:39,687
+da carreira dela, talvez
+fosse ainda mais vantajoso
+
+12
+00:00:39,687 --> 00:00:42,933
+se a própria cantora
+também fosse de base.
+
+13
+00:00:42,933 --> 00:00:47,147
+Eu tô falando de Ray Gunn,
+a nova animação do Brad Bird,
+
+14
+00:00:47,147 --> 00:00:51,333
+diretor de Os Incríveis,
+Ratatouille e O Gigante de Ferro.
+
+15
+00:00:51,333 --> 00:00:56,153
+O Brad passou mais de trinta anos
+tentando tirar esse filme do papel.
+
+16
+00:00:56,153 --> 00:01:00,113
+Porém, parece que o Brad escreveu
+essa história depois de acompanhar
+
+17
+00:01:00,113 --> 00:01:03,700
+as últimas polêmicas envolvendo
+inteligência artificial.
+
+18
+00:01:03,700 --> 00:01:07,447
+Inclusive, vocês devem estar
+se perguntando por que diabos
+
+19
+00:01:07,447 --> 00:01:10,300
+esse filme demorou tanto pra ser lançado.
+
+20
+00:01:10,300 --> 00:01:13,880
+Bom, originalmente,
+Ray Gunn seria uma animação
+
+21
+00:01:13,880 --> 00:01:17,200
+em 2D, desenhada à mão, e já estava sendo
+
+22
+00:01:17,200 --> 00:01:21,000
+desenvolvida antes mesmo
+de O Gigante de Ferro.
+
+23
+00:01:21,000 --> 00:01:24,693
+Porém, durante os anos 90,
+boa parte dos estúdios queria
+
+24
+00:01:24,693 --> 00:01:27,773
+repetir o sucesso que a Disney
+estava fazendo com seus
+
+25
+00:01:27,773 --> 00:01:30,733
+musicais inspirados em contos de fadas.
+
+26
+00:01:30,733 --> 00:01:34,627
+Aí chega o Brad Bird querendo
+fazer um desenho sobre um detetive
+
+27
+00:01:34,627 --> 00:01:38,467
+investigando um possível
+chifre envolvendo alienígenas.
+
+28
+00:01:38,467 --> 00:01:41,037
+O projeto acabou sendo engavetado e,
+
+29
+00:01:41,037 --> 00:01:43,847
+pra piorar a situação,
+os direitos da produção
+
+30
+00:01:43,847 --> 00:01:47,007
+pertenciam ao estúdio.
+Então o Brad precisou
+
+31
+00:01:47,007 --> 00:01:50,933
+negociar pra conseguir levar
+sua ideia pra outra empresa.
+
+32
+00:01:50,933 --> 00:01:55,507
+E uma curiosidade é que, mesmo
+trabalhando durante anos na Pixar,
+
+33
+00:01:55,507 --> 00:01:58,707
+ele nunca chegou a apresentar
+esse projeto pra eles,
+
+34
+00:01:58,707 --> 00:02:02,800
+justamente porque queria atingir
+um público um pouquinho mais velho.
+
+35
+00:02:02,800 --> 00:02:06,180
+Foi somente décadas depois
+que a Skydance Animation
+
+36
+00:02:06,180 --> 00:02:10,800
+assumiu a produção e a Netflix
+resolveu financiar o projeto.
+
+37
+00:02:10,800 --> 00:02:14,527
+Ou seja, nesse meio-tempo
+o cara ganhou dois Oscars
+
+38
+00:02:14,527 --> 00:02:19,133
+e ainda tava tentando convencer
+alguém a produzir o desenho dele.
+
+39
+00:02:19,133 --> 00:02:22,100
+Mas, no final, deu tudo certo.
+
+40
+00:02:22,100 --> 00:02:25,673
+A história se passa em Metropia,
+uma cidade onde humanos
+
+41
+00:02:25,673 --> 00:02:28,993
+e alienígenas convivem.
+É basicamente o futuro
+
+42
+00:02:28,993 --> 00:02:32,767
+imaginado por alguém lá em 1939.
+
+43
+00:02:32,767 --> 00:02:35,653
+Esse é o Raymond Gunn,
+um detetive particular
+
+44
+00:02:35,653 --> 00:02:39,400
+que tá perdendo serviço
+pra pequenos robôs espiões.
+
+45
+00:02:39,400 --> 00:02:43,453
+O parceiro dele é o Olhívio,
+um alienígena de três pernas
+
+46
+00:02:43,453 --> 00:02:47,333
+que consegue tirar fotografias
+utilizando o próprio olho.
+
+47
+00:02:47,333 --> 00:02:50,187
+Sim, o bichinho é basicamente uma câmera
+
+48
+00:02:50,187 --> 00:02:52,567
+fotográfica que já vem com o tripé.
+
+49
+00:02:52,567 --> 00:02:56,467
+Inclusive, presta atenção
+em como o Olhívio anda.
+
+50
+00:02:56,467 --> 00:03:00,200
+Segundo o animador Jason Ryan,
+chegaram a cogitar trocar
+
+51
+00:03:00,200 --> 00:03:03,660
+uma das pernas por uma cauda.
+Até que ele encontrou
+
+52
+00:03:03,660 --> 00:03:07,360
+um ritmo de três passinhos
+que permite ao Olhívio acompanhar
+
+53
+00:03:07,360 --> 00:03:11,300
+o Ray tranquilamente,
+com as mãozinhas no bolso.
+
+54
+00:03:11,300 --> 00:03:14,833
+Continuando... Os dois são
+contratados por Arnold Dom
+
+55
+00:03:14,833 --> 00:03:18,447
+pra investigar uma suposta
+traição da esposa dele,
+
+56
+00:03:18,447 --> 00:03:21,207
+a Venus Nova, uma cantora interpretada
+
+57
+00:03:21,207 --> 00:03:24,233
+pela Scarlett Johansson
+na versão original.
+
+58
+00:03:24,233 --> 00:03:26,947
+O próprio Arnold indica
+o hotel onde a esposa
+
+59
+00:03:26,947 --> 00:03:29,333
+estaria se encontrando com o amante.
+
+60
+00:03:29,333 --> 00:03:33,333
+E lá o Olhívio fotografa
+a mulher beijando um alienígena.
+
+61
+00:03:33,333 --> 00:03:37,007
+Porém, tem um pequeno detalhe.
+A mulher da foto possui
+
+62
+00:03:37,007 --> 00:03:40,667
+uma tatuagem de coração
+na mão. A Venus não.
+
+63
+00:03:40,667 --> 00:03:44,727
+Aquela era a Levity Love,
+uma sósia da cantora.
+
+64
+00:03:44,727 --> 00:03:47,667
+E quem armou tudo foi o próprio Arnold.
+
+65
+00:03:47,667 --> 00:03:51,800
+Ele queria utilizar as fotos
+pra conseguir mais dinheiro no divórcio.
+
+66
+00:03:51,800 --> 00:03:55,413
+Ou seja, o maluco
+inventou o próprio chifre.
+
+67
+00:03:55,413 --> 00:03:58,367
+O erro dele foi contratar
+um detetive bom.
+
+68
+00:03:58,367 --> 00:04:00,373
+Quando descobre a armação,
+
+69
+00:04:00,373 --> 00:04:04,213
+a Venus perde a paciência e,
+na frente de vários paparazzi,
+
+70
+00:04:04,213 --> 00:04:07,733
+ameaça mandar o marido
+conhecer o Criador.
+
+71
+00:04:07,733 --> 00:04:12,600
+E, bom... pouco tempo depois,
+o Arnold vai de Americanas.
+
+72
+00:04:12,600 --> 00:04:15,793
+Enquanto a Venus tenta
+provar que é inocente,
+
+73
+00:04:15,793 --> 00:04:18,153
+as vendas do álbum dela disparam.
+
+74
+00:04:18,153 --> 00:04:22,633
+Inclusive, uma das músicas
+se chama Innocent. Inocente.
+
+75
+00:04:22,633 --> 00:04:25,533
+O próprio Brad Bird pediu pra Kimbra,
+
+76
+00:04:25,533 --> 00:04:27,633
+que compôs as músicas da Venus,
+
+77
+00:04:27,633 --> 00:04:31,567
+fazer essa aqui bem chiclete
+e um pouquinho irritante.
+
+78
+00:04:31,567 --> 00:04:35,020
+Sabe aquela música que você
+não aguenta mais escutar e,
+
+79
+00:04:35,020 --> 00:04:38,967
+quando percebe, tá lavando
+a louça e cantando ela inteira?
+
+80
+00:04:38,967 --> 00:04:42,647
+Agora imagina o apresentador
+do jornal perguntando se a Venus
+
+81
+00:04:42,647 --> 00:04:46,147
+é culpada ou inocente.
+Aí entra o intervalo
+
+82
+00:04:46,147 --> 00:04:49,400
+e começa a tocar justamente
+a música da mulher.
+
+83
+00:04:49,400 --> 00:04:52,480
+E, cara, quantas vezes
+você conheceu um artista
+
+84
+00:04:52,480 --> 00:04:55,940
+por causa de uma polêmica?
+Às vezes você não conhece
+
+85
+00:04:55,940 --> 00:04:58,980
+uma música do indivíduo,
+mas já assistiu a três
+
+86
+00:04:58,980 --> 00:05:02,933
+vídeos de quarenta minutos
+explicando o que ele fez.
+
+87
+00:05:02,933 --> 00:05:07,453
+E quem tá acompanhando de pertinho
+essas vendas é o Barry, empresário
+
+88
+00:05:07,453 --> 00:05:11,600
+e primeiro marido da Venus.
+O Arnold já era o quarto.
+
+89
+00:05:11,600 --> 00:05:14,760
+Segundo a Venus, na noite
+em que tudo aconteceu
+
+90
+00:05:14,760 --> 00:05:17,433
+ela tava num clube chamado Lugar Nenhum.
+
+91
+00:05:17,433 --> 00:05:20,393
+Lá no começo do filme,
+o Ray conhece uma ruiva
+
+92
+00:05:20,393 --> 00:05:24,233
+que ajuda ele durante uma briga.
+E é só quando ele vê essa mulher
+
+93
+00:05:24,233 --> 00:05:28,600
+cantando no clube que percebe
+que ela é a própria Venus.
+
+94
+00:05:28,600 --> 00:05:31,633
+Pra poder sair na rua,
+ela usa uma peruca,
+
+95
+00:05:31,633 --> 00:05:35,667
+muda a voz, os gestos
+e até a aparência dos dentes.
+
+96
+00:05:35,667 --> 00:05:39,420
+Ou seja, pra quem conhece
+a Venus só pela televisão,
+
+97
+00:05:39,420 --> 00:05:43,767
+a sósia dela se parece mais
+com a Venus do que a própria Venus.
+
+98
+00:05:43,767 --> 00:05:47,160
+E eu gosto muito de ver a Venus
+ali porque é uma das poucas
+
+99
+00:05:47,160 --> 00:05:50,867
+vezes em que dá pra entender
+por que ela quis ser cantora.
+
+100
+00:05:50,867 --> 00:05:54,880
+É nesse clube que acontece
+uma das cenas mais bonitas do filme.
+
+101
+00:05:54,880 --> 00:05:59,720
+Durante uma dança, a gravidade da pista
+muda e os dois começam a flutuar.
+
+102
+00:05:59,720 --> 00:06:03,200
+Até a câmera acompanha o movimento deles.
+
+103
+00:06:03,200 --> 00:06:07,847
+Inclusive, essa foi uma das cenas
+mais complicadas de animar do filme.
+
+104
+00:06:07,847 --> 00:06:10,947
+A equipe precisou chamar
+um coreógrafo que já tinha
+
+105
+00:06:10,947 --> 00:06:14,647
+experiência com gravações
+em gravidade zero pra descobrir
+
+106
+00:06:14,647 --> 00:06:17,467
+como esses dois deveriam se movimentar.
+
+107
+00:06:17,467 --> 00:06:21,227
+E quando perguntaram pro Brad Bird
+como ele queria que essa sequência
+
+108
+00:06:21,227 --> 00:06:24,927
+ficasse, uma das orientações
+dele foi basicamente...
+
+109
+00:06:24,927 --> 00:06:27,633
+"faz um negócio da hora aí, mano."
+
+110
+00:06:27,633 --> 00:06:29,980
+Continuando... Enquanto isso,
+
+111
+00:06:29,980 --> 00:06:32,720
+a Levity, aquela sósia do começo,
+
+112
+00:06:32,720 --> 00:06:36,000
+também queria ser cantora
+e competir com a Venus.
+
+113
+00:06:36,000 --> 00:06:39,593
+A Venus queria sair na rua
+sem ser reconhecida.
+
+114
+00:06:39,593 --> 00:06:41,733
+Já a Levity queria ser reconhecida
+
+115
+00:06:41,733 --> 00:06:45,013
+pelo próprio trabalho.
+Porém, as pessoas só se
+
+116
+00:06:45,013 --> 00:06:48,700
+interessavam por ela porque
+ela se parecia com a Venus.
+
+117
+00:06:48,700 --> 00:06:52,253
+Até que a Levity descobre
+o que tem no inalador da Venus
+
+118
+00:06:52,253 --> 00:06:56,700
+e anuncia na televisão que vai
+revelar um segredo da cantora.
+
+119
+00:06:56,700 --> 00:07:00,280
+Pouco tempo depois, a Levity
+também vai de arrasta.
+
+120
+00:07:00,280 --> 00:07:03,633
+E adivinha quem o Ray
+encontra no apartamento dela?
+
+121
+00:07:03,633 --> 00:07:05,800
+A nossa querida Venus Nova.
+
+122
+00:07:05,800 --> 00:07:08,853
+A partir daqui eu vou
+comentar o final do filme.
+
+123
+00:07:08,853 --> 00:07:11,200
+Então fica o aviso de spoiler.
+
+124
+00:07:11,200 --> 00:07:15,173
+A Venus é parte alienígena.
+E como os alienígenas ainda
+
+125
+00:07:15,173 --> 00:07:18,813
+sofrem bastante preconceito
+em Metropia, ela utiliza
+
+126
+00:07:18,813 --> 00:07:22,633
+aquele inalador pra esconder
+suas características físicas.
+
+127
+00:07:22,633 --> 00:07:24,940
+E agora se coloca no lugar do Ray.
+
+128
+00:07:24,940 --> 00:07:28,320
+A Venus ameaçou o marido
+na frente das câmeras.
+
+129
+00:07:28,320 --> 00:07:31,060
+A Levity ia revelar o segredo dela.
+
+130
+00:07:31,060 --> 00:07:35,167
+Quem, na visão dele, teria
+motivo pra se livrar dos dois?
+
+131
+00:07:35,167 --> 00:07:36,427
+A Venus.
+
+132
+00:07:36,427 --> 00:07:40,367
+E o Ray acredita tanto nisso
+que chega a chamar a polícia.
+
+133
+00:07:40,367 --> 00:07:42,913
+Só que, na hora de entregar a mulher,
+
+134
+00:07:42,913 --> 00:07:47,333
+o cidadão que tá todo apaixonadinho
+já não sabe mais o que fazer.
+
+135
+00:07:47,333 --> 00:07:50,407
+A própria Venus acaba
+resolvendo o problema.
+
+136
+00:07:50,407 --> 00:07:54,027
+Ela deixa o Ray desacordado
+e ele ganha uma ótima desculpa
+
+137
+00:07:54,027 --> 00:07:56,400
+pra explicar como ela escapou.
+
+138
+00:07:56,400 --> 00:07:59,933
+E quando ela finalmente mostra
+sua verdadeira aparência durante
+
+139
+00:07:59,933 --> 00:08:03,113
+um show, a gente descobre
+que a mulher consegue cantar
+
+140
+00:08:03,113 --> 00:08:05,767
+em várias vozes ao mesmo tempo.
+
+141
+00:08:05,767 --> 00:08:10,027
+Já o Ray acaba solucionando o caso
+por causa de uma das coisas mais
+
+142
+00:08:10,027 --> 00:08:13,733
+irritantes desse universo.
+As propagandas.
+
+143
+00:08:13,733 --> 00:08:18,127
+Em determinado momento, a Venus
+acerta uma garrafa na cabeça do Ray.
+
+144
+00:08:18,127 --> 00:08:22,467
+Logo depois aparece uma propaganda
+oferecendo um remédio pra ressaca.
+
+145
+00:08:22,467 --> 00:08:26,567
+Tecnicamente, ele tinha
+tomado uma. Na cabeça.
+
+146
+00:08:26,567 --> 00:08:30,293
+O Ray descobre que os anúncios
+holográficos estavam gravando
+
+147
+00:08:30,293 --> 00:08:33,393
+as pessoas em casa.
+E numa dessas gravações
+
+148
+00:08:33,393 --> 00:08:36,300
+aparece quem mandou os dois pro lobby.
+
+149
+00:08:36,300 --> 00:08:39,267
+O Barry, aquele primeiro marido da Venus.
+
+150
+00:08:39,267 --> 00:08:41,660
+O Arnold descobriu a origem da Venus
+
+151
+00:08:41,660 --> 00:08:44,320
+e começou a chantagear a cantora.
+
+152
+00:08:44,320 --> 00:08:47,420
+Foi aí que o Barry resolveu
+desviver o sujeito.
+
+153
+00:08:47,420 --> 00:08:51,400
+Mas, quando viu o quanto
+o escândalo ajudou nas vendas,
+
+154
+00:08:51,400 --> 00:08:55,300
+fez o mesmo com a Levity
+e jogou a culpa na Venus.
+
+155
+00:08:55,300 --> 00:08:58,077
+Lá no começo do filme,
+a Venus é escaneada
+
+156
+00:08:58,077 --> 00:09:00,867
+pra criarem uma cópia digital dela.
+
+157
+00:09:00,867 --> 00:09:03,767
+A ideia era diminuir
+sua carga de trabalho.
+
+158
+00:09:03,767 --> 00:09:07,027
+Durante uma perseguição,
+o carro da Venus despenca
+
+159
+00:09:07,027 --> 00:09:10,367
+lá do alto de Metropia.
+E todo mundo acredita
+
+160
+00:09:10,367 --> 00:09:12,633
+que a cantora foi dessa pra melhor.
+
+161
+00:09:12,633 --> 00:09:16,613
+Pouco depois, o Barry apresenta
+pra diretoria da empresa uma versão
+
+162
+00:09:16,613 --> 00:09:21,300
+holográfica da Venus capaz
+de reproduzir até a voz dela.
+
+163
+00:09:21,300 --> 00:09:24,573
+E aí você entende a vantagem
+de se livrar da Venus.
+
+164
+00:09:24,573 --> 00:09:27,753
+A empresa poderia continuar
+lançando músicas inéditas
+
+165
+00:09:27,753 --> 00:09:30,000
+dela sem precisar da cantora.
+
+166
+00:09:30,000 --> 00:09:32,653
+Segundo o supervisor
+de história do filme,
+
+167
+00:09:32,653 --> 00:09:35,733
+algumas dessas ideias
+envolvendo tecnologia já
+
+168
+00:09:35,733 --> 00:09:38,733
+apareciam no roteiro lá dos anos 90.
+
+169
+00:09:38,733 --> 00:09:42,287
+Hoje você entra na internet
+e encontra o seu cantor favorito
+
+170
+00:09:42,287 --> 00:09:45,087
+cantando uma música que ele nunca gravou.
+
+171
+00:09:45,087 --> 00:09:49,447
+Imagina passar a vida desenvolvendo
+uma voz que todo mundo reconhece
+
+172
+00:09:49,447 --> 00:09:53,133
+e depois precisar provar
+que não foi você que cantou.
+
+173
+00:09:53,133 --> 00:09:57,500
+Quer um exemplo? Imagina que um dia
+eu resolva encerrar o canal.
+
+174
+00:09:57,500 --> 00:10:00,647
+Aí, mesmo depois
+de eu me despedir de vocês,
+
+175
+00:10:00,647 --> 00:10:03,600
+uma empresa continua
+postando vídeos novos.
+
+176
+00:10:03,600 --> 00:10:06,033
+É basicamente isso que eles querem fazer.
+
+177
+00:10:06,033 --> 00:10:08,967
+No final, o Ray consegue
+desmascarar o Barry.
+
+178
+00:10:08,967 --> 00:10:12,933
+E sabe como ele salvou a Venus
+quando o carro tava caindo?
+
+179
+00:10:12,933 --> 00:10:15,267
+Ele guardou a mulher no inventário.
+
+180
+00:10:15,267 --> 00:10:16,867
+Calma, eu explico.
+
+181
+00:10:16,867 --> 00:10:21,373
+Ray conseguiu uma pistolinha no começo
+do filme, ela transforma o que acerta
+
+182
+00:10:21,373 --> 00:10:25,013
+em pequenas partículas
+e guarda tudo dentro dela.
+
+183
+00:10:25,013 --> 00:10:29,600
+Quando ele usa a pistolinha de novo,
+a Venus reaparece inteirinha.
+
+184
+00:10:29,600 --> 00:10:33,480
+E agora que o mundo se despediu
+da Venus Nova, o Ray pergunta
+
+185
+00:10:33,480 --> 00:10:37,400
+se ela quer recuperar a vida
+que tinha ou começar uma nova.
+
+186
+00:10:37,400 --> 00:10:40,193
+Eu gostei desse final.
+Depois de tanta gente
+
+187
+00:10:40,193 --> 00:10:42,973
+decidindo o que fazer
+com a vida dessa mulher,
+
+188
+00:10:42,973 --> 00:10:45,967
+finalmente alguém resolve
+perguntar pra ela.
+
+189
+00:10:45,967 --> 00:10:48,747
+Minha maior crítica a Ray Gunn é o tempo
+
+190
+00:10:48,747 --> 00:10:51,527
+que o filme dedica à máfia alienígena.
+
+191
+00:10:51,527 --> 00:10:55,900
+Eu teria aproveitado parte desse tempo
+pra desenvolver melhor a Levity.
+
+192
+00:10:55,900 --> 00:10:59,687
+Imagina a Levity descobrindo
+que até o trabalho dela de imitar
+
+193
+00:10:59,687 --> 00:11:03,727
+a Venus vai ser substituído
+por uma máquina. Afinal,
+
+194
+00:11:03,727 --> 00:11:07,547
+o filme começa com uma mulher
+se passando pela Venus e termina
+
+195
+00:11:07,547 --> 00:11:11,633
+com uma empresa tentando fazer
+exatamente a mesma coisa.
+
+196
+00:11:11,633 --> 00:11:14,393
+Mas e você? Já assistiu a Ray Gunn?
+
+197
+00:11:14,393 --> 00:11:17,953
+E você ouviria um álbum novo
+do seu cantor favorito sabendo
+
+198
+00:11:17,953 --> 00:11:21,167
+que ele não gravou
+nenhuma daquelas músicas?
+
+199
+00:11:21,167 --> 00:11:23,827
+Deixa a sua opinião aqui nos comentários.
+
+200
+00:11:23,827 --> 00:11:27,200
+Não esquece de deixar o like
+e de se inscrever no canal.
+
+201
+00:11:27,200 --> 00:11:30,933
+Amo todos vocês e até
+o próximo vídeo. Tchau.
+
