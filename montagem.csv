@@ -1,0 +1,293 @@
+﻿Plano;Início;Fim;Trecho de voz;Base;Imagem ou inserção;Posição na fonte;Velocidade da imagem;Transição de entrada;Destaque;Faixa;Efeitos que entram;Mídias sobrepostas
+1;00:00,000;00:01,900;1;Dery_17.mp4;Dery_17.mp4;;;;;Trilha_01.wav;;
+2;00:01,900;00:03,967;1;Dery_29.mp4;Dery_29.mp4;;;Corte;;Trilha_01.wav;Mario_map-path-unlock_24.5.wav;
+3;00:03,967;00:05,333;1;Dery_18.mp4;Tenor / merry-christmas-cat;;;Corte;FELIZ NATAL!;Trilha_01.wav;Mario_map-move_25.5.wav, Mario_coin_22.5.wav, Mario_swooper_25.5.wav;Tela_003_g0.mp4, Destaque_003.png
+4;00:05,333;00:07,367;1;Monitor.png;Tenor / christmas-snow;;;Warp Zoom 6;E UM ÓTIMO ANO NOVO!;Trilha_01.wav;Mario_firework-explode_24.5.wav;Tela_004_g202.mp4, Destaque_004.png
+5;00:07,367;00:09,833;2;Dery_74.mp4;Dery_74.mp4;;;Corte;VALEU, GALERA!;Trilha_01.wav;Mario_sprout_24.5.wav;Destaque_005.png, Coracoes.png
+6;00:09,833;00:12,133;2;Monitor.png;Tenor / thank-you-michael-scott;;;SwingLeft;;Trilha_01.wav;Mario_yoshi_25.5.wav;Tela_006_g4.mp4
+7;00:12,133;00:14,233;3;Dery_33.mp4;Dery_33.mp4;;;Corte;;Trilha_01.wav;Mario_jump_23.5.wav, Mario_swooper_25.5.wav;
+8;00:14,233;00:16,533;4;Monitor.png;Tenor / netflix-logo;;;Warp Zoom 6;;Trilha_02.wav;;Tela_008_g129.mp4
+9;00:16,533;00:19,267;4;Tela_009_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:05,100;100.0%;Corte;;Trilha_02.wav;Mario_sprout_25.5.wav;
+10;00:19,267;00:20,833;4;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;11:23,000;100.0%;Corte;ACUSADA?!;Trilha_02.wav;Mario_message-box_23.5.wav;Tela_010_6.mp4, Destaque_010.png
+11;00:20,833;00:22,900;4;Dery_86.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;06:01,400;100.0%;SwingLeft;;Trilha_02.wav;Mario_fireball_22.5.wav;Tela_011_6.mp4
+12;00:22,900;00:24,800;5;Dery_29.mp4;Dery_29.mp4;;;Corte;ACABOU, NÉ?;Trilha_02.wav;Mario_p-switch_23.5.wav;Destaque_012.png
+13;00:24,800;00:25,967;5;Monitor.png;Tenor / meme-shocked-cat;;;Warp Zoom 6;;Trilha_02.wav;Mario_bump_22.5.wav;Tela_013_g39.mp4
+14;00:25,967;00:27,233;6;Dery_22.mp4;Dery_22.mp4;;;Vibrate;;Trilha_02.wav;Mario_incorrect_24.5.wav;
+15;00:27,233;00:30,200;6;Tela_015_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;06:14,500;100.0%;Corte;;Trilha_02.wav;Mario_reserve-drop_24.5.wav;
+16;00:30,200;00:32,100;6;Monitor.png;Tenor / stonks;;;SwingLeft;;Trilha_02.wav;Mario_score-tally-start_27.5.wav;Tela_016_g7.mp4
+17;00:32,100;00:33,267;6;Dery_09.mp4;Dery_09.mp4;;;Corte;SUCESSO!;Trilha_02.wav;Mario_correct_24.5.wav;Destaque_017.png
+18;00:33,267;00:36,933;7;Dery_46.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;11:08,000;100.0%;Corte;;Trilha_02.wav;Mario_swooper_25.5.wav, Mario_screen-scroll_25.5.wav;Tela_018_6.mp4
+19;00:36,933;00:38,467;7;Dery_13.mp4;Dery_13.mp4;;;Warp Zoom 6;;Trilha_02.wav;;
+20;00:38,467;00:40,167;7;Monitor.png;Tenor / money-mr-krabs;;;Corte;$$$;Trilha_02.wav;Mario_coin_22.5.wav;Tela_020_g11.mp4, Destaque_020.png
+21;00:40,167;00:41,633;7;Tela_021_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:10,700;100.0%;Corte;;Trilha_02.wav;Mario_yoshi-lose_23.5.wav;
+22;00:41,633;00:42,933;7;Monitor.png;Tenor / meme-shocked-cat;;;Corte;;Trilha_02.wav;Mario_pipe-power-down_24.5.wav;Tela_022_g40.mp4
+23;00:42,933;00:45,800;8;Fundo_A0.png;Título Ray Gunn;;;Neon Mosaic Transition 01;;Trilha_03.wav;Mario_item-reserve_22.5.wav, Mario_swooper_25.5.wav;Cartela_A0.png
+24;00:45,800;00:47,467;8;Nuvens.mp4;Brad Bird (2018);;;Warp Zoom 6;;Trilha_03.wav;;Tela_024_15.png
+25;00:47,467;00:48,500;8;Dery_02.mp4;tJndry96mp6DuRNIRjfUGyt0I4D-1866391839.jpg;;;Corte;;Trilha_03.wav;Mario_map-move_25.5.wav;Tela_025_13.png
+26;00:48,500;00:49,800;8;Dery_28.mp4;ratatouille_tall-3134868756.jpg;;;SwingLeft;;Trilha_03.wav;Mario_yoshi-gulp_22.5.wav;Tela_026_5.png
+27;00:49,800;00:51,333;8;Dery_77.mp4;eg6T0waq3X7yd69IS1tjqAuyWIJ-3732643984.jpg;;;Corte;;Trilha_03.wav;Mario_spin-recoil_23.5.wav;Tela_027_3.png
+28;00:51,333;00:52,567;9;Dery_59.mp4;Dery_59.mp4;;;Corte;MAIS DE 30 ANOS;Trilha_03.wav;Mario_pause_23.5.wav;Destaque_028.png
+29;00:52,567;00:55,667;9;Dery_08.mp4;GU9IU9LWkAATYP6-4137193172.jpg;;;Corte;;Trilha_03.wav;;Tela_029_4.png
+30;00:55,667;00:57,867;9;Dery_38.mp4;Dery_38.mp4;;;Corte;;Trilha_03.wav;Mario_door_25.5.wav, Mario_screen-scroll_25.5.wav;
+31;00:57,867;01:01,167;9;Monitor.png;Tenor / conspiracy-charlie;;;Warp Zoom 6;;Trilha_03.wav;;Tela_031_g15.mp4
+32;01:01,167;01:03,700;9;Dery_39.mp4;Tenor / robot-replace;;;Corte;INTELIGÊNCIA ARTIFICIAL;Trilha_03.wav;Mario_clap-pop_25.5.wav;Tela_032_g159.mp4, Destaque_032.png
+33;01:03,700;01:06,200;10;Dery_79.mp4;Dery_79.mp4;;;Corte;;Trilha_03.wav;;
+34;01:06,200;01:08,367;10;Dery_80.mp4;Dery_80.mp4;;;SwingLeft;;Trilha_03.wav;Mario_bump_23.5.wav;
+35;01:08,367;01:10,300;10;Monitor.png;Tenor / a-few-moments-later;;;Warp Zoom 6;;Trilha_03.wav;Mario_door_24.5.wav;Tela_035_g211.mp4
+36;01:10,300;01:13,433;11;Dery_58.mp4;Ray-Gunn-1-177374198.jpg;;;Corte;A IDEIA ORIGINAL;Trilha_04.wav;Mario_clap-pop_25.5.wav;Tela_036_8.png, Destaque_036.png
+37;01:13,433;01:16,133;11;Nuvens.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;11:43,000;100.0%;Corte;DESENHADO À MÃO;Trilha_04.wav;Mario_cape-feather_26.5.wav;Tela_037_7.mp4, Destaque_037.png
+38;01:16,133;01:18,833;11;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_04.wav;Mario_cape-fly_25.5.wav;
+39;01:18,833;01:21,000;11;Monitor.png;Tenor / iron-giant;;;Warp Zoom 6;;Trilha_04.wav;;Tela_039_g112.mp4
+40;01:21,000;01:23,233;12;Dery_49.mp4;Dery_49.mp4;;;Vibrate;ANOS 90;Trilha_04.wav;Mario_message-box_24.5.wav;Destaque_040.png
+41;01:23,233;01:25,533;12;Dery_57.mp4;Dery_57.mp4;;;Corte;;Trilha_04.wav;Mario_sprout_24.5.wav;
+42;01:25,533;01:27,533;12;Nuvens.mp4;Tenor / disney-castle;;;SwingLeft;;Trilha_04.wav;;Tela_042_g213.mp4
+43;01:27,533;01:29,200;12;Monitor.png;Tenor / disney-princess;;;Corte;;Trilha_04.wav;Mario_map-move_25.5.wav;Tela_043_g13.mp4
+44;01:29,200;01:30,733;12;Dery_73.mp4;Tenor / disney-princess;;;Corte;;Trilha_04.wav;Mario_magikoopa-magic_25.5.wav, Mario_screen-scroll_25.5.wav;Tela_044_g14.mp4
+45;01:30,733;01:33,500;13;Dery_11.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;01:44,367;100.0%;Warp Zoom 6;;Trilha_04.wav;;Tela_045_7.mp4
+46;01:33,500;01:35,767;13;Tela_046_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;00:30,000;100.0%;Corte;;Trilha_04.wav;Mario_door_26.5.wav;
+47;01:35,767;01:37,000;13;Dery_16.mp4;Dery_16.mp4;;;Corte;UM CHIFRE?!;Trilha_04.wav;Mario_kick1_22.5.wav;Destaque_047.png
+48;01:37,000;01:38,467;13;Monitor.png;Tenor / alien-dance;;;Warp Zoom 6;;Trilha_04.wav;Mario_spring_24.5.wav;Tela_048_g23.mp4
+49;01:38,467;01:40,933;14;Monitor.png;Tenor / file-cabinet;;;Vibrate;ENGAVETADO;Trilha_05.wav;Mario_bump_21.5.wav;Tela_049_g145.mp4, Destaque_049.png
+50;01:40,933;01:42,667;14;Dery_71.mp4;Dery_71.mp4;;;Corte;;Trilha_05.wav;Mario_cape-fly_25.5.wav;
+51;01:42,667;01:45,733;14;Dery_45.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;01:20,000;100.0%;SwingLeft;;Trilha_05.wav;;Tela_051_7.mp4
+52;01:45,733;01:47,800;14;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_05.wav;Mario_map-path-unlock_23.5.wav;
+53;01:47,800;01:50,933;14;Monitor.png;Tenor / deal-handshake;;;Corte;;Trilha_05.wav;Mario_correct_24.5.wav;Tela_053_g143.mp4
+54;01:50,933;01:53,600;15;Dery_85.mp4;Dery_85.mp4;;;Corte;;Trilha_05.wav;;
+55;01:53,600;01:55,600;15;Dery_18.mp4;Tenor / pixar-lamp;;;Corte;;Trilha_05.wav;Mario_map-move_25.5.wav;Tela_055_g18.mp4
+56;01:55,600;01:58,400;15;Dery_76.mp4;Dery_76.mp4;;;Corte;;Trilha_05.wav;Mario_incorrect_25.5.wav;
+57;01:58,400;02:00,767;15;Dery_03.mp4;Dery_03.mp4;;;Corte;;Trilha_05.wav;Mario_screen-scroll_25.5.wav;
+58;02:00,767;02:02,800;15;Monitor.png;Tenor / homer-simpson-popcorn;;;Warp Zoom 6;;Trilha_05.wav;;Tela_058_g48.mp4
+59;02:02,800;02:04,833;16;Dery_93.mp4;Dery_93.mp4;;;Corte;;Trilha_05.wav;Mario_map-move_24.5.wav;
+60;02:04,833;02:07,667;16;Dery_65.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;01:24,800;100.0%;SwingLeft;SKYDANCE ANIMATION;Trilha_05.wav;Mario_clap-pop_25.5.wav;Tela_060_7.mp4, Destaque_060.png
+61;02:07,667;02:09,433;16;Monitor.png;Tenor / netflix-logo;;;Corte;;Trilha_05.wav;;Tela_061_g130.mp4
+62;02:09,433;02:10,800;16;Dery_34.mp4;Dery_34.mp4;;;Corte;;Trilha_05.wav;Mario_coin_23.5.wav;
+63;02:10,800;02:13,067;17;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_06.wav;;
+64;02:13,067;02:14,867;17;Dery_52.mp4;Tenor / oscars;;;Vibrate;2 OSCARS;Trilha_06.wav;Mario_dragon-coin_24.5.wav, Mario_cape-fly_25.5.wav;Tela_064_g127.mp4, Destaque_064.png
+65;02:14,867;02:17,333;17;Dery_25.mp4;Dery_25.mp4;;;SwingLeft;;Trilha_06.wav;;
+66;02:17,333;02:19,133;17;Monitor.png;Tenor / loading-cat;;;Corte;;Trilha_06.wav;Mario_spring_24.5.wav;Tela_066_g93.mp4
+67;02:19,133;02:22,100;18;Dery_62.mp4;Dery_62.mp4;;;Corte;;Trilha_06.wav;Mario_checkpoint_24.5.wav, Mario_screen-scroll_25.5.wav;
+68;02:22,100;02:25,233;19;Tela_068_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;00:00,133;100.0%;Warp Zoom 6;METROPIA;Trilha_07.wav;;Destaque_068.png
+69;02:25,233;02:27,867;19;Nuvens.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;03:30,000;100.0%;Corte;;Trilha_07.wav;;Tela_069_7.mp4
+70;02:27,867;02:30,433;19;Dery_54.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;00:06,300;100.0%;Corte;;Trilha_07.wav;Mario_clap-pop_25.5.wav;Tela_070_6.mp4
+71;02:30,433;02:32,767;19;Tela_071_7.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;06:42,000;100.0%;SwingLeft;1939;Trilha_07.wav;Mario_pause_24.5.wav;Destaque_071.png
+72;02:32,767;02:35,567;20;Tela_072_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;00:20,200;100.0%;Corte;;Trilha_07.wav;;
+73;02:35,567;02:36,967;20;Dery_09.mp4;Dery_09.mp4;;;Corte;;Trilha_07.wav;Mario_map-move_23.5.wav;
+74;02:36,967;02:39,400;20;Nuvens.mp4;Tenor / robot-dance;;;Warp Zoom 6;ROBÔS ESPIÕES;Trilha_07.wav;Mario_spin_24.5.wav;Tela_074_g198.mp4, Destaque_074.png
+75;02:39,400;02:42,067;21;Dery_63.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;06:26,200;100.0%;Corte;OLHÍVIO;Trilha_08.wav;Mario_map-move_25.5.wav;Tela_075_6.mp4, Destaque_075.png
+76;02:42,067;02:44,600;21;Tela_076_7.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;08:02,967;34.2%;SwingLeft;;Trilha_08.wav;Mario_spin_22.5.wav;
+77;02:44,600;02:47,333;21;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;09:29,533;33.3%;Corte;;Trilha_08.wav;Mario_clap-pop_22.5.wav;Tela_077_6.mp4, Camera.png
+78;02:47,333;02:49,300;22;Dery_29.mp4;Dery_29.mp4;;;Corte;;Trilha_08.wav;Mario_yoshi_23.5.wav, Mario_cape-fly_25.5.wav;
+79;02:49,300;02:51,033;22;Monitor.png;Tenor / camera-flash;;;Warp Zoom 6;;Trilha_08.wav;Mario_clap-pop_20.5.wav;Tela_079_g32.mp4
+80;02:51,033;02:52,567;22;Dery_92.mp4;Dery_92.mp4;;;Corte;TRIPÉ INCLUSO;Trilha_08.wav;Mario_correct_24.5.wav;Destaque_080.png
+81;02:52,567;02:54,200;23;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_08.wav;Mario_message-box_25.5.wav, Mario_screen-scroll_25.5.wav;
+82;02:54,200;02:56,467;23;Tela_082_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;10:11,167;57.8%;Warp Zoom 6;;Trilha_08.wav;;
+83;02:56,467;02:59,033;24;Dery_56.mp4;Dery_56.mp4;;;Corte;JASON RYAN;Trilha_08.wav;Mario_sprout_23.5.wav;Destaque_083.png
+84;02:59,033;03:02,433;24;Dery_43.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;25:56,033;83.3%;SwingLeft;UMA CAUDA?!;Trilha_08.wav;Mario_clap-pop_25.5.wav;Tela_084_6.mp4, Destaque_084.png
+85;03:02,433;03:03,900;24;Dery_38.mp4;Dery_38.mp4;;;Corte;;Trilha_08.wav;Mario_bump_23.5.wav;
+86;03:03,900;03:06,533;24;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;10:11,333;45.5%;Corte;;Trilha_08.wav;Mario_map-move_22.5.wav, Mario_map-move_22.5.wav, Mario_map-move_22.5.wav;Tela_086_6.mp4, Passo_0.png, Passo_1.png, Passo_2.png
+87;03:06,533;03:09,300;24;Tela_087_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;00:25,900;54.1%;Corte;;Trilha_08.wav;;
+88;03:09,300;03:11,300;24;Dery_86.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;13:56,067;78.1%;Corte;;Trilha_08.wav;Mario_map-move_24.5.wav;Tela_088_6.mp4
+89;03:11,300;03:12,800;25;Dery_24.mp4;Dery_24.mp4;;;Corte;;Trilha_09.wav;Mario_door_25.5.wav, Mario_screen-scroll_25.5.wav;
+90;03:12,800;03:15,367;25;Tela_090_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;05:41,667;100.0%;Warp Zoom 6;;Trilha_09.wav;;
+91;03:15,367;03:17,667;25;Dery_89.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;05:56,500;100.0%;Corte;;Trilha_09.wav;Mario_map-move_25.5.wav;Tela_091_6.mp4
+92;03:17,667;03:20,067;25;Tela_092_7.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;04:14,167;100.0%;Corte;VENUS NOVA;Trilha_09.wav;Mario_cape-feather_24.5.wav;Destaque_092.png
+93;03:20,067;03:22,233;25;Monitor.png;Tenor / scarlett-johansson;;;Corte;SCARLETT JOHANSSON;Trilha_09.wav;Mario_sprout_24.5.wav;Tela_093_g124.mp4, Destaque_093.png
+94;03:22,233;03:24,233;25;Nuvens.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;04:21,700;100.0%;Corte;;Trilha_09.wav;Mario_yoshi-tongue_23.5.wav, Mario_cape-fly_25.5.wav;Tela_094_7.mp4
+95;03:24,233;03:26,633;26;Dery_23.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;06:03,533;100.0%;SwingLeft;;Trilha_09.wav;;Tela_095_6.mp4
+96;03:26,633;03:29,333;26;Tela_096_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;06:31,500;100.0%;Corte;;Trilha_09.wav;Mario_clap-pop_25.5.wav;
+97;03:29,333;03:30,933;27;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;06:26,500;96.2%;Warp Zoom 6;;Trilha_09.wav;;Tela_097_6.mp4
+98;03:30,933;03:33,333;27;Tela_098_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:24,767;64.5%;Corte;;Trilha_09.wav;Mario_clap-pop_20.5.wav;Camera.png
+99;03:33,333;03:35,567;28;Dery_66.mp4;Dery_66.mp4;;;Corte;REPARA NA MÃO...;Trilha_10.wav;Mario_pause_24.5.wav;Destaque_099.png
+100;03:35,567;03:36,900;28;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:31,167;100.0%;Corte;;Trilha_10.wav;Mario_p-switch_23.5.wav;Tela_100_6.mp4
+101;03:36,900;03:39,033;28;Tela_101_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:32,833;62.9%;Corte;;Trilha_10.wav;Mario_message-box_22.5.wav;Pista.png
+102;03:39,033;03:40,667;28;Tela_102_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:34,867;80.6%;Corte;SEM TATUAGEM;Trilha_10.wav;Mario_incorrect_24.5.wav;Destaque_102.png
+103;03:40,667;03:42,833;29;Tela_103_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;08:57,967;83.3%;Corte;LEVITY LOVE;Trilha_10.wav;Mario_item-reserve_23.5.wav, Mario_screen-scroll_25.5.wav;Destaque_103.png
+104;03:42,833;03:45,067;29;Dery_18.mp4;Tenor / spiderman-pointing;;;Warp Zoom 6;;Trilha_10.wav;;Tela_104_g33.mp4
+105;03:45,067;03:47,667;29;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:43,000;100.0%;Corte;;Trilha_10.wav;Mario_clap-pop_24.5.wav;Tela_105_6.mp4
+106;03:47,667;03:49,433;30;Dery_83.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:36,967;100.0%;Corte;;Trilha_10.wav;;Tela_106_6.mp4
+107;03:49,433;03:51,800;30;Monitor.png;Tenor / money-mr-krabs;;;Corte;;Trilha_10.wav;Mario_map-move_25.5.wav, Mario_coin_22.5.wav;Tela_107_g10.mp4
+108;03:51,800;03:53,333;31;Dery_17.mp4;Dery_17.mp4;;;SwingLeft;;Trilha_10.wav;;
+109;03:53,333;03:55,267;31;Dery_59.mp4;Dery_59.mp4;;;Corte;O PRÓPRIO CHIFRE!;Trilha_10.wav;Mario_bump_22.5.wav;Destaque_109.png
+110;03:55,267;03:57,233;31;Tela_110_7.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;08:19,900;100.0%;Corte;;Trilha_10.wav;Mario_yoshi-spit_24.5.wav, Mario_cape-fly_25.5.wav;
+111;03:57,233;03:58,367;31;Monitor.png;Tenor / detective-pikachu;;;Warp Zoom 6;;Trilha_10.wav;;Tela_111_g24.mp4
+112;03:58,367;04:01,300;32;Tela_112_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:55,600;90.9%;Corte;;Trilha_11.wav;;
+113;04:01,300;04:04,233;32;Nuvens.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;08:41,867;100.0%;Corte;;Trilha_11.wav;;Tela_113_7.mp4
+114;04:04,233;04:06,200;32;Tela_114_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:59,300;82.0%;Corte;;Trilha_11.wav;Mario_kick2_22.5.wav;
+115;04:06,200;04:07,733;32;Tela_115_7.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;08:46,400;100.0%;Warp Zoom 6;;Trilha_11.wav;;
+116;04:07,733;04:09,500;33;Dery_13.mp4;Dery_13.mp4;;;Corte;;Trilha_11.wav;;
+117;04:09,500;04:11,100;33;Dery_20.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;10:35,000;100.0%;Corte;;Trilha_11.wav;Mario_boss-fall_24.5.wav;Tela_117_6.mp4
+118;04:11,100;04:12,600;33;Monitor.png;Tenor / gta-wasted;;;Vibrate;F;Trilha_11.wav;Mario_pipe-power-down_23.5.wav, Mario_screen-scroll_25.5.wav;Tela_118_g92.mp4, Destaque_118.png
+119;04:12,600;04:15,533;34;Dery_70.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;13:26,700;100.0%;SwingLeft;;Trilha_12.wav;;Tela_119_6.mp4
+120;04:15,533;04:18,033;34;Nuvens.mp4;Quadro de vendas com imagem do plano 021;;;Corte;;Trilha_12.wav;Mario_clap-pop_25.5.wav, Mario_coin_23.5.wav;Vendas.png, Alta.png
+121;04:18,033;04:19,667;34;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_12.wav;;
+122;04:19,667;04:22,633;34;Tela_122_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:05,000;80.0%;Warp Zoom 6;INNOCENT;Trilha_12.wav;Mario_sprout_25.5.wav;Destaque_122.png
+123;04:22,633;04:24,500;35;Nuvens.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;06:32,867;100.0%;Corte;;Trilha_12.wav;;Tela_123_7.mp4
+124;04:24,500;04:26,233;35;Dery_32.mp4;Kimbra (2011);;;Corte;;Trilha_12.wav;Mario_clap-pop_25.5.wav;Tela_124_16.png
+125;04:26,233;04:26,933;35;Dery_49.mp4;Dery_49.mp4;;;Corte;;Trilha_12.wav;;
+126;04:26,933;04:29,500;35;Monitor.png;Tenor / listening-to-music;;;Corte;CHICLETE;Trilha_12.wav;Mario_yoshi-gulp_25.5.wav, Mario_cape-fly_25.5.wav;Tela_126_g46.mp4, Destaque_126.png
+127;04:29,500;04:32,033;36;Dery_38.mp4;Dery_38.mp4;;;SwingLeft;;Trilha_12.wav;;
+128;04:32,033;04:33,533;36;Dery_16.mp4;Dery_16.mp4;;;Corte;;Trilha_12.wav;Mario_spring_25.5.wav;
+129;04:33,533;04:35,033;36;Monitor.png;Tenor / washing-dishes;;;Corte;;Trilha_12.wav;;Tela_129_g42.mp4
+130;04:35,033;04:36,900;36;Dery_05.mp4;Tenor / singing-in-the-shower;;;Warp Zoom 6;;Trilha_12.wav;Mario_yoshi-tongue_23.5.wav;Tela_130_g154.mp4
+131;04:36,900;04:38,267;37;Monitor.png;Tenor / breaking-news;;;Corte;;Trilha_13.wav;Mario_message-box_24.5.wav, Mario_screen-scroll_25.5.wav;Tela_131_g51.mp4
+132;04:38,267;04:40,167;37;Tela_132_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;15:43,967;74.1%;SwingLeft;CULPADA OU INOCENTE?;Trilha_13.wav;;Destaque_132.png
+133;04:40,167;04:42,667;37;Dery_48.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;13:27,167;76.9%;Corte;;Trilha_13.wav;Mario_map-move_25.5.wav;Tela_133_6.mp4
+134;04:42,667;04:44,400;37;Dery_09.mp4;Dery_09.mp4;;;Corte;;Trilha_13.wav;Mario_p-switch_23.5.wav;
+135;04:44,400;04:47,333;37;Monitor.png;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:08,133;74.6%;Warp Zoom 6;;Trilha_13.wav;Mario_correct_25.5.wav;Tela_135_6.mp4
+136;04:47,333;04:50,167;38;Dery_22.mp4;Dery_22.mp4;;;Corte;;Trilha_13.wav;;
+137;04:50,167;04:52,100;38;Dery_74.mp4;Dery_74.mp4;;;Corte;;Trilha_13.wav;Mario_pause_24.5.wav;
+138;04:52,100;04:55,233;38;Dery_61.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;10:00,333;100.0%;SwingLeft;;Trilha_13.wav;Mario_clap-pop_25.5.wav, Mario_coin_24.5.wav;Tela_138_7.mp4
+139;04:55,233;04:56,500;38;Dery_71.mp4;Dery_71.mp4;;;Corte;;Trilha_13.wav;;
+140;04:56,500;04:58,900;38;Monitor.png;Tenor / garfield-popcorn;;;Warp Zoom 6;3 VÍDEOS;Trilha_13.wav;Mario_coin_23.5.wav;Tela_140_g205.mp4, Destaque_140.png
+141;04:58,900;05:00,867;38;Dery_90.mp4;Dery_90.mp4;;;Vibrate;40 MINUTOS CADA;Trilha_13.wav;Mario_bump_21.5.wav, Mario_screen-scroll_25.5.wav;Destaque_141.png
+142;05:00,867;05:03,400;39;Dery_79.mp4;Dery_79.mp4;;;SwingLeft;;Trilha_14.wav;;
+143;05:03,400;05:05,833;39;Tela_143_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;11:05,167;100.0%;Corte;;Trilha_14.wav;Mario_score-tally-end_23.5.wav;
+144;05:05,833;05:07,500;39;Dery_02.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;08:27,433;100.0%;Corte;;Trilha_14.wav;Mario_clap-pop_25.5.wav;Tela_144_6.mp4
+145;05:07,500;05:09,533;39;Monitor.png;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;05:53,500;100.0%;Corte;MARIDO Nº 4;Trilha_14.wav;Mario_jump_23.5.wav;Tela_145_6.mp4, Destaque_145.png
+146;05:09,533;05:11,733;40;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:09,033;88.5%;Corte;;Trilha_14.wav;Mario_cape-fly_25.5.wav;Tela_146_6.mp4
+147;05:11,733;05:14,067;40;Tela_147_7.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;09:26,967;100.0%;Warp Zoom 6;LUGAR NENHUM;Trilha_14.wav;;Destaque_147.png
+148;05:14,067;05:15,733;41;Dery_57.mp4;Dery_57.mp4;;;Corte;;Trilha_15.wav;Mario_door_25.5.wav;
+149;05:15,733;05:17,600;41;Dery_28.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;04:52,700;100.0%;SwingLeft;;Trilha_15.wav;Mario_map-move_25.5.wav;Tela_149_6.mp4
+150;05:17,600;05:19,500;41;Tela_150_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;04:47,000;100.0%;Corte;;Trilha_15.wav;Mario_kick3_22.5.wav;
+151;05:19,500;05:22,367;41;Tela_151_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:04,100;100.0%;Corte;;Trilha_15.wav;;
+152;05:22,367;05:25,233;41;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:58,067;100.0%;Corte;;Trilha_15.wav;Mario_magikoopa-magic_25.5.wav;Tela_152_6.mp4
+153;05:25,233;05:26,933;42;Dery_13.mp4;Dery_13.mp4;;;Corte;;Trilha_15.wav;;
+154;05:26,933;05:29,200;42;Dery_77.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;12:38,467;100.0%;SwingLeft;O DISFARCE;Trilha_15.wav;Mario_clap-pop_25.5.wav;Tela_154_6.mp4, Destaque_154.png
+155;05:29,200;05:32,300;42;Tela_155_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:28,900;69.0%;Corte;;Trilha_15.wav;Mario_clap-pop_24.5.wav;
+160;05:32,300;05:34,333;44;Dery_85.mp4;Dery_85.mp4;;;Corte;;Trilha_16.wav;Mario_screen-scroll_25.5.wav;
+161;05:34,333;05:37,433;44;Tela_161_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:02,933;73.5%;SwingLeft;;Trilha_16.wav;;
+162;05:37,433;05:39,400;44;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:05,900;80.0%;Corte;;Trilha_16.wav;;Tela_162_6.mp4
+163;05:39,400;05:43,133;45;Tela_163_7.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;10:50,867;100.0%;Corte;;Trilha_16.wav;;
+164;05:43,133;05:46,467;45;Tela_164_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:39,933;100.0%;Corte;;Trilha_16.wav;;
+165;05:46,467;05:51,733;45;Tela_165_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:44,467;100.0%;Corte;;Trilha_16.wav;;
+166;05:51,733;05:54,900;46;Dery_81.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;09:30,233;100.0%;Corte;;Trilha_16.wav;Mario_clap-pop_25.5.wav;Tela_166_7.mp4
+167;05:54,900;05:57,400;46;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:36,033;87.7%;SwingLeft;;Trilha_16.wav;;Tela_167_6.mp4
+168;05:57,400;05:59,733;46;Dery_03.mp4;Dery_03.mp4;;;Corte;;Trilha_16.wav;Mario_spring_25.5.wav, Mario_cape-fly_25.5.wav;
+169;05:59,733;06:02,000;46;Monitor.png;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:48,600;65.4%;Warp Zoom 6;GRAVIDADE ZERO;Trilha_16.wav;;Tela_169_6.mp4, Destaque_169.png
+170;06:02,000;06:06,000;46;Tela_170_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;16:50,000;100.0%;Corte;;Trilha_16.wav;Mario_cape-fly_25.5.wav;
+171;06:06,000;06:08,433;47;Nuvens.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;12:19,733;100.0%;Corte;;Trilha_17.wav;;Tela_171_7.mp4
+172;06:08,433;06:11,900;47;Dery_30.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;11:05,233;100.0%;Corte;;Trilha_17.wav;;Tela_172_7.mp4
+173;06:11,900;06:13,100;47;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_17.wav;Mario_pause_24.5.wav, Mario_screen-scroll_25.5.wav;
+174;06:13,100;06:16,167;47;Monitor.png;Tenor / just-do-it;;;Warp Zoom 6;“FAZ UM NEGÓCIO DA HORA AÍ”;Trilha_17.wav;Mario_kick1_22.5.wav;Tela_174_g63.mp4, Destaque_174.png
+175;06:16,167;06:17,267;48;Dery_80.mp4;Dery_80.mp4;;;Corte;;Trilha_18.wav;Mario_map-path-unlock_25.5.wav;
+179;06:17,267;06:20,800;49;Tela_179_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;12:38,333;79.4%;Corte;VENUS DISFARÇADA;Trilha_18.wav;Mario_reserve-drop_24.5.wav;Destaque_179.png
+180;06:20,800;06:24,700;49;Recorte_180.png;Dossiê com quadro do plano 103;;;Corte;RECONHECIMENTO;Trilha_18.wav;Mario_item-reserve_23.5.wav, Mario_swooper_25.5.wav;Destaque_180.png
+184;06:24,700;06:26,900;50;Tela_184_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;20:47,633;100.0%;SwingLeft;;Trilha_18.wav;;
+185;06:26,900;06:29,033;50;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;20:49,867;73.5%;Corte;;Trilha_18.wav;Mario_map-move_25.5.wav;Tela_185_6.mp4
+186;06:29,033;06:30,800;50;Monitor.png;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:11,767;87.0%;Corte;O SEGREDO;Trilha_18.wav;Mario_message-box_23.5.wav;Tela_186_6.mp4, Destaque_186.png
+187;06:30,800;06:32,700;50;Tela_187_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:15,667;46.3%;Warp Zoom 6;;Trilha_18.wav;;
+188;06:32,700;06:35,167;51;Dery_73.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:26,533;100.0%;Corte;;Trilha_19.wav;;Tela_188_6.mp4
+189;06:35,167;06:36,433;51;Monitor.png;Tenor / meme-shocked-cat;;;Vibrate;;Trilha_19.wav;Mario_pipe-power-down_24.5.wav, Mario_door_24.5.wav;Tela_189_g41.mp4
+190;06:36,433;06:39,633;51;Tela_190_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:38,600;100.0%;Corte;;Trilha_19.wav;;
+191;06:39,633;06:41,800;52;Tela_191_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:42,100;100.0%;Corte;VENUS NOVA;Trilha_19.wav;Mario_pause_24.5.wav;Destaque_191.png
+192;06:41,800;06:44,067;53;Dery_34.mp4;Dery_34.mp4;;;Corte;;Trilha_19.wav;;
+193;06:44,067;06:47,200;53;Fundo_A1.png;Aviso de spoiler;;;Neon Mosaic Transition 01;;;Mario_thunder_22.5.wav, Mario_screen-scroll_25.5.wav;Cartela_A1.png
+194;06:47,200;06:50,433;54;Tela_194_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:52,600;100.0%;Warp Zoom 6;PARTE ALIENÍGENA;Trilha_20.wav;;Destaque_194.png
+195;06:50,433;06:53,133;54;Dery_11.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;11:01,133;100.0%;Corte;;Trilha_20.wav;Mario_spin-recoil_24.5.wav;Tela_195_6.mp4
+196;06:53,133;06:54,800;54;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_20.wav;;
+197;06:54,800;06:56,933;54;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:49,267;58.1%;SwingLeft;;Trilha_20.wav;Mario_map-move_25.5.wav;Tela_197_6.mp4
+198;06:56,933;06:58,633;54;Tela_198_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:52,400;75.8%;Corte;;Trilha_20.wav;Mario_cape-feather_25.5.wav;
+199;06:58,633;07:00,433;55;Dery_49.mp4;Dery_49.mp4;;;Corte;;Trilha_20.wav;Mario_swooper_25.5.wav;
+200;07:00,433;07:02,133;55;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:59,067;84.0%;Warp Zoom 6;;Trilha_20.wav;;Tela_200_6.mp4
+201;07:02,133;07:03,833;55;Dery_86.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:15,600;51.5%;Corte;;Trilha_20.wav;Mario_map-move_25.5.wav;Tela_201_6.mp4
+203;07:03,833;07:05,067;55;Monitor.png;Tenor / sherlock-holmes;;;Corte;QUEM?;Trilha_20.wav;Mario_message-box_23.5.wav;Tela_203_g192.mp4, Destaque_203.png
+204;07:05,067;07:07,100;56;Tela_204_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;21:56,233;100.0%;Corte;;Trilha_20.wav;Mario_incorrect_25.5.wav;
+205;07:07,100;07:10,267;56;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:00,467;100.0%;SwingLeft;;Trilha_20.wav;;Tela_205_6.mp4
+206;07:10,267;07:12,600;57;Dery_25.mp4;Dery_25.mp4;;;Corte;;Trilha_21.wav;;Coracoes.png
+207;07:12,600;07:14,333;57;Tela_207_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;20:36,900;100.0%;Corte;;Trilha_21.wav;;
+208;07:14,333;07:15,733;57;Monitor.png;Tenor / in-love;;;Warp Zoom 6;APAIXONADINHO;Trilha_21.wav;Mario_sprout_25.5.wav;Tela_208_g72.mp4, Destaque_208.png
+209;07:15,733;07:17,233;57;Dery_08.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:04,133;100.0%;Corte;;Trilha_21.wav;Mario_pause_24.5.wav;Tela_209_6.mp4
+210;07:17,233;07:19,100;58;Tela_210_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:05,533;100.0%;Corte;;Trilha_21.wav;Mario_yoshi-stomp_22.5.wav, Mario_screen-scroll_25.5.wav;
+211;07:19,100;07:19,933;58;Monitor.png;Tenor / tom-and-jerry-bonk;;;Corte;;Trilha_21.wav;;Tela_211_g188.mp4
+212;07:19,933;07:21,200;58;Dery_59.mp4;Dery_59.mp4;;;Corte;;Trilha_21.wav;;
+213;07:21,200;07:23,333;58;Dery_58.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:11,767;100.0%;Corte;;Trilha_21.wav;Mario_sprout_25.5.wav, Mario_swooper_25.5.wav;Tela_213_6.mp4
+214;07:23,333;07:26,600;59;Tela_214_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;23:15,300;100.0%;Warp Zoom 6;;Trilha_22.wav;;
+215;07:26,600;07:29,633;59;Tela_215_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;23:18,933;100.0%;Corte;;Trilha_22.wav;;
+216;07:29,633;07:32,700;59;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;23:22,667;100.0%;Corte;;Trilha_22.wav;Mario_swooper_25.5.wav;Tela_216_6.mp4
+217;07:32,700;07:34,867;60;Dery_90.mp4;Dery_90.mp4;;;SwingLeft;;Trilha_23.wav;;
+218;07:34,867;07:37,033;60;Dery_37.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;05:44,900;100.0%;Corte;;Trilha_23.wav;Mario_clap-pop_25.5.wav;Tela_218_6.mp4
+219;07:37,033;07:38,633;60;Dery_13.mp4;Dery_13.mp4;;;Corte;;Trilha_23.wav;Mario_p-switch_24.5.wav;
+220;07:38,633;07:40,667;60;Monitor.png;Tenor / pop-up-ads;;;Warp Zoom 6;PROPAGANDAS!;Trilha_23.wav;Mario_incorrect_24.5.wav;Tela_220_g81.mp4, Destaque_220.png
+221;07:40,667;07:42,500;61;Tela_221_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:05,733;61.7%;Corte;REPLAY;Trilha_23.wav;Mario_spin-recoil_23.5.wav, Mario_block-shatter_22.5.wav;Destaque_221.png
+222;07:42,500;07:43,767;61;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:07,500;100.0%;Corte;;Trilha_23.wav;;Tela_222_6.mp4
+224;07:43,767;07:45,100;61;Tela_224_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:13,400;100.0%;Corte;;Trilha_23.wav;Mario_clap-pop_25.5.wav;
+225;07:45,100;07:48,000;61;Monitor.png;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:15,267;96.2%;Warp Zoom 6;;Trilha_23.wav;Mario_magikoopa-magic_23.5.wav;Tela_225_6.mp4
+226;07:48,000;07:50,400;62;Dery_76.mp4;Dery_76.mp4;;;Corte;;Trilha_23.wav;Mario_yoshi-gulp_22.5.wav;
+227;07:50,400;07:52,100;62;Monitor.png;Tenor / in-love;;;Corte;NA CABEÇA.;Trilha_23.wav;Mario_bump_21.5.wav, Mario_swooper_25.5.wav;Tela_227_g74.mp4, Destaque_227.png
+228;07:52,100;07:54,467;63;Dery_45.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:22,000;100.0%;SwingLeft;;Trilha_24.wav;Mario_screen-scroll_25.5.wav;Tela_228_6.mp4
+229;07:54,467;07:57,567;63;Tela_229_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;22:47,833;88.5%;Warp Zoom 6;GRAVANDO;Trilha_24.wav;;Destaque_229.png, Camera.png
+230;07:57,567;08:00,000;63;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;25:25,900;89.3%;Corte;;Trilha_24.wav;Mario_clap-pop_24.5.wav;Tela_230_6.mp4, Camera.png
+231;08:00,000;08:01,833;63;Dery_16.mp4;Dery_16.mp4;;;Corte;;Trilha_24.wav;;
+232;08:01,833;08:03,000;64;Tela_232_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;08:45,233;49.0%;Corte;BARRY • 1º MARIDO;Trilha_24.wav;Mario_thunder_22.5.wav;Destaque_232.png
+233;08:03,000;08:05,667;65;Dery_65.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;05:58,600;83.3%;SwingLeft;;Trilha_24.wav;Mario_map-move_25.5.wav;Tela_233_6.mp4
+234;08:05,667;08:07,900;65;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:57,000;77.5%;Corte;;Trilha_24.wav;Mario_coin_24.5.wav;Tela_234_6.mp4
+235;08:07,900;08:10,933;65;Tela_235_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;09:46,933;95.2%;Corte;;Trilha_24.wav;;
+236;08:10,933;08:12,467;65;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_24.wav;;
+237;08:12,467;08:14,933;65;Monitor.png;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:46,067;80.0%;Corte;VENDAS;Trilha_24.wav;Mario_coin_23.5.wav;Tela_237_6.mp4, Alta.png, Destaque_237.png
+238;08:14,933;08:17,067;65;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;20:48,133;87.7%;Warp Zoom 6;;Trilha_24.wav;Mario_boss-hurt_23.5.wav;Tela_238_6.mp4
+240;08:17,067;08:18,733;66;Tela_240_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:03,000;100.0%;Corte;;Trilha_25.wav;Mario_door_25.5.wav;
+241;08:18,733;08:20,700;66;Tela_241_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:10,300;100.0%;Corte;;Trilha_25.wav;Mario_map-move_25.5.wav, Mario_screen-scroll_25.5.wav;
+242;08:20,700;08:22,933;66;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:57,700;86.2%;Warp Zoom 6;CÓPIA DIGITAL;Trilha_25.wav;;Tela_242_6.mp4, Destaque_242.png
+243;08:22,933;08:25,533;66;Dery_33.mp4;Dery_33.mp4;;;Corte;;Trilha_25.wav;Mario_swooper_25.5.wav;
+244;08:25,533;08:27,200;67;Tela_244_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;23:50,467;100.0%;SwingLeft;;Trilha_26.wav;;
+245;08:27,200;08:29,433;67;Tela_245_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:07,700;100.0%;Corte;;Trilha_26.wav;Mario_swooper_23.5.wav;
+246;08:29,433;08:31,767;67;Tela_246_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:25,733;100.0%;Corte;;Trilha_26.wav;Mario_swooper_25.5.wav;
+247;08:31,767;08:33,833;67;Dery_18.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:34,400;100.0%;Warp Zoom 6;;Trilha_26.wav;Mario_pipe-power-down_24.5.wav;Tela_247_6.mp4
+248;08:33,833;08:36,967;68;Tela_248_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:38,400;100.0%;Corte;;Trilha_27.wav;;
+249;08:36,967;08:39,567;68;Tela_249_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:41,700;97.1%;Corte;VENUS VIRTUAL;Trilha_27.wav;Mario_magikoopa-magic_25.5.wav;Destaque_249.png
+250;08:39,567;08:41,833;68;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:45,500;100.0%;Corte;;Trilha_27.wav;;Tela_250_6.mp4
+252;08:41,833;08:43,800;69;Dery_52.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:49,400;100.0%;SwingLeft;;Trilha_27.wav;Mario_clap-pop_25.5.wav;Tela_252_6.mp4
+253;08:43,800;08:45,667;69;Tela_253_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:55,000;100.0%;Corte;;Trilha_27.wav;Mario_reserve-drop_25.5.wav;
+254;08:45,667;08:47,400;69;Monitor.png;Tenor / mind-blown;;;Warp Zoom 6;SEM A CANTORA?!;Trilha_27.wav;Mario_pause_23.5.wav;Tela_254_g29.mp4, Destaque_254.png
+255;08:47,400;08:49,867;70;Dery_38.mp4;Dery_38.mp4;;;Corte;;Trilha_27.wav;Mario_swooper_25.5.wav;
+256;08:49,867;08:52,100;70;Nuvens.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;01:48,000;100.0%;SwingLeft;;Trilha_27.wav;;Tela_256_7.mp4
+257;08:52,100;08:54,267;70;Dery_54.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;11:13,000;100.0%;Corte;;Trilha_27.wav;Mario_map-move_25.5.wav;Tela_257_7.mp4
+258;08:54,267;08:56,133;70;Dery_71.mp4;Dery_71.mp4;;;Corte;ANOS 90;Trilha_27.wav;Mario_message-box_24.5.wav;Destaque_258.png
+259;08:56,133;08:57,733;71;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_28.wav;;
+260;08:57,733;08:59,533;71;Monitor.png;Tenor / cat-detective;;;Corte;;Trilha_28.wav;Mario_yoshi_24.5.wav, Mario_screen-scroll_25.5.wav;Tela_260_g178.mp4
+261;08:59,533;09:01,300;71;Dery_63.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;04:42,000;100.0%;Warp Zoom 6;;Trilha_28.wav;;Tela_261_7.mp4
+262;09:01,300;09:03,433;71;Dery_29.mp4;Dery_29.mp4;;;Corte;;Trilha_28.wav;;
+263;09:03,433;09:05,367;71;Nuvens.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;11:03,000;100.0%;SwingLeft;;Trilha_28.wav;Mario_map-move_25.5.wav;Tela_263_7.mp4
+264;09:05,367;09:07,733;71;Tela_264_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;23:26,700;87.7%;Corte;;Trilha_28.wav;;
+265;09:07,733;09:10,533;71;Dery_62.mp4;Dery_62.mp4;;;Corte;“EU NUNCA CANTEI ISSO!”;Trilha_28.wav;Mario_message-box_24.5.wav;Destaque_265.png
+266;09:10,533;09:12,233;72;Dery_13.mp4;Dery_13.mp4;;;Corte;;Trilha_29.wav;Mario_pause_24.5.wav;
+267;09:12,233;09:14,900;72;Dery_57.mp4;Dery_57.mp4;;;Corte;E SE O CANAL ACABASSE?;Trilha_29.wav;Mario_pipe-power-down_22.5.wav;Destaque_267.png
+268;09:14,900;09:17,367;73;Dery_74.mp4;Dery_74.mp4;;;Corte;;Trilha_29.wav;Mario_iris-out_25.5.wav, Mario_cape-fly_25.5.wav;
+269;09:17,367;09:18,933;73;Dery_46.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:59,133;100.0%;Warp Zoom 6;;Trilha_29.wav;;Tela_269_6.mp4
+270;09:18,933;09:21,000;73;Dery_03.mp4;Dery_03.mp4;;;Vibrate;VÍDEO NOVO?!;Trilha_29.wav;Mario_power-up_24.5.wav;Destaque_270.png
+271;09:21,000;09:23,433;74;Dery_22.mp4;Dery_22.mp4;;;Corte;;;Mario_screen-scroll_25.5.wav;
+272;09:23,433;09:26,200;75;Tela_272_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;25:07,300;100.0%;SwingLeft;;Trilha_30.wav;;
+273;09:26,200;09:28,533;75;Dery_02.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:18,600;100.0%;Corte;;Trilha_30.wav;Mario_swooper_24.5.wav, Mario_map-move_25.5.wav;Tela_273_6.mp4
+274;09:28,533;09:30,333;75;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:22,600;100.0%;Corte;COMO?!;Trilha_30.wav;Mario_pause_23.5.wav;Tela_274_6.mp4, Destaque_274.png
+275;09:30,333;09:32,667;76;Fundo_Z1.png;Inventário do Ray;;;Neon Mosaic Transition 01;;Trilha_30.wav;Mario_item-reserve_22.5.wav, Mario_coin_21.5.wav;Cartela_Z1.png, Item.png
+276;09:32,667;09:34,267;77;Dery_59.mp4;Dery_59.mp4;;;Vibrate;CALMA!;Trilha_30.wav;Mario_bump_22.5.wav, Mario_screen-scroll_25.5.wav;Destaque_276.png
+277;09:34,267;09:36,967;78;Tela_277_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;03:55,100;100.0%;Warp Zoom 6;;Trilha_30.wav;Mario_fireball_23.5.wav;
+278;09:36,967;09:39,833;78;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;03:39,867;100.0%;Corte;;Trilha_30.wav;Mario_magikoopa-magic_24.5.wav;Tela_278_6.mp4
+279;09:39,833;09:42,433;78;Dery_28.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;04:03,933;100.0%;Corte;;Trilha_30.wav;Mario_map-move_25.5.wav, Mario_item-reserve_24.5.wav;Tela_279_6.mp4
+280;09:42,433;09:44,300;78;Tela_280_7.mp4;Ray Gunn Is For Those Who Yearn - The Shuckmeister (1080p, h264).mp4;05:41,333;79.4%;Corte;;Trilha_30.wav;Mario_yoshi-spit_22.5.wav;
+281;09:44,300;09:47,000;78;Tela_281_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;26:03,800;100.0%;Corte;;Trilha_30.wav;Mario_power-up_25.5.wav;
+283;09:47,000;09:49,367;79;Tela_283_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;26:05,967;84.7%;Corte;;Trilha_31.wav;;
+284;09:49,367;09:51,833;79;Tela_284_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;26:08,467;100.0%;Corte;;Trilha_31.wav;;
+285;09:51,833;09:54,267;80;Dery_56.mp4;Dery_56.mp4;;;Corte;;Trilha_31.wav;;
+286;09:54,267;09:57,200;80;Nuvens.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;17:17,400;100.0%;Corte;;Trilha_31.wav;;Tela_286_6.mp4
+287;09:57,200;10:00,400;80;Dery_62.mp4;Dery_62.mp4;;;Warp Zoom 6;;Trilha_31.wav;Mario_map-path-unlock_25.5.wav;
+288;10:00,400;10:02,933;81;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_32.wav;Mario_cape-fly_25.5.wav;
+289;10:02,933;10:05,800;81;Tela_289_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;14:16,700;100.0%;SwingLeft;;Trilha_32.wav;;
+290;10:05,800;10:08,200;81;Dery_86.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;15:11,067;100.0%;Corte;;Trilha_32.wav;Mario_bump_24.5.wav, Mario_clap-pop_25.5.wav;Tela_290_6.mp4
+291;10:08,200;10:10,333;81;Nuvens.mp4;Dossiê com quadro do plano 176;;;Corte;E A LEVITY?;Trilha_32.wav;Mario_message-box_24.5.wav;Recorte_291.png, Destaque_291.png
+292;10:10,333;10:12,033;82;Dery_34.mp4;Dery_34.mp4;;;Corte;;Trilha_32.wav;;
+293;10:12,033;10:13,867;82;Dery_77.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;08:59,667;33.6%;Corte;;Trilha_32.wav;Mario_screen-scroll_25.5.wav;Tela_293_6.mp4
+294;10:13,867;10:16,133;82;Monitor.png;Tenor / robot-replace;;;Warp Zoom 6;SUBSTITUÍDA?!;Trilha_32.wav;;Tela_294_g161.mp4, Destaque_294.png
+295;10:16,133;10:17,900;82;Dery_17.mp4;Dery_17.mp4;;;Corte;;Trilha_32.wav;;
+296;10:17,900;10:19,800;82;Tela_296_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;07:31,067;76.3%;SwingLeft;;Trilha_32.wav;Mario_clap-pop_24.5.wav;
+297;10:19,800;10:22,700;82;Tela_297_6.mp4;Ray Gunn (2026) Full Movie Recap - Erocaps (1080p, h264).mp4;24:48,133;45.2%;Corte;;Trilha_32.wav;Mario_magikoopa-magic_25.5.wav;
+298;10:22,700;10:24,833;82;Dery_49.mp4;Dery_49.mp4;;;Corte;;Trilha_32.wav;Mario_correct_24.5.wav;
+299;10:24,833;10:27,400;83;Dery_80.mp4;Dery_80.mp4;;;Corte;;Trilha_33.wav;Mario_pause_24.5.wav;
+300;10:27,400;10:30,233;83;Dery_89.mp4;ray-gunn-reflection-2744348397.jpg;;;SwingLeft;JÁ ASSISTIU?;Trilha_33.wav;Mario_clap-pop_25.5.wav;Tela_300_10.png, Destaque_300.png
+301;10:30,233;10:32,033;83;Dery_90.mp4;Dery_90.mp4;;;Corte;;Trilha_33.wav;;
+302;10:32,033;10:34,367;83;Monitor.png;Tenor / loading-cat;;;Vibrate;VOCÊ OUVIRIA?;Trilha_33.wav;Mario_spin_24.5.wav, Mario_cape-fly_25.5.wav;Tela_302_g94.mp4, Destaque_302.png
+303;10:34,367;10:36,867;84;Dery_85.mp4;Dery_85.mp4;;;Warp Zoom 6;COMENTA AÍ!;Trilha_33.wav;Mario_jump_23.5.wav;Destaque_303.png
+304;10:36,867;10:38,800;84;Dery_93.mp4;Dery_93.mp4;;;Corte;;Trilha_33.wav;Mario_coin_22.5.wav;
+305;10:38,800;10:40,400;84;Dery_38.mp4;Dery_38.mp4;;;Corte;INSCREVA-SE;Trilha_33.wav;Mario_1up_22.5.wav;Destaque_305.png
+306;10:40,400;10:41,767;85;Dery_94.mp4;Dery_94.mp4;;;Corte;;Trilha_33.wav;;Coracoes.png
+307;10:41,767;10:44,133;85;Fundo_Z2.png;Encerramento;;;Neon Mosaic Transition 01;;Trilha_33.wav;Mario_item-reserve_22.5.wav;Cartela_Z2.png
