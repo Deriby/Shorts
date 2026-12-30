@@ -1,5 +1,9 @@
 # Ray Gunn · A nova animação da Netflix
 
+**[Abrir a revisão 2](v2/)** · 10min44s · [Ver uma amostra de 51 segundos](https://raw.githubusercontent.com/Deriby/Shorts/7629bfb3848a6dbf50e0f8e7d988f28f45f6feab/shorts/029-ray-gunn/v2/output/Ray_Gunn_V2_Trechos.mp4)
+
+## Primeira versão
+
 **Massacote Tube · Vídeo longo 029 · 11min30,93s · 16:9 · 30 fps**
 
 [MP4 em 720p](https://raw.githubusercontent.com/Deriby/Shorts/main/shorts/029-ray-gunn/output/Ray_Gunn_720p.mp4) · [Vídeo em Full HD](https://codeload.github.com/Deriby/Shorts/zip/f78fc68ccd103585c77872c9954aac67301f2b7e) · [Projeto Filmora com mídias](https://codeload.github.com/Deriby/Shorts/zip/10d51d89d071cbc592616eb4cdbc9f409a437943) · [Legenda em português](output/Ray_Gunn_pt-BR.srt)

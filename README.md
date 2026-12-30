@@ -36,7 +36,7 @@ Shorts, vídeos longos e memes do Massacote Tube com o Dery, narração própria
 | 026 | **Derpixon** | [Short sem trilha, MP4, Filmora e fontes](shorts/026-derpixon/) |
 | 027 | **Shrek 5** | [Short sem trilha, MP4, Filmora e fontes](shorts/027-shrek-5/) |
 | 028 | **As animações de IA estão ficando ASSUSTADORAS!** | [Short sem trilha, MP4, Filmora e fontes](shorts/028-animacoes-de-ia/) |
-| 029 | **Ray Gunn · A nova animação da Netflix** | [Vídeo longo, Filmora, legenda e capítulos](shorts/029-ray-gunn/) |
+| 029 | **Ray Gunn · A nova animação da Netflix** | [Revisão 2 com vídeo, Filmora, legenda e capítulos](shorts/029-ray-gunn/v2/) · [Versão inicial](shorts/029-ray-gunn/) |
 
 ## Memes e projetos especiais
 

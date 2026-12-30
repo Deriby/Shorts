@@ -1,0 +1,174 @@
+{
+  "quadros": 19324,
+  "duracao_segundos": 644.1333333333333,
+  "fps": 30,
+  "planos": 292,
+  "janelas_com_dery": 52,
+  "intervalo_janela_personagem_px_minimo_estimado": 104,
+  "planos_com_midia_do_Tenor": 46,
+  "gifs_distintos_tenor": 46,
+  "transicoes": {
+    "Warp Zoom 6": 45,
+    "SwingLeft": 37,
+    "Vibrate": 10,
+    "Neon Mosaic Transition 01": 4
+  },
+  "audios": {
+    "Trilhas": 33,
+    "Dery": 84,
+    "Mario": 234,
+    "Impactos": 4
+  },
+  "sons_distintos": 46,
+  "faixas_sobrepostas": {
+    "1": 136,
+    "2": 12,
+    "3": 69,
+    "4": 1
+  },
+  "arquivos_em_midias": 469,
+  "voz": {
+    "duração_inicial_s": 766.276,
+    "velocidade": 1.0,
+    "taxa": 48000,
+    "comparacao_pcm_apos_religacao": "idêntica"
+  },
+  "filmora": {
+    "versao_modelo": "14.9.3.14445",
+    "total_clipes": 865,
+    "trechos_de_voz": 84,
+    "midias_verificadas": 469,
+    "teste_religacao": "aprovado por extração do pacote e comando em PowerShell",
+    "abertura_nativa": "não testada"
+  },
+  "entregas": {
+    "1080": {
+      "arquivo": "Ray_Gunn_Massacote_Tube_V2.mp4",
+      "bytes": 571704517,
+      "sha256": "c85d60a78ddc6b4a8a631a6158e6adb42f2fcaae4fd9434059a9ed7d54508133",
+      "duracao": 644.133333,
+      "quadros": 19324,
+      "fps": 30,
+      "resolucao": "1920x1080",
+      "integrado_LUFS": -16.8,
+      "pico_dBTP": -2.7,
+      "desvio_maximo_amostras_audio": 0,
+      "quadros_comparados": 24
+    },
+    "720": {
+      "arquivo": "Ray_Gunn_V2_720p.mp4",
+      "bytes": 93762410,
+      "sha256": "8e45ad89fc7f5eef24bde223f9bddecb00534a3bd693b701bbdeedab92657aa7",
+      "duracao": 644.133333,
+      "quadros": 19324,
+      "fps": 30,
+      "resolucao": "1280x720",
+      "integrado_LUFS": -16.8,
+      "pico_dBTP": -2.7,
+      "desvio_maximo_amostras_audio": 0,
+      "quadros_comparados": 24
+    }
+  },
+  "downloads": {
+    "filmora": "https://codeload.github.com/Deriby/Shorts/zip/1b87f47dd567c1bb61974f139e65e85f98c6a4ae",
+    "video": "https://codeload.github.com/Deriby/Shorts/zip/60c21cf7d4c5f874d76665f6f297f35949ac926b",
+    "720p": "https://raw.githubusercontent.com/Deriby/Shorts/7629bfb3848a6dbf50e0f8e7d988f28f45f6feab/shorts/029-ray-gunn/v2/output/Ray_Gunn_V2_720p.mp4",
+    "amostra": "https://raw.githubusercontent.com/Deriby/Shorts/7629bfb3848a6dbf50e0f8e7d988f28f45f6feab/shorts/029-ray-gunn/v2/output/Ray_Gunn_V2_Trechos.mp4",
+    "legenda": "https://raw.githubusercontent.com/Deriby/Shorts/7629bfb3848a6dbf50e0f8e7d988f28f45f6feab/shorts/029-ray-gunn/v2/output/Ray_Gunn_pt-BR.srt"
+  },
+  "downloads_verificados": {
+    "projetozip": {
+      "sha256": "a4c5ece95452abe54238b994a0a0a9c8128015d02de0628811490102ad8d0689",
+      "bytes": 504063015
+    },
+    "masterzip": {
+      "sha256": "2072333dbe78de2821bb7346c80670e438c15a69c07da9f5c856f23ded0b7a5c",
+      "bytes": 571307515
+    },
+    "720p": {
+      "sha256": "8e45ad89fc7f5eef24bde223f9bddecb00534a3bd693b701bbdeedab92657aa7",
+      "bytes": 93762410
+    },
+    "amostra": {
+      "sha256": "6e951d487a4123a87e4621ff0d671a2cf1fe2763c9ef26dcf7d580a8b2b3fecb",
+      "bytes": 14468492
+    },
+    "legenda": {
+      "sha256": "4ebdbe461cb9a2e298cbe7b3c6509145d7c0375d9ced3ee0b81990151b6c8a76",
+      "bytes": 17015
+    }
+  },
+  "revisão": {
+    "segundos_removidos": 46.8,
+    "menções_antes": 35,
+    "menções_depois": 19,
+    "planos_com_nova_selecao": [
+      60,
+      76,
+      84,
+      86,
+      87,
+      88,
+      97,
+      112,
+      114,
+      122,
+      132,
+      133,
+      146,
+      155,
+      161,
+      162,
+      169,
+      179,
+      185,
+      186,
+      187,
+      197,
+      198,
+      200,
+      201,
+      210,
+      221,
+      222,
+      224,
+      225,
+      233,
+      234,
+      235,
+      237,
+      238,
+      241,
+      242,
+      248,
+      249,
+      264,
+      283
+    ],
+    "blocos_com_nova_marcacao": [
+      21,
+      24,
+      27,
+      32,
+      35,
+      37,
+      40,
+      44,
+      48,
+      49,
+      50,
+      55,
+      58,
+      61,
+      65,
+      67,
+      68,
+      69,
+      79,
+      82
+    ],
+    "efeitos_antes": 153,
+    "efeitos_depois": 238,
+    "riscos_amarelos": 0
+  }
+}
