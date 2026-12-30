@@ -1,0 +1,11 @@
+MASSACOTE TUBE  |  Ray Gunn
+
+No Windows, extraia o ZIP inteiro e dê dois cliques em Montar_MP4.cmd. O comando usa os 8 arquivos .bin da pasta e confere a integridade do vídeo. Mantenha 1 GB livres além do espaço da extração. O arquivo final fica nesta mesma pasta.
+
+No macOS ou Linux, abra o terminal nesta pasta e execute
+cat Video_01.bin Video_02.bin Video_03.bin Video_04.bin Video_05.bin Video_06.bin Video_07.bin Video_08.bin > Ray_Gunn_Massacote_Tube.mp4
+
+A montagem é uma cópia binária sem recodificação e funciona offline. O MP4 original tem 614167212 bytes, 1920 × 1080, 30 fps e áudio estéreo a 48 kHz.
+
+SHA-256
+f0893688f6fd8b97828c108ac04a494ff88f4d3b9be67ff22708d23a7c4f9b3c
