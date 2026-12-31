@@ -1,0 +1,38 @@
+{
+  "integral": {
+    "voz_trechos": 84,
+    "mario": 238,
+    "efeitos_distintos": 46,
+    "trilhas_removidas": 33,
+    "trilhas_restantes": 0,
+    "quadros": 19324,
+    "amostras_por_canal": 30918400,
+    "arquivo": "Ray_Gunn_V2_Full_HD_Sem_Musica.mp4",
+    "bytes": 573069903,
+    "sha256": "90452e82e318024e316af2e7a5e24190c739c67fb8ece2bc860838c386cd00bd",
+    "resolucao": "1920x1080",
+    "fps": 30,
+    "duracao_s": 644.133333,
+    "audio_hz": 48000,
+    "quadros_e_tempos_identicos": true,
+    "LUFS": -16.8,
+    "pico_dBTP": -3.2,
+    "desvio_maximo_amostras": 0,
+    "correlacao_minima": 0.999852,
+    "amostras_divergentes_voz_mais_mario": 0,
+    "maior_erro_subtracao_das_musicas_em_unidades_pcm16": 1,
+    "download_zip": "https://codeload.github.com/Deriby/Shorts/zip/49014969d013ffda1d6537665a21c42d5f66fbd8"
+  },
+  "compacto": {
+    "arquivo": "Ray_Gunn_V2_1080p_Sem_Musica_Leve.mp4",
+    "bytes": 99783965,
+    "duracao_s": 644.133333,
+    "resolucao": "1920x1080",
+    "quadros": 19324,
+    "fps": 30,
+    "audio_e_tempos_iguais_ao_original_sem_trilha": true,
+    "sha256": "7a5ac406624295c2ab0a206b6a5c75b9f9a50fd0ea554fec80dadf43a7b97e7a",
+    "quadros_de_controle": 24,
+    "maior_erro_medio_bgr": 3.091
+  }
+}

@@ -131,3 +131,4 @@ shorts/028-animacoes-de-ia/output/Animacoes_de_IA_Massacote_Tube_Filmora.zip -fi
 shorts/029-ray-gunn/output/Ray_Gunn_720p.mp4 -filter -diff -merge -text
 shorts/029-ray-gunn/v2/output/Ray_Gunn_V2_720p.mp4 -filter -diff -merge -text
 shorts/029-ray-gunn/v2/output/Ray_Gunn_V2_Trechos.mp4 -filter -diff -merge -text
+shorts/029-ray-gunn/v2/output/Ray_Gunn_V2_1080p_Sem_Musica_Leve.mp4 -filter -diff -merge -text

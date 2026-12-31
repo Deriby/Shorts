@@ -4,6 +4,12 @@
 
 [Assistir aos três trechos revisados, com spoilers](https://raw.githubusercontent.com/Deriby/Shorts/7629bfb3848a6dbf50e0f8e7d988f28f45f6feab/shorts/029-ray-gunn/v2/output/Ray_Gunn_V2_Trechos.mp4) · [MP4 em 720p](https://raw.githubusercontent.com/Deriby/Shorts/7629bfb3848a6dbf50e0f8e7d988f28f45f6feab/shorts/029-ray-gunn/v2/output/Ray_Gunn_V2_720p.mp4) · [Full HD em ZIP](https://codeload.github.com/Deriby/Shorts/zip/60c21cf7d4c5f874d76665f6f297f35949ac926b) · [Projeto Filmora com mídias](https://codeload.github.com/Deriby/Shorts/zip/1b87f47dd567c1bb61974f139e65e85f98c6a4ae) · [Legenda em português](https://raw.githubusercontent.com/Deriby/Shorts/7629bfb3848a6dbf50e0f8e7d988f28f45f6feab/shorts/029-ray-gunn/v2/output/Ray_Gunn_pt-BR.srt)
 
+## Versão sem música
+
+[MP4 Full HD compacto](output/Ray_Gunn_V2_1080p_Sem_Musica_Leve.mp4) · [Full HD com a imagem original em ZIP](https://codeload.github.com/Deriby/Shorts/zip/49014969d013ffda1d6537665a21c42d5f66fbd8) · [Verificação dos arquivos](relatorios/validacao_sem_musica.json)
+
+Os dois vídeos mantêm a narração revisada e as 238 entradas de efeitos do Mario. As 33 músicas foram retiradas. A duração, os capítulos e a legenda permanecem iguais aos da revisão 2. Para editar ou publicar, prefira o ZIP. No Windows, extraia tudo e execute `Montar_MP4.cmd`. O MP4 compacto usa o mesmo áudio e tem a imagem mais comprimida.
+
 ## O que conferir
 
 | No vídeo | Mudança |
