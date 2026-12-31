@@ -1,0 +1,17 @@
+﻿MASSACOTE TUBE  |  Ray Gunn  |  Edição do autor em 1080p60
+
+No Windows, extraia o ZIP inteiro e dê dois cliques em Montar_MP4.cmd. O comando usa os 12 arquivos .bin da pasta e confere a integridade do vídeo. Mantenha 1 GB livre além do espaço da extração. O arquivo final fica nesta mesma pasta.
+
+No macOS ou Linux, abra o terminal nesta pasta e execute
+cat Video_01.bin Video_02.bin Video_03.bin Video_04.bin Video_05.bin Video_06.bin Video_07.bin Video_08.bin Video_09.bin Video_10.bin Video_11.bin Video_12.bin > Ray_Gunn_Edicao_1080p60.mp4
+
+A montagem é uma cópia binária sem recodificação e funciona offline. O MP4 original tem 827923929 bytes, 1920 × 1080, 60 fps e áudio estéreo a 48 kHz.
+
+A edição de 10min58s segue os cortes do projeto Sem Título.wfp. O MP4 contém a narração e os efeitos sonoros da base. A trilha que você acrescentou usa MP3 que ficaram no seu PC. Sem ela, os últimos 14 segundos ficam praticamente em silêncio. A imagem de 09:45 usa a miniatura do projeto. Os efeitos visuais e as sete transições foram recriados fora do Filmora e podem variar.
+
+Para incluir as músicas no Windows de 64 bits, arraste o WFP original sobre Adicionar_Musicas.cmd. Ele já faz a montagem do MP4 se necessário. O comando lê as 17 músicas no computador, aplica os 18 trechos, volumes e fades salvos nesta edição e usa o PNG original em 09:45 se estiver disponível. Ele grava Ray_Gunn_Edicao_Com_Musicas_1080p60.mp4 na mesma pasta. Confira a mixagem e o trecho do cartaz antes de publicar.
+
+Mantenha todos os arquivos do ZIP na mesma pasta e deixe mais 3 GB livres para essa etapa. Se mudou as músicas ou o PNG de lugar, crie uma pasta chamada midias ao lado do comando e coloque ali os arquivos com os nomes originais. O comando usa o FFmpeg instalado ou ffmpeg.exe na pasta extraída. Se faltar, pergunta antes de baixar a versão temporária do pacote imageio-ffmpeg no PyPI e verifica os dois arquivos por SHA-256. Suas mídias ficam no computador. Esse fluxo foi testado no PowerShell em Linux com arquivos de teste, sem validar a execução no Windows nem ouvir os seus MP3.
+
+SHA-256
+e15d22b50d496bca44461f95ab2c0c0c9cec14c7c13959b26f30e9527785ff4b

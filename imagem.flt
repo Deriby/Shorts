@@ -1,0 +1,1 @@
+scale=3840:2160:flags=lanczos,setsar=1,format=yuv444p,pad=4096:2304:128:72:black,zoompan=z='4096/3840*(1.35-0.38*on/298)*(1+0.59*pow(max(0,max((59-on)/60,(on-238)/60)),3.6))':x='iw/2-iw/zoom/2-3*sin(0.547*on+1.1)-1.7*sin(1.06*on)':y='ih/2-ih/zoom/2-3*sin(0.547*on+4.7)-1.4*sin(0.923*on)':d=298:s=1920x1080:fps=60,eq=contrast=1.035:brightness=0.018,format=yuv420p
