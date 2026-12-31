@@ -46,7 +46,7 @@ try {
       ? 'output/test-' + id + '.mp4'
       : mode === '--frames'
         ? 'output/p' + span[0] + '.mp4'
-        : 'output/Ray_Gunn_V3_Completa_1080p60.mp4';
+        : 'output/Ray_Gunn_V3_Com_Musicas_1080p60.mp4';
     const start = Date.now();
     let last = -5;
     await renderMedia({

@@ -1,3 +1,4 @@
+import { Trilha } from './Trilha';
 import React from 'react';
 import { AbsoluteFill, Composition, Sequence, Track, registerRoot, staticFile } from 'remotion';
 import { Audio, Video } from '@remotion/media';
@@ -25,6 +26,7 @@ const Base = () => (
       </Sequence>
     </Track>
     <Audio name="Voz e efeitos • 48 kHz" src={staticFile('Voz_e_efeitos.wav')} />
+    <Trilha />
   </AbsoluteFill>
 );
 

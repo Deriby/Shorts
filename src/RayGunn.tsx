@@ -1,3 +1,4 @@
+import { Trilha } from './Trilha';
 import { Cases } from './Cuts';
 import { Board, Thinking, Profit, Silence, Shock, Finale } from './Profit';
 import { Reverse, Sales, Lift, Success } from './Records';
@@ -9,7 +10,8 @@ import { Roof, Release, Christmas, Year, Thanks, Chat, Projector } from './Holid
 
 export const RayGunn = () => (
   <AbsoluteFill style={{ backgroundColor: '#101321' }}>
-    <Audio name="Voz e efeitos do autor • sem trilha" src={staticFile('Voz_e_efeitos.wav')} />
+    <Audio name="Voz e efeitos do autor • edição do autor" src={staticFile('Voz_e_efeitos.wav')} />
+    <Trilha />
     <Track name="Metrópia">
       <Sequence name="Fachada • Estúdio do Dery" from={0} durationInFrames={114}>
         <Roof />

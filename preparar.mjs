@@ -43,3 +43,28 @@ for (const name of names) {
     await rm(tmp, { force: true });
   }
 }
+
+import { copyFile, constants } from 'node:fs/promises';
+import { basename } from 'node:path';
+const musicas = JSON.parse(await readFile('musicas.json', 'utf8'));
+const faltam = [];
+await mkdir('public/trilha', { recursive: true });
+for (const [nome, caminho] of Object.entries(musicas)) {
+  if (
+    !/^m[0-9]{2}\.mp3$/.test(nome) ||
+    !caminho.startsWith('C:/MASSACOTE/') ||
+    caminho.includes('..') ||
+    !caminho.endsWith('.mp3')
+  )
+    throw new Error('Referência inesperada');
+  const destino = 'public/trilha/' + nome;
+  if (existsSync(destino)) continue;
+  const opcoes = ['midias/' + basename(caminho), caminho];
+  const origem = opcoes.find((p) => existsSync(p));
+  if (origem) await copyFile(origem, destino, constants.COPYFILE_EXCL);
+  else faltam.push(basename(caminho));
+}
+if (faltam.length)
+  throw new Error(
+    'Faltam músicas do projeto. Coloque estes MP3 em midias/ e repita o comando.\n' + faltam.join('\n'),
+  );
