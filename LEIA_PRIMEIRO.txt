@@ -1,0 +1,13 @@
+MASSACOTE TUBE  |  Ray Gunn  |  V2 sem música
+
+Esta versão mantém a narração e os efeitos do Mario.
+
+No Windows, extraia o ZIP inteiro e dê dois cliques em Montar_MP4.cmd. O comando usa os 8 arquivos .bin da pasta e confere a integridade do vídeo. Mantenha 1 GB livre além do espaço da extração. O arquivo final fica nesta mesma pasta.
+
+No macOS ou Linux, abra o terminal nesta pasta e execute
+cat Video_01.bin Video_02.bin Video_03.bin Video_04.bin Video_05.bin Video_06.bin Video_07.bin Video_08.bin > Ray_Gunn_V2_Full_HD_Sem_Musica.mp4
+
+A montagem é uma cópia binária sem recodificação e funciona offline. O MP4 original tem 573069903 bytes, 1920 × 1080, 30 fps e áudio estéreo a 48 kHz.
+
+SHA-256
+90452e82e318024e316af2e7a5e24190c739c67fb8ece2bc860838c386cd00bd
