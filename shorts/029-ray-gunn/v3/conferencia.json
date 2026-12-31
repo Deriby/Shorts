@@ -1,0 +1,23 @@
+{
+  "arquivo": "Ray_Gunn_V3_45s.mp4",
+  "bytes": 57577130,
+  "sha256": "80e7decfdde077741557ad5393dd3ff9a34098031067cb68aba5999186680d28",
+  "dimensoes": [
+    1920,
+    1080
+  ],
+  "quadros": 2700,
+  "fps": 60,
+  "duracao": 45,
+  "video": "h264",
+  "audio": "aac",
+  "estereo_hz": 48000,
+  "amostras_pcm_por_canal": 2160000,
+  "PCM_identico_ao_trecho_aprovado": true,
+  "musica": false,
+  "maior_desvio_aac_amostras": 0,
+  "correlacao_minima": 0.99996,
+  "LUFS": -16.8,
+  "pico_dBTP": -3.2,
+  "decodificacao_e_tempos_verificados": true
+}
