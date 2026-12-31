@@ -1,0 +1,36 @@
+name: Ray Gunn V3 MP4
+on:
+  push:
+    branches:
+      - entrega/029-ray-gunn-v3-mp4
+permissions:
+  contents: write
+jobs:
+  mp4:
+    if: github.repository == 'Deriby/Shorts' && github.event.created
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Montar os 39.503 quadros e verificar o MP4 aprovado
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir partes
+          cd partes
+          for n in {01..15}; do
+            echo "Vídeo $n de 15"
+            curl --fail --silent --show-error --location --retry 3 "https://raw.githubusercontent.com/Deriby/Shorts/d0bd8d0ff9e87424bec5948bd9d15cf4942f9c37/Video_$n.bin" -o "Video_$n.bin"
+          done
+          cd ..
+          cat partes/Video_*.bin > Ray_Gunn_V3_Completa_1080p60.mp4
+          echo "355e8e9f916ad0de4e14a07e256891f8ee634c6a69b40076c33f5b163522d0d3  Ray_Gunn_V3_Completa_1080p60.mp4" | sha256sum --check
+      - name: Disponibilizar o arquivo único para download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create ray-gunn-v3-1080p60 Ray_Gunn_V3_Completa_1080p60.mp4 \
+            --repo Deriby/Shorts --target d0bd8d0ff9e87424bec5948bd9d15cf4942f9c37 \
+            --latest=false --title 'Ray Gunn · V3 · Full HD a 60 fps' \
+            --notes 'MP4 da V3 com narração e efeitos, sem a trilha externa. 1920 × 1080, 60 fps, 10 min 58 s. [Projeto Filmora e montagem com os MP3 locais](https://github.com/Deriby/Shorts/tree/0e4f2b352adb367e41fbec9ee9205f3f29944ab2/shorts/029-ray-gunn/v3/trilha).'
