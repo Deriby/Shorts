@@ -1389,7 +1389,7 @@ export function shoot(i: number, t: number, len: number) {
         break;
       case 300:
         base();
-        enterObj('lp', 63, 266, 804, 268, 268);
+        enterObj('lp', 63, 158, 853, 225, 225);
         break;
       case 301:
         base();
