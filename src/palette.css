@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Anton, sans-serif;
+  color: #fff3d2;
+}
+.mono {
+  font: 700 28px 'Space Mono';
+  letter-spacing: 4px;
+}
+.pen {
+  font-family: 'Permanent Marker', cursive;
+}
+.paper {
+  font-family: 'DM Serif Display', serif;
+}
+.gold {
+  background: linear-gradient(
+    108deg,
+    #684127 2%,
+    #ffce77 15%,
+    #ffefbd 19%,
+    #8e5930 29%,
+    #e9ad58 42%,
+    #ffe6a3 58%,
+    #bd7933 60%,
+    #ffe9a1 85%,
+    #865029
+  );
+  box-shadow:
+    0 3px 0 #4e1c13,
+    0 7px 0 #161622,
+    0 14px 32px #0009;
+}

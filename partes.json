@@ -1,0 +1,47 @@
+{
+  "public/Ato1.mp4": {
+    "bytes": 184325063,
+    "sha256": "5d6ff897c3c4a5f5d177f54c28b1e90092487c09d8b73d93425f92b6dbdcb741",
+    "arquivos": [
+      "Ato1_01.bin",
+      "Ato1_02.bin",
+      "Ato1_03.bin"
+    ]
+  },
+  "public/Ato2.mp4": {
+    "bytes": 196030180,
+    "sha256": "976cd5c59c4b83ca53bbfa2638a9cc3c93909a03f37541b06d4cfc9f84a1f26f",
+    "arquivos": [
+      "Ato2_01.bin",
+      "Ato2_02.bin",
+      "Ato2_03.bin"
+    ]
+  },
+  "public/Ato3.mp4": {
+    "bytes": 237157768,
+    "sha256": "f6235fcb2205749c1b6b5b18c2f9d15bac995abaf81ed560447a600df6a0312d",
+    "arquivos": [
+      "Ato3_01.bin",
+      "Ato3_02.bin",
+      "Ato3_03.bin",
+      "Ato3_04.bin"
+    ]
+  },
+  "public/Voz_e_efeitos.wav": {
+    "bytes": 252819258,
+    "sha256": "2fc1539bc03344d398e9a97084095ea3fde38578503f19b7f7fe5458e796bc0a",
+    "arquivos": [
+      "Voz_e_efeitos_01.bin",
+      "Voz_e_efeitos_02.bin",
+      "Voz_e_efeitos_03.bin",
+      "Voz_e_efeitos_04.bin"
+    ]
+  },
+  "public/Edicao.mp4": {
+    "bytes": 42689698,
+    "sha256": "ec0f31ec3f688556da4c7b1cb42206d66c566a81a38921427c1f517de623acf4",
+    "arquivos": [
+      "Edicao_01.bin"
+    ]
+  }
+}

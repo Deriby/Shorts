@@ -1,0 +1,37 @@
+{
+  "name": "massacote-ray-gunn-v3",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "prepare:media": "node preparar.mjs",
+    "prestart": "node preparar.mjs",
+    "prerender": "node preparar.mjs",
+    "precheck": "node preparar.mjs",
+    "start": "remotion studio src/index.tsx",
+    "typecheck": "tsc --noEmit",
+    "render": "node render.mjs",
+    "check": "node render.mjs --stills",
+    "art": "node art/metropia.mjs && node art/stages.mjs && node art/pieces.mjs && node art/studio.mjs",
+    "setup:skills": "npx skills add remotion-dev/skills --skill remotion-best-practices --agent codex -y"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.553",
+    "@remotion/cli": "4.0.553",
+    "@remotion/media": "4.0.553",
+    "@remotion/renderer": "4.0.553",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.553"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "6.0.2",
+    "@fontsource/dm-serif-display": "6.0.1",
+    "@fontsource/permanent-marker": "6.0.0",
+    "@fontsource/space-mono": "6.0.2",
+    "@resvg/resvg-js": "2.6.2",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}
