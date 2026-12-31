@@ -1,14 +1,20 @@
-﻿MASSACOTE TUBE   /   RAY GUNN   /   V3 COMPLETA
-1920 × 1080 · 60 fps · 10 min 58 s · voz e efeitos sem música
+﻿RAY GUNN • V3 COM A TRILHA DO FILMORA
+Massacote Tube • 1920 × 1080 • 60 fps • 10 min 58 s
 
-1. Extraia todo o ZIP para uma pasta local.
-2. No Windows, clique duas vezes em Montar_MP4.cmd.
-   No macOS ou Linux, abra um terminal nessa pasta e execute sh Montar_MP4.sh
-3. Após a confirmação, o vídeo estará nessa mesma pasta.
+O vídeo-base traz a imagem final da V3, sua voz e os efeitos. As músicas são os 17 MP3 do seu PC, com 18 trechos nas quatro faixas do Filmora. Os comandos procuram os arquivos nas pastas originais do projeto e também em uma pasta chamada midias ao lado dos comandos. Nenhum MP3 acompanha o pacote.
 
-Ray_Gunn_V3_Completa_1080p60.mp4
+EXTRAIA O ZIP INTEIRO ANTES DE USAR
 
-Os 15 arquivos .bin são pedaços do mesmo MP4. O comando apenas junta as partes em ordem e confere o SHA-256. Funciona sem internet e sem recodificação. Reserve cerca de 1.2 GB livres além do espaço para extrair o pacote. Depois da verificação, você pode guardar só o MP4.
+Se você já tem o MP4 da V3, arraste o arquivo sobre o comando que escolher abaixo. Se baixou a versão que inclui as 15 partes do vídeo, basta dar dois cliques no comando. Ele monta a base automaticamente e confere se é a versão certa. Conte com 3 GB livres depois da extração.
 
-Tamanho do MP4 em bytes  1119559035
-SHA-256  355e8e9f916ad0de4e14a07e256891f8ee634c6a69b40076c33f5b163522d0d3
+1. ABRIR A EDIÇÃO ORIGINAL DA TRILHA
+
+Use Abrir_no_Filmora.cmd. Ele cria Ray_Gunn_V3_Trilha_Local.wfp e abre a cópia com os vínculos do seu computador. A imagem e a voz da V3 ficam em um único clipe. As músicas continuam editáveis. Se o Filmora pedir para localizar arquivos, aponte para as pastas de origem. Exporte em 1920 × 1080, 60 fps. Use esta opção para obter o processamento de som do próprio Filmora.
+
+Se você preferir abrir o WFP diretamente, use Ray_Gunn_V3_Trilha_Filmora.wfp e localize Ray_Gunn_V3_Completa_1080p60.mp4 quando solicitado. Salve a edição com outro nome.
+
+2. GERAR O MP4 SEM RECODIFICAR A IMAGEM
+
+Use Gerar_MP4_com_Musicas.cmd. Ele gera Ray_Gunn_V3_Com_Musicas_1080p60.mp4 na pasta do comando. A mixagem usa os cortes, pontos de entrada, volumes e fades da edição enviada, com um limitador para picos na soma. Podem existir pequenas diferenças em relação ao áudio exportado pelo Filmora. O comando usa o FFmpeg instalado. Se ele não estiver disponível, oferece baixar uma cópia temporária para Windows x64 do pacote imageio-ffmpeg e confere os dois arquivos por SHA-256. As mídias ficam no computador.
+
+O comando Montar_MP4.cmd isolado só junta o vídeo-base. Os comandos preservam as versões existentes. Se quiser gerar outra cópia, mova o arquivo gerado anteriormente para outra pasta. Alterações posteriores no WFP local só aparecem na exportação feita dentro do Filmora.
