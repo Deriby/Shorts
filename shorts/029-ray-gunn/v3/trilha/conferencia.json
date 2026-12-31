@@ -1,0 +1,15 @@
+{
+  "faixas": 4,
+  "musicas_externas": 17,
+  "trechos": 18,
+  "clipes_de_musica_iguais_ao_wfp_do_autor": true,
+  "fps": 60,
+  "quadros": 39503,
+  "teste_windows_filmora": false,
+  "mp3_originais_disponiveis_na_nuvem": false,
+  "h264_sha256": "315d811730455a7113f93ede302dda50eba6a57dc7c4a26ffb31ad61830569ba",
+  "montagem_testada_com_mp3_silenciosos_no_powershell_linux": true,
+  "remotion_teste_15_quadros": true,
+  "video_e_audio_base_incluidos": true,
+  "trilha_aprovada_embutida_no_mp4_base": false
+}
