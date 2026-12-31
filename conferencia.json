@@ -1,0 +1,28 @@
+{
+  "arquivo": "Ray_Gunn_V3_Completa_1080p60.mp4",
+  "bytes": 1119559035,
+  "sha256": "355e8e9f916ad0de4e14a07e256891f8ee634c6a69b40076c33f5b163522d0d3",
+  "dimensoes": [
+    1920,
+    1080
+  ],
+  "quadros": 39503,
+  "fps": 60,
+  "duracao_segundos": 658.383333,
+  "sequencias": 293,
+  "video": "h264",
+  "cores": "bt709",
+  "audio": "aac",
+  "estereo_hz": 48000,
+  "amostras_pcm_por_canal": 31602400,
+  "sha256_pcm_wav": "2fc1539bc03344d398e9a97084095ea3fde38578503f19b7f7fe5458e796bc0a",
+  "wav_identico_ao_aprovado": true,
+  "musica": false,
+  "janelas_verificadas": 644,
+  "maior_desvio_aac_amostras": 0,
+  "correlacao_minima": 0.999618,
+  "LUFS": -16.8,
+  "pico_dBTP": -3.2,
+  "decodificacao_dos_blocos_e_integridade_do_mp4": true,
+  "pts_dts_verificados": true
+}
